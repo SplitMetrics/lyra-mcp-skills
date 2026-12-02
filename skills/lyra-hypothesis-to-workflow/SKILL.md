@@ -27,6 +27,8 @@ The only Lyra skill whose workflow is built by the backend, not by Claude. A con
 
 **Before you start.** `list_ad_accounts` needs at least one Meta ad account connected to the workspace. The hypothesis tools need the **Test plan** feature enabled on the selected workspace; a 403 comes back as "Test plan is not enabled for this workspace" — say it plainly and stop, there is no fallback.
 
+**Arriving here from `get_hypotheses_summary`.** The server's own instructions call that tool early in a session and, unprompted, raise any account with ideas waiting — that is a separate entry point into this same skill, not a different flow. It already hands you an `ad_account_id`, a `hypothesis_uuid` and a title, so skip Step 1's account and backlog listing and go straight to Step 2 with that `hypothesis_uuid` (unless the user names a different idea once the backlog is open, which still means Step 1). If the summary's offer to check daily was accepted, that schedule calls `get_hypotheses_summary` again on its own cadence — later sessions should still go through this same skill when it finds something, not a shortcut that skips the brief approval or the Step 4 audit.
+
 **Where else to go:**
 
 | Skill | When |
