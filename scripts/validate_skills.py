@@ -206,22 +206,17 @@ CHECKS_FAIL = [
 ]
 
 
-def run_checks(skills: list[Skill], checks: list, prefix: str = "") -> list[str]:
-    """Run each check on each skill and return "path: message" lines."""
-    return [
-        f"{skill.path.relative_to(REPO_ROOT)}: {prefix}{message}"
-        for skill in skills
-        for check in checks
-        if (message := check(skill))
-    ]
-
-
 def main() -> int:
     skills, errors = load_skills()
-    warnings = run_checks(skills, CHECKS_WARNING, prefix="warning: ")
-    errors += run_checks(skills, CHECKS_FAIL)
-    for line in warnings + errors:
-        print(line)
+    for skill in skills:
+        for check in CHECKS_WARNING:
+            if message := check(skill):
+                print(f"{skill.path.relative_to(REPO_ROOT)}: warning: {message}")
+        for check in CHECKS_FAIL:
+            if message := check(skill):
+                errors.append(f"{skill.path.relative_to(REPO_ROOT)}: {message}")
+    for error in errors:
+        print(error)
     if errors:
         return 1
     print(f"OK: {len(skills)} skills valid")
