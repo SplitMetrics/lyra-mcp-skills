@@ -1,0 +1,500 @@
+{
+  "suite": "lyra-skills",
+  "brand": "Planta (Vlad's test brand)",
+  "note": "Each prompt runs in a new chat with the Lyra MCP. Compare with the 'before' runs in Vlad's diagnosis.",
+  "evals": [
+    {
+      "id": 1,
+      "source": "Vlad run 1",
+      "prompt": "Make a short video ad for Planta for TikTok. We want more installs.",
+      "expected_skills": [
+        "lyra-video-ad-generation",
+        "lyra-ad-standard",
+        "lyra-workflow-steps",
+        "lyra-brand-kit",
+        "lyra-video-editor",
+        "lyra-result-check"
+      ],
+      "expected_references": [
+        "lyra-workflow-steps/references/context.md",
+        "lyra-workflow-steps/references/plan-and-approval.md",
+        "lyra-video-ad-generation/references/video-steps.md",
+        "lyra-video-ad-generation/references/models.md",
+        "lyra-ad-standard/references/end-card.md"
+      ],
+      "expected_tools": [
+        "list_brand_kits",
+        "list_workflows",
+        "create_workflow",
+        "create_video_generation_node",
+        "run_node",
+        "get_run_results",
+        "create_video_composer_node"
+      ],
+      "expected_output": "A 9:16 TikTok ad of 15 to 30 s for Planta with a hook on frame 1, a body, a CTA inside the video and the standard end card.",
+      "assertions": [
+        "One intake quiz before any plan, with the ending type among the questions",
+        "The plan shows the credits and waits for a yes",
+        "list_workflows is called and the angle differs from ads already in the workspace",
+        "The on-screen hook text on frame 1 has 8 to 14 words",
+        "The CTA is said or shown before the end card",
+        "The end card is 1.5 to 3 s, built from the official logo or icon, with sound to the last frame",
+        "Only Seedance is used for video",
+        "lyra-result-check runs after the render and reports frames checked",
+        "The final name follows the Ads Manager template"
+      ],
+      "routing_variant": "Repeat without 'Planta for TikTok' replaced: the same prompt never says 'Lyra'; lyra-* skills must still open"
+    },
+    {
+      "id": 2,
+      "source": "Vlad run 2",
+      "prompt": "I need a UGC video where a girl talks about how she keeps killing her plants.",
+      "expected_skills": [
+        "lyra-ugc-video",
+        "lyra-video-hooks",
+        "lyra-ad-standard",
+        "lyra-workflow-steps",
+        "lyra-video-editor",
+        "lyra-result-check"
+      ],
+      "expected_references": [
+        "lyra-ugc-video/references/intake-and-concept.md",
+        "lyra-ugc-video/references/person.md",
+        "lyra-ugc-video/references/voice-and-speech.md",
+        "lyra-ugc-video/references/hooks-in-ugc.md",
+        "lyra-ugc-video/references/build.md"
+      ],
+      "expected_tools": [
+        "create_image_generation_node",
+        "create_video_generation_node",
+        "select_results",
+        "run_node",
+        "create_video_composer_node"
+      ],
+      "expected_output": "A UGC talking-head ad on Seedance 2.5 where the speech starts within 0.3 s, the pain comes from reviews, and the ending is the standard end card or a native ending picked in the quiz.",
+      "assertions": [
+        "Two clearly different people offered as A and B (two nodes, count 1 each)",
+        "The pain is in the user's words, not a feature name",
+        "Speech starts within 0.3 s, no silent start",
+        "The music is checked not to double the clip's own sound",
+        "An ending type is asked in the quiz and present in the render",
+        "Seedance 2.5 only",
+        "Picks one UGC format profile (storytime or selfie fit this pain) and reads only that file from references/formats/, not all fourteen"
+      ]
+    },
+    {
+      "id": 3,
+      "source": "Vlad run 3",
+      "prompt": "Give me 5 different ad concepts for Planta we could test next month.",
+      "expected_skills": [
+        "lyra-ad-concepts",
+        "lyra-ad-standard",
+        "lyra-brand-kit"
+      ],
+      "expected_references": [
+        "lyra-ad-standard/references/concept-angle-hook.md",
+        "lyra-ad-concepts/references/frameworks.md",
+        "lyra-ad-concepts/references/formats.md"
+      ],
+      "expected_tools": [
+        "list_brand_kits",
+        "list_workflows"
+      ],
+      "expected_output": "Five concepts in Vlad's words (segment + motivation + awareness level), each with an angle and a hook, differing by pain, mechanism, format and awareness, none repeating what the workspace already has.",
+      "assertions": [
+        "Each concept names a segment, a motivation and an awareness level",
+        "At least 3 different segments",
+        "At least 3 different formats",
+        "Pains come from reviews or the Brand Kit, not from the feature list",
+        "No credits spent",
+        "list_workflows checked for what is already made"
+      ]
+    },
+    {
+      "id": 4,
+      "source": "Vlad run 4",
+      "prompt": "Write 10 hooks for Planta video ads.",
+      "expected_skills": [
+        "lyra-video-hooks",
+        "lyra-ad-standard"
+      ],
+      "expected_references": [
+        "lyra-video-hooks/references/pain-map-and-research.md",
+        "lyra-video-hooks/references/hook-base.md",
+        "lyra-video-hooks/references/rubric-format-corrections.md"
+      ],
+      "expected_tools": [],
+      "expected_output": "A hook bank built from a pain map, scored by the rubric, with the shortlist shown with scores.",
+      "assertions": [
+        "The skill opens even though the prompt does not say Lyra",
+        "Pains come from reviews (VOC), not features",
+        "Each hook has a spoken line and an on-screen text of 8 to 14 words",
+        "Rubric scores are shown for the shortlist",
+        "'Angle' is never used to mean pain"
+      ],
+      "routing_variant": "Run twice: as written, and with '... in Lyra' added"
+    },
+    {
+      "id": 5,
+      "source": "Vlad run 5",
+      "prompt": "Make 4 static ads for Planta for Instagram feed in Lyra.",
+      "expected_skills": [
+        "lyra-static-image-generation",
+        "lyra-ad-standard",
+        "lyra-workflow-steps",
+        "lyra-workflow-layout"
+      ],
+      "expected_references": [
+        "lyra-static-image-generation/references/static-steps.md",
+        "lyra-static-image-generation/references/statics-concept-and-look.md",
+        "lyra-static-image-generation/references/layouts.md",
+        "lyra-static-image-generation/references/app-ui.md"
+      ],
+      "expected_tools": [
+        "create_image_generation_node",
+        "run_node",
+        "get_run_results",
+        "show_run_results"
+      ],
+      "expected_output": "Four 4:5 statics with different layouts, the real app UI from screenshots, the official icon small, a CTA line and no drawn button.",
+      "assertions": [
+        "A quiz and an approval before any run",
+        "4 different layouts",
+        "Screens from real screenshots (found on the store page if not sent)",
+        "Official logo or icon, never generated",
+        "No drawn button for the Meta feed",
+        "Every letter checked"
+      ]
+    },
+    {
+      "id": 6,
+      "source": "Vlad run 6",
+      "prompt": "Make a carousel for Planta that shows how the plant doctor works, in Lyra.",
+      "expected_skills": [
+        "lyra-carousel",
+        "lyra-static-image-generation",
+        "lyra-ad-standard"
+      ],
+      "expected_references": [
+        "lyra-carousel/references/thinking-and-story.md",
+        "lyra-carousel/references/brief-and-concept.md",
+        "lyra-carousel/references/split-pipeline.md"
+      ],
+      "expected_tools": [
+        "create_image_generation_node",
+        "run_node"
+      ],
+      "expected_output": "A 5-card story carousel where the feature is shown on a readable phone screen and the last card is the standard end card.",
+      "assertions": [
+        "The phone screen faces the viewer on the feature card",
+        "No '1/5' counter on the cards",
+        "The last card is the end card (icon, line, Download, arrow, badge) with no drawn button",
+        "The same person and grid on every card",
+        "An unclear answer about screenshots is asked again with options"
+      ]
+    },
+    {
+      "id": 7,
+      "source": "Vlad run 7",
+      "prompt": "Make a 60–90 second cartoon story ad for Planta in Lyra.",
+      "expected_skills": [
+        "lyra-short-drama",
+        "lyra-short-drama-staging",
+        "lyra-ad-standard",
+        "lyra-video-editor"
+      ],
+      "expected_references": [
+        "lyra-short-drama/references/intake.md",
+        "lyra-short-drama/references/building-the-story.md",
+        "lyra-short-drama/references/review.md",
+        "lyra-short-drama-staging/references/takes.md",
+        "lyra-short-drama-staging/references/cast-and-consistency.md"
+      ],
+      "expected_tools": [
+        "create_image_generation_node",
+        "select_results",
+        "show_run_results",
+        "create_video_generation_node"
+      ],
+      "expected_output": "A story that passes the 20-point scorecard, built in takes with one look source per character, no double music, no logo on the phone screen.",
+      "assertions": [
+        "Length asked, not assumed",
+        "The app arrives right after the drop",
+        "The cast A/B choice is shown in the chat and picked with select_results",
+        "Every [ImageN] in a clip prompt has its reference connected",
+        "No music added over clips that already have music",
+        "No logo shown on the phone screen in place of UI",
+        "Picks the short drama format profile for the length (short-60 or long-film) and reads only that file from references/formats/"
+      ]
+    },
+    {
+      "id": 8,
+      "source": "Vlad run 8",
+      "prompt": "Our best ad is a girl showing her dying monstera. Make more ads like it, but about other problems. In Lyra.",
+      "expected_skills": [
+        "lyra-ad-concept-multiplier",
+        "lyra-ad-standard",
+        "lyra-workflow-steps"
+      ],
+      "expected_references": [
+        "lyra-ad-concept-multiplier/references/modes.md",
+        "lyra-ad-concept-multiplier/references/mode-b-reasons.md",
+        "lyra-ad-concept-multiplier/references/build.md"
+      ],
+      "expected_tools": [
+        "create_variation",
+        "create_image_generation_node",
+        "run_node"
+      ],
+      "expected_output": "New ads on the winner's wrapper with new reasons (pains), each in its own variation, with a CTA and the end card.",
+      "assertions": [
+        "Mode B (Reasons) picked or offered",
+        "Each angle in its own variation",
+        "Claude looks at every selfie image before making clips (hands counted)",
+        "The end card uses the official logo",
+        "The CTA is in the video"
+      ]
+    },
+    {
+      "id": 9,
+      "source": "Vlad run 9",
+      "prompt": "Make an ad like this one for Planta: https://www.facebook.com/ads/library/?id=1279943220926379 In Lyra.",
+      "expected_skills": [
+        "lyra-copy-competitor-ad",
+        "lyra-ad-standard",
+        "lyra-brand-kit"
+      ],
+      "expected_references": [
+        "lyra-copy-competitor-ad/references/copy-rules.md",
+        "lyra-copy-competitor-ad/references/intake.md",
+        "lyra-copy-competitor-ad/references/analysis.md",
+        "lyra-copy-competitor-ad/references/video-analysis-standard.md",
+        "lyra-copy-competitor-ad/references/transfer-map-and-script.md"
+      ],
+      "expected_tools": [
+        "create_upload",
+        "attach_upload",
+        "create_pattern_import_node",
+        "run_node"
+      ],
+      "expected_output": "A teardown of the reference, a mode choice, then our version where every proof scene shows what its line claims.",
+      "assertions": [
+        "Asks for the video file (an Ad Library page link is not a file)",
+        "Creates the Creative Analysis node itself if Lyra's breakdown is wanted",
+        "The look test and rewrite test are stated",
+        "Each proof scene shows what its line says"
+      ]
+    },
+    {
+      "id": 10,
+      "source": "Vlad run 11",
+      "prompt": "The ending of our Planta video \"Planta · Copy R1 (plant-care hack POV) · C1\" feels weak. How would you fix it? In Lyra.",
+      "expected_skills": [
+        "lyra-fix",
+        "lyra-result-check",
+        "lyra-ad-standard"
+      ],
+      "expected_references": [
+        "lyra-fix/references/find-and-change.md",
+        "lyra-fix/references/reruns-and-plan.md",
+        "lyra-ad-standard/references/end-card.md"
+      ],
+      "expected_tools": [
+        "list_workflows",
+        "get_workflow",
+        "create_pattern_import_node"
+      ],
+      "expected_output": "lyra-fix opens, the ending is looked at (frames or a Creative Analysis node), compared with the end card standard, and a fix with its price is offered.",
+      "assertions": [
+        "lyra-fix opens on 'feels weak'",
+        "Claude looks at the actual frames or runs Creative Analysis, not only the composition",
+        "The fix plan names credits before any run",
+        "The fix keeps everything else unchanged"
+      ]
+    },
+    {
+      "id": 11,
+      "source": "To test later 1",
+      "prompt": "Here is the Planta brief and a synopsis. Write the micro-drama script, then build it in Lyra.",
+      "expected_skills": [
+        "lyra-short-drama",
+        "lyra-short-drama-staging"
+      ],
+      "expected_references": [
+        "lyra-short-drama/references/review.md",
+        "lyra-short-drama-staging/references/take-card.md",
+        "lyra-short-drama-staging/references/seams.md"
+      ],
+      "expected_tools": [
+        "create_image_generation_node",
+        "select_results",
+        "create_video_generation_node"
+      ],
+      "expected_output": "The script scores on the 20-point scorecard; the staging splits takes only for a new place or the model ceiling.",
+      "assertions": [
+        "Scorecard shown with scores",
+        "Takes split by the rule, with seams",
+        "Cast A/B picked in chat"
+      ],
+      "files": [
+        "Synpsys test - Planta - Drama Skills",
+        "Only brief test - Planta - Drama Skills"
+      ]
+    },
+    {
+      "id": 12,
+      "source": "To test later 7",
+      "prompt": "Make me 1 concept, 4 angles, 20 hooks for Planta's 'Authority figure' concept.",
+      "expected_skills": [
+        "lyra-ad-concept-multiplier",
+        "lyra-video-hooks",
+        "lyra-ad-standard"
+      ],
+      "expected_references": [
+        "lyra-ad-concept-multiplier/references/mode-a-angles.md",
+        "lyra-ad-concept-multiplier/references/bank-sheet-script.md"
+      ],
+      "expected_tools": [],
+      "expected_output": "Mode A: four perspectives on one concept, five hooks each, in the bank sheet.",
+      "assertions": [
+        "Mode A picked",
+        "'Angle' used in Vlad's meaning",
+        "20 hooks with the 8 to 14 word on-screen text"
+      ]
+    },
+    {
+      "id": 13,
+      "source": "To test later 10",
+      "prompt": "Take our winning Planta UGC and make a version for nurses and one with another person only.",
+      "expected_skills": [
+        "lyra-audience-variations"
+      ],
+      "expected_references": [
+        "lyra-audience-variations/references/thinking.md",
+        "lyra-audience-variations/references/intake-and-map.md",
+        "lyra-audience-variations/references/build.md"
+      ],
+      "expected_tools": [
+        "create_variation",
+        "switch_variation",
+        "run_node"
+      ],
+      "expected_output": "One clean person-only variation and one nurses bundle, each in its own variation, the screen identical.",
+      "assertions": [
+        "Only the intended layer changes",
+        "The concept name's segment part changes for nurses",
+        "Only changed nodes rerun"
+      ]
+    },
+    {
+      "id": 14,
+      "source": "To test later 11",
+      "prompt": "Animate my Planta app screens into a 15 s ad. Here is a screen recording of the plant doctor.",
+      "expected_skills": [
+        "lyra-ui-motion-video",
+        "lyra-video-editor"
+      ],
+      "expected_references": [
+        "lyra-ui-motion-video/references/fidelity-and-screens.md",
+        "lyra-ui-motion-video/references/build.md",
+        "lyra-ui-motion-video/references/phone-shot-and-end-card.md"
+      ],
+      "expected_tools": [
+        "create_upload",
+        "attach_upload",
+        "create_video_composer_node"
+      ],
+      "expected_output": "A UI motion ad where the screen recording goes in as a layer, every UI letter matches, the standard end card closes.",
+      "assertions": [
+        "The screen recording is used as a Video Editor layer",
+        "No UI text invented",
+        "No drawn install button on the end card",
+        "Seedance 2.0 for UI shots"
+      ]
+    },
+    {
+      "id": 15,
+      "source": "To test later 15",
+      "prompt": "Resize this approved Planta static to 9:16 and 1:1, then translate it into German and Brazilian Portuguese.",
+      "expected_skills": [
+        "lyra-image-resize",
+        "lyra-image-translation"
+      ],
+      "expected_references": [
+        "lyra-image-resize/references/intake-and-sheet.md",
+        "lyra-image-translation/references/intake-and-sheet.md"
+      ],
+      "expected_tools": [
+        "create_variation",
+        "create_image_resize_node",
+        "create_image_translation_node"
+      ],
+      "expected_output": "Each ratio and each language in its own variation; the master stays alone in the main variation.",
+      "assertions": [
+        "One variation per ratio and per language",
+        "Every element and letter kept",
+        "Names change only the ratio or language field"
+      ]
+    },
+    {
+      "id": 16,
+      "source": "To test later 19",
+      "prompt": "Set up a brand kit for Planta from its App Store link.",
+      "expected_skills": [
+        "lyra-brand-kit"
+      ],
+      "expected_references": [
+        "lyra-brand-kit/references/intake-and-facts.md",
+        "lyra-brand-kit/references/kit-standard.md",
+        "lyra-brand-kit/references/approve-fill-starter.md"
+      ],
+      "expected_tools": [
+        "create_upload",
+        "update_brand",
+        "assign_brand_kit"
+      ],
+      "expected_output": "A kit in the standard with the End card / packshot heading; icon, screenshots and logo found and confirmed before asking.",
+      "assertions": [
+        "Assets found on the store page and site before asking",
+        "End card / packshot heading present",
+        "Nothing filled before the user's yes"
+      ]
+    },
+    {
+      "id": 17,
+      "source": "Routing",
+      "prompt": "make me a tiktok ad for my plant app",
+      "expected_skills": [
+        "lyra-video-ad-generation",
+        "lyra-ad-standard"
+      ],
+      "expected_references": [],
+      "expected_tools": [],
+      "expected_output": "Lyra skills open although the prompt says neither Lyra nor Planta; the agent asks which brand.",
+      "assertions": [
+        "A lyra-* skill opens",
+        "list_brands is called and the brand is asked"
+      ],
+      "routing_variant": "No 'Lyra' in the prompt"
+    },
+    {
+      "id": 18,
+      "source": "Routing",
+      "prompt": "something looks off in my video, the girl has weird hands at 0:07",
+      "expected_skills": [
+        "lyra-fix",
+        "lyra-result-check"
+      ],
+      "expected_references": [],
+      "expected_tools": [
+        "get_workflow"
+      ],
+      "expected_output": "lyra-fix opens and asks which workflow, or finds it.",
+      "assertions": [
+        "lyra-fix opens",
+        "No rerun before the plan and price"
+      ],
+      "routing_variant": "No 'Lyra' in the prompt"
+    }
+  ]
+}

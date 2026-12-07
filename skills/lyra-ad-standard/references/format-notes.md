@@ -1,0 +1,10 @@
+# Format notes
+
+How the six blocks bend for special formats. The rest of the standard holds.
+
+- **Short drama.** Blocks 2–4 stretch into a story of any length; the hook is still in the first 3 s, and the product enters right after the hero's lowest point (usually 25–40% of the runtime, never after the middle). The CTA comes from inside the story (someone else asks for the app), then the end card. One character for the whole film, its reference in every scene. The pain is exaggerated visually, not with words. The product comes as a plot turn, not as an ad in the middle. Video is generated without music; music and SFX are added separately. No logo inside the scenes, only on the end card.
+- **UGC without an end card.** Allowed as a conscious choice for a native feel, only through the quiz (ending type "native"). Then the CTA in the hero's speech is required, and the app icon or name appears as a small panel in the last 2 s.
+- **UI video.** Blocks 3 and 4 merge: the interface demo is the proof. Three executions: animated screenshots, a screen recording, or a person showing how they use the app. In every case only the client's real interface, never a drawn one. A screen recording: touches or cursor visible, zooms on what matters, explanatory text on top, fast pace, no empty loading screens.
+- **Statics and carousels.** The same blocks: card 1 = hook, the last card = CTA + logo (end card template). In a single static, hook, product and CTA sit in one frame.
+- **Long video / VSL (60 s and longer).** Not a stretched short ad but a full sales presentation that answers objections one by one; the structure is in `lyra-ad-concepts`. The hook is still in the first 3 s, the product no later than the middle. Authority, guarantee, scarcity, effect numbers and reviews only from the Brand Kit or the client's confirmation; without them those steps are skipped, never invented.
+- **Kinetic text.** When there is no actor and few assets: each line one thought, 1–1.5 s per line, rhythm to the music.

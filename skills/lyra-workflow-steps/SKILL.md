@@ -1,0 +1,45 @@
+---
+name: lyra-workflow-steps
+description: The 8 steps every Lyra build follows, for videos and images alike - context and the intake quiz, concept and plan, one approval message with the cost, build, the pre-run check, credits and run, run and report, verify - plus variations instead of new workflows, two different people A and B, picking results, links in reports, follow-ups, failures, base prompt rules and the common mistakes. Read it at the start of any Lyra ad build, together with the base skill of the format (lyra-video-ad-generation or lyra-static-image-generation). Not used on its own.
+---
+
+# lyra-workflow-steps
+
+How every Lyra skill works, whatever it makes. The base skill of the format adds what is specific: the quiz questions, the plan example, the canvas sections, the run order, prices, prompt rules and quality gates (`lyra-video-ad-generation` for video, `lyra-static-image-generation` for images). Open each reference only at the step that names it.
+
+**Deliverable:** a Lyra workflow in which every planned node has been generated. The user opens the canvas and finds the results, the prompts that produced them, and a graph they can edit and rerun for the next app, angle, size or market.
+
+**Whose instructions win:** (1) the user's explicit instructions in this chat · (2) the skills' best practices and defaults · (3) the Brand Kit: real app facts, claims, value proposition, features, audience, colors. Best practices are defaults, not rules for the user. When a user's choice will likely hurt the result, follow it and say once in the plan what you'd do instead and why; don't argue twice. When a choice breaks a hard limit, explain and offer the closest build that works.
+
+## The 8 steps, in order
+
+1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site. `references/context.md`.
+2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
+3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance. The yes also starts the run. Nothing is created in Lyra before it.
+4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
+5. **Pre-run check** right before every `run_node`: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
+6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question. `references/plan-and-approval.md`.
+7. **Run and report.** Stage by stage, status lines while waiting, picked results set by you, the final labelled "FINAL · …", the right links, the real spend; then `lyra-result-check` straight away. `references/build-and-run.md`.
+8. **Verify** the final assets against the base skill's quality gates; fix only what fails, within the budget, with its credits.
+
+## Gotchas
+
+- **Never a separate question about money or about running:** the cost is in the one approval message, and its yes starts the run.
+- **Never `run_node` on a running node:** that is a second paid run. Poll `get_run_results`.
+- **Never trust a graph you built a few minutes ago:** the user edits the canvas, and an edit can drop connections. `get_workflow` before every run.
+- **Count 2 is not a choice:** it returns the same face twice. Two different people are two nodes with two prompts (`references/two-people.md`).
+- **A new version is a variation, not a new workflow.** Check the Video Editor right after `create_variation`: it can come out empty.
+- **Ask the user to close an open canvas** before editing it through the tools: an open tab can write its old state over the edits.
+- **Set picked results yourself;** don't send the user to tick them in Lyra.
+- **Never describe or grade a result you haven't seen.**
+- **Only two kinds of link:** the workflow link and the file's `browser_url`; never signed file links.
+
+## Reference files
+
+| File | Read when |
+|---|---|
+| `references/context.md` | Step 1: the Brand Kit, the app card, the quiz form, files and the logo in |
+| `references/plan-and-approval.md` | Steps 2, 3, 6: the concept, explaining it in plain words, the plan table, approval, credits |
+| `references/build-and-run.md` | Steps 4, 5, 7, 8: build, variations, the pre-run check, run, picking results, links, report, follow-ups, failures |
+| `references/two-people.md` | any ad with a generated person: two different people A and B, connections and switching |
+| `references/prompt-rules-and-mistakes.md` | writing any prompt; the common mistakes before a run |

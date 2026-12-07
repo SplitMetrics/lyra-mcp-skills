@@ -1,0 +1,47 @@
+---
+name: lyra-short-drama-staging
+description: Stages an approved short drama story for AI video and builds it in Lyra - splits it into as few whole generations (takes) as the model can hold, fixes the opening and held frame of every take and the seams between them before writing any take, writes a take card for each (what the camera sees first, whose face proves what, the other person's action, two signals, the held frame), then the build sheet, the cast and location images, the clip prompts on Seedance, voices, music, the Video Editor and the cutdowns. Use after lyra-short-drama, or for "stage this drama", "storyboard this story", "turn the beat sheet into clips", "build the drama in Lyra", "takes and keyframes for this script", or any finished drama script, synopsis-based script or older staging plan to produce.
+---
+
+# lyra-short-drama-staging
+
+Turns a finished short drama story into a film in Lyra made of **the fewest generations that will do**. Where two generations meet is where a generated film looks most fake, so every take is as long a piece as the model can carry, written in enough detail to come out right the first time and to cut cleanly against the takes on either side. The order of work is **frames before takes**: first we fix the frames where takes meet, then we write what happens between them. The story comes from `lyra-short-drama`; this skill doesn't rewrite it silently and doesn't accept it blindly either: it thinks through every take, hook and seam and **proposes** (an extra take, a different way in), and the user decides.
+
+**Other skills.** The 8 steps of every build (approval with the cost, pre-run check, run and report): `lyra-workflow-steps`. Core video rules (models, prices, audio, app UI, consistency, errors, de-slop): `lyra-video-ad-generation`. Canvas: `lyra-workflow-layout`, before the first `run_node`. Assembly, captions, cutdowns: `lyra-video-editor`. After the render: `lyra-result-check`. End card: `lyra-ad-standard`.
+
+**Fixed:** the approved story's drop, the app's entry and the ending; approved lines, cast and claims; the Brand Kit's facts; no generated text, UI, logos or badges; no music inside a clip where someone speaks; the user's explicit choices.
+
+## How to work
+
+1. **Inputs.** A beat sheet, a written script, a synopsis or an older staging plan; it needs a hero, events, the app's entry and an ending (only a topic → stop and offer `lyra-short-drama`). Plus the app and category, platform and length, the look, the language, 9:16, the model's length ceiling (`list_node_configs`; Seedance 2.5 up to 30 s, 2.0 up to 15 s). From a synopsis or unbroken text, first a **quick plan** in chat (takes as a list, total seconds, 3–5 proposals with cost, what's missing) and wait for "ok".
+2. **Split into takes** (`references/takes.md`): a new take only for a new place or the length ceiling.
+3. **The frame chain** (`references/seams.md`): the opening and held frame of every take and every seam, before any take is written. Read the seam lines alone, in order: a story should come out.
+4. **Time per take:** a table of take, type, seconds and reason; the two or three takes that carry the film get the model's full length; when the total overflows, shorten the win and keep the pain.
+5. **Write each take** between its frames with its take card (`references/take-card.md`, `references/frame-grammar.md`), then the **staging plan** for approval (`references/staging-docs.md`), with the decisions and proposals.
+6. **After "ok": the build sheet** (English, one row per generation) and the build in Lyra: cast and places, phone images, clips, voices, music, Video Editors (`references/build-in-lyra.md`, `references/cast-and-consistency.md`, `references/clip-prompts.md`).
+7. **Run with two stops:** the cast (A and B per person, shown in the chat, the user picks) and a pilot take; then the rest. Report, then `lyra-result-check`. Checks and naming: `references/checks.md`.
+
+## Gotchas
+
+- **One generation, one place:** a second location inside a take almost always breaks it. Parallel action (she overhears him) stays in one take, both faces in it.
+- **A video model fills every second you give it:** set a take's length by its type, not by the beat sheet's timing.
+- **Movement that runs through a cut looks like a glitch:** a take ends still, the next one moves. Keep speech and sharp sounds out of a take's first and last 1–2 s.
+- **Never give a take its neighbour's frame as a reference:** the model copies it.
+- **Every face the take depends on gets a close-up of its own, named in the prompt;** someone seen from behind or as a silhouette doesn't count.
+- **Geography breaks quietly:** write where each object stands relative to the camera and the hero (a leaf can't fall on the keyboard from a plant behind her).
+- **Show the choices in the chat.** After the cast runs, show A and B of each person with `show_run_results` and ask which; never leave the user to look in the nodes. Set the pick yourself.
+- **The phone screen only from the real logo or screenshots,** else turned away; no notifications or OS UI; no feature names on cards.
+
+## Reference files
+
+| File | Read when |
+|---|---|
+| `references/takes.md` | splitting the story into generations, take types and their seconds |
+| `references/seams.md` | the frame chain: opening and held frames, seams, the seam readout |
+| `references/take-card.md` | writing a take: the three questions, the usual first-pass problems |
+| `references/frame-grammar.md` | direction, together or apart, shot sizes, the listener, situation patterns, whole-film audits, the take checklist |
+| `references/staging-docs.md` | the staging plan and build sheet templates, decisions and proposals |
+| `references/cast-and-consistency.md` | character cards, sheets A and B, place images, references per take, the phone moment, voices |
+| `references/build-in-lyra.md` | the graph per look, the pilot gate, run order, Video Editor, layout, cutdowns |
+| `references/clip-prompts.md` | the look and style anchors, dialogue modes, voice lock, prompt rules, patterns, music, captions, cards |
+| `references/checks.md` | de-slop, common mistakes, quality gates, naming, after the test |

@@ -128,11 +128,23 @@ def check_skill_references(skill: Skill) -> str | None:
     return None
 
 
+# A reference file of another skill, like ../lyra-ad-standard/references/hook.md.
+OTHER_SKILL_PREFIX_PATTERN = re.compile(r"\.\./(lyra-[a-z0-9]+(?:-[a-z0-9]+)*)/")
+
+
 def check_reference_paths_relative(skill: Skill) -> str | None:
-    """Check reference files are mentioned by a path relative to the skill folder, like references/audio.md."""
-    bad = sorted({f"{prefix}references/{name}" for prefix, name in skill.reference_mentions() if prefix})
+    """Check reference files are mentioned by a path relative to the skill folder, like references/audio.md,
+    or as another skill's file, like ../lyra-ad-standard/references/hook.md, which must exist."""
+    bad = sorted({
+        f"{prefix}references/{name}"
+        for prefix, name in skill.reference_mentions()
+        if prefix and not (
+            (match := OTHER_SKILL_PREFIX_PATTERN.fullmatch(prefix))
+            and (SKILLS_DIR / match.group(1) / "references" / name).is_file()
+        )
+    })
     if bad:
-        return f"reference paths must be relative to the skill folder, like references/<name>.md: {', '.join(bad)}"
+        return f"reference paths must be relative to the skill folder, like references/<name>.md, or point to an existing file of another skill, like ../lyra-x/references/<name>.md: {', '.join(bad)}"
     return None
 
 
