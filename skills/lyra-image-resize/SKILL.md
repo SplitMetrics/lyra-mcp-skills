@@ -24,7 +24,7 @@ Takes an image that is already approved (a static ad, carousel cards, an end car
 
 ## Defaults (say them, don't ask)
 
-The full Meta set (the master + 9:16 + 1:1) · every element kept, texts identical · a 9:16 that follows the Reels zones, so it serves Stories and Reels · a route per image and ratio · Nano Banana 2 at 2K for the Image Resize node, Nano Banana Pro at 2K for recompose and rebuild (4K for small text, a readable screen or a close face) · count 1 per ratio · **each ratio in its own Lyra variation**, the main variation keeps only the master · languages before sizes · the approved source never edited or overwritten.
+The full Meta set (the master + 9:16 + 1:1) · every element kept, texts identical · a 9:16 that follows the Reels zones, so it serves Stories and Reels · a route per image and ratio · Nano Banana Pro at 2K for every route, the Image Resize node included (4K for small text, a readable screen or a close face); Nano Banana 2.1 only for the strips 1:4, 1:8, 4:1, 8:1, which Pro does not have · count 1 per ratio · **each ratio in its own Lyra variation**, the main variation keeps only the master · languages before sizes · the approved source never edited or overwritten.
 
 ## Gotchas
 

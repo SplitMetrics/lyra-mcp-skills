@@ -43,7 +43,7 @@ Names: the source's Ads Manager name (`lyra-ad-standard`) with only the ratio ch
 | The logo warped or redrawn | Logo upload connected again (B, C); a clean corner for the designer if it fails |
 | `1.91:1` sent to the node | Only listed ratios; 16:9 with the trim margin, trimmed at export |
 | A banner with everything shrunk to fit | Strip plan with the user's decision on what goes in; designer for the exact pixels |
-| Nano Banana 2 resize judged as the final realism of a person | People and screens through Pro (Route B) |
+| A Nano Banana 2.1 resize judged as the final realism of a person | Every ratio Pro lists runs on Pro; people and screens that the node moved: Pro recompose (Route B) |
 | Sizes made before the language was checked | Languages first, approved, then sizes |
 | Sizes left stale after the source was regenerated | Rerun them; say it in the report |
 | One failed ratio fixed by rerunning the whole resize node | Route B for that ratio only |

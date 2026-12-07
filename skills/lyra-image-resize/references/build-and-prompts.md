@@ -6,18 +6,18 @@ The user's explicit choices override any row. Models and prices: `../lyra-static
 
 | If the image is | Graph | Models |
 |---|---|---|
-| **A static with a simple layout, small steps (default)** | approved source (selected result) → **Image Resize node** with the ratios of that route (listed values), the instruction filled from the Resize sheet when the field is reachable → one output per ratio → check → misses fixed with a Pro recompose node for that ratio | nano-banana-2 · nano-banana-pro |
+| **A static with a simple layout, small steps (default)** | approved source (selected result) → **Image Resize node** with the ratios of that route (listed values), the instruction filled from the Resize sheet when the field is reachable → one output per ratio → check → misses fixed with a Pro recompose node for that ratio | nano-banana-pro |
 | **A person, a face or hands large in the frame; the hero ad; an orientation flip with several text blocks** | approved source → **one Pro recompose node per ratio** (the ratio set in the node, 2K), the source connected as [Image1] | nano-banana-pro |
 | **An image with app UI** (phone shot, UI card, in-app proof) | approved source as [Image1] + the screenshot upload as [Image2] (+ the logo as [Image3]) → one Pro recompose node per ratio, 4K when the screen must be read → word-by-word screen check | nano-banana-pro |
 | **The source was built in this workflow and the layout changes completely** | **one Pro rebuild node per ratio**: the original prompt with only the layout part rewritten for the ratio, the same references connected, the approved image as a style reference ("[ImageN] is a style reference only: copy its palette, light, type style and grading; not its layout") | nano-banana-pro |
-| **A carousel** (N cards) | per card the same route and the same plan; rebuilt sets through the split pipeline of `lyra-carousel` (the script's layout lines rewritten once for the ratio, the anchors unchanged) | nano-banana-2 / nano-banana-pro |
-| **1.91:1** (link ads, Google landscape) | Route A or B at **16:9** with the top and bottom ~4% clear → the designer (or the export step) trims to 1200×628 | nano-banana-2 / nano-banana-pro |
-| **Banners and strips** (4:1, 8:1, 1:4, 1:8) | the inventory decision with the user → **Image Resize node** at the strip ratio with the strip plan → check at the banner's real size → the designer trims to exact pixels | nano-banana-2 |
+| **A carousel** (N cards) | per card the same route and the same plan; rebuilt sets through the split pipeline of `lyra-carousel` (the script's layout lines rewritten once for the ratio, the anchors unchanged) | nano-banana-pro |
+| **1.91:1** (link ads, Google landscape) | Route A or B at **16:9** with the top and bottom ~4% clear → the designer (or the export step) trims to 1200×628 | nano-banana-pro |
+| **Banners and strips** (4:1, 8:1, 1:4, 1:8) | the inventory decision with the user → **Image Resize node** at the strip ratio with the strip plan → check at the banner's real size → the designer trims to exact pixels | nano-banana-2.1 (Pro has no strip ratios) |
 | **An end card or text card for a video** | Route B (or A for a plain card) at the video's ratio; the store badge stays a layer in the Video Editor, never generated | nano-banana-pro · video_composer |
 | **Store screenshot sets** | `lyra-ui-motion-video` (Store screenshot sets); exact pixels by the designer | nano-banana-pro |
 | **Pixel-exact asset** (legal-approved pack shot, logo lockup) | Route D: a plain crop or the designer's canvas; no generation | — |
-| **Languages × sizes** | languages first at the master ratio (`lyra-image-translation`), approved, then each language resized here; count languages × ratios and say the total before running | nano-banana-2 · nano-banana-pro |
-| **Many images, many ratios, tight budget** | Route A for every image in one node each → only the misses get a Pro node; Pro recompose only for images with a person or UI | nano-banana-2 → nano-banana-pro |
+| **Languages × sizes** | languages first at the master ratio (`lyra-image-translation`), approved, then each language resized here; count languages × ratios and say the total before running | nano-banana-pro |
+| **Many images, many ratios, tight budget** (only when the user picks the cheaper option in the quiz) | Route A on Nano Banana 2.1 at 1K for every image, one node each → only the misses get a Pro node; images with a person or UI stay on Pro | nano-banana-2.1 → nano-banana-pro |
 
 **Plan example** (`lyra-workflow-steps` Step 2 table, fictional budgeting app Coinly, one approved 4:5 static, full Meta set + 1.91:1, each ratio in its own variation):
 
@@ -28,7 +28,7 @@ The user's explicit choices override any row. Models and prices: `../lyra-static
 | 3 | Screenshot: check-in | upload image (existing) | — | — |
 | 4 | Logo | upload image (existing) | — | — |
 | 5 | C1 · 9:16 · Stories + Reels | image · nano-banana-pro · 9:16 · 4K | 2 ([Image1] source), 3 ([Image2] screen), 4 ([Image3] logo) | 1 |
-| 6 | Resize C1 · 1:1 | image resize · google/nano-banana-2 · 1:1 | 2 | 2 |
+| 6 | Resize C1 · 1:1 | image resize · google/nano-banana-pro · 1:1 | 2 | 2 |
 | 7 | C1 · 16:9 for 1.91:1 | image · nano-banana-pro · 16:9 · 2K | 2, 3, 4 | 2 |
 
 Node 5 is the pilot (the person and the readable screen make it the hardest); node 6 is a small step on Route A; node 7 is a flip on Route B, trimmed to 1.91:1 at export.
