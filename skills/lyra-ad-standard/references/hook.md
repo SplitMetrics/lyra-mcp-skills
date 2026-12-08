@@ -9,7 +9,7 @@ Each layer covers its own way of watching.
 | Layer | Why | Rule |
 |---|---|---|
 | First-frame visual | Works without sound and before the text is read | One focal point; an action or an anomaly already in frame 0; no intro cards, no logo |
-| On-screen text | For viewers with the sound off | A second hook, not a caption: one full first-person sentence with a concrete stake and a withheld reason, readable in 2–3 s (about 8–14 words, two lines); adds to the speech instead of repeating it; in a free zone, never over the face |
+| On-screen text | For viewers with the sound off | A second hook, not a caption: one full first-person sentence with a concrete stake and a withheld reason, readable in 2–3 s; with a spoken hook short (up to about 40 characters, one line), with no speech in the hook the full sentence (about 8–14 words, two lines); adds to the speech instead of repeating it; in a free zone, never over the face |
 | Speech | The main carrier of the idea with sound | From the first second; about 6–12 words; concrete (a number, an object, a moment), never general words |
 | Sound | A second stop for viewers with sound | The sound of an action (a click, a hit, a notification) or the voice coming in sharply; no silence at the start |
 

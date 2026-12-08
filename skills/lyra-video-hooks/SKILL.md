@@ -55,7 +55,7 @@ Cold traffic · about 30 hooks scored, 4 built · 9:16 · Reels / TikTok · Engl
 
 - Four hooks with the highest scores are usually one idea in four wordings: pick by Pass 3, not by score alone.
 - **Never show a pick without its score:** each of the four with its score out of 12 and what it tests; "safe pick, strange one" without numbers is not the rubric.
-- **On-screen hook text ≤ 40 characters**; a longer line goes to the VO, the text gets the short version.
+- **On-screen hook text, length by the sound:** a spoken hook → up to about 40 characters (a longer line goes to the VO, the text gets the short version); no speech in the hook → the full sentence, about 8–14 words in two lines (`lyra-ad-standard`).
 - **Read the brand's earlier hooks first** (`list_workflows`, the hook banks and scripts): no line, number device or routine from them again ("plant number four", "every Sunday"), and no stock device the category is full of.
 - On-screen text that captions the picture or repeats the VO: it must be its own hook (criterion 5).
 - A strong hook that needs its own body is a new concept, not a hook variant: bank it.
