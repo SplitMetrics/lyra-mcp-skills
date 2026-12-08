@@ -64,7 +64,7 @@ For each concept, one block: the name, the hypothesis line, awareness level · f
 
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - Choosing frameworks: `references/frameworks.md` (the full entries, not only the table above)
 - Choosing the execution: `references/formats.md` and `references/executions.md`

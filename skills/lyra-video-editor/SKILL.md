@@ -36,9 +36,22 @@ The assembly and finishing skill for every Lyra video. The video skills (`lyra-v
 - **The end card is never silent:** silence in the last 2–3 s is the most common defect in tests. Measure the last 2 s before you report.
 - **One text at a time:** a CTA panel and the captions never say the same words together.
 
+## The finished video, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
+
+- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
+- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
+- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
+- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
+- **Hook text** on screen from the first frame, 40 characters at most.
+- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
+- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
+- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
+
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - Before building the edit: `references/editor-facts.md` and `references/plan-and-build.md`
 - Captions (when the user said yes): `references/captions.md`

@@ -33,9 +33,19 @@ Meta Feed · 4:5 master (9:16 for Stories / Reels, 1:1 when asked); other ratios
 - **Image Translation never on images with UI:** localized screenshots and text written in that language, a new Pro node.
 - **Transparent background:** not on Nano Banana Pro; GPT Image 2 with `background: transparent`.
 
+## The finished image, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
+
+- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
+- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
+- **The same person, palette and type** on every card and size.
+- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
+- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
+
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - The quiz and the plan: `references/static-steps.md` and `references/models.md`
 - The concept and the look: `references/statics-concept-and-look.md`

@@ -41,10 +41,14 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **Look at the brand's uploads yourself** (open each file's `browser_url`) before asking the user to send screens or a logo.
 - **Format skills:** a story of 30 s or longer (drama, cartoon, animated story, mini-series) → `lyra-short-drama`, then `lyra-short-drama-staging` for the build; UGC → `lyra-ugc-video`; hooks → `lyra-video-hooks`; a competitor's ad → `lyra-copy-competitor-ad`; fixing a finished ad → `lyra-fix`.
 - **Only two kinds of link:** the workflow link and the file's `browser_url`; never signed file links.
+- **Done means rendered and checked:** the final render (or the picked images) exists and `lyra-result-check` ran on it. A turn never ends on a half-built ad in silence: anything left (a render not run, a fix not made, a reply that broke off) is the first line of the next message, with the next step.
+- **Back to main:** work in a new variation ends with `switch_variation` back to the original, and the report names both variations. The node tools only edit the main variation, so say which one is open while working.
+- **Real spend next to the estimate** in every report ("spent 710, approved ≈640"); over by more than 15% → say why in one line.
+- **Read skill files one at a time:** reads sent together have come back empty.
 
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - Step 1: `references/context.md`
 - Steps 2, 3 and 6: `references/plan-and-approval.md`

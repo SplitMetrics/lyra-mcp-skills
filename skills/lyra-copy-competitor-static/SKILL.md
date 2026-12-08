@@ -37,9 +37,19 @@ Both modes offered, Claude recommends one · the reference's ratio and placement
 - **A chat, post or review in the static is stylised and ours:** never a copy of iOS, WhatsApp or Instagram UI; a review or rating only when real and in the kit.
 - **Check every letter** at phone size before the user sees the result; a block that keeps failing → Ideogram test or a clean zone for the designer.
 
+## The finished image, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
+
+- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`../lyra-static-image-generation/references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
+- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
+- **The same person, palette and type** on every card and size.
+- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
+- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
+
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - The reference: `references/static-analysis-standard.md` and `references/analysis.md`
 - Before writing: `references/copy-rules.md` and `references/transfer-map-texts-prompt.md`

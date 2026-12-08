@@ -38,9 +38,22 @@ Reels / TikTok · 9:16 · 15 s (6 to 20 s for social) · English · no person on
 - **Seedance by default for video:** Seedance 2.0 with frames for every UI shot, 2.5 for person-led clips; the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); no Kling, Veo or other video models without the user's yes (Kling 3.0 Motion Control only to repeat a person's movement exactly, never for UI).
 - **Image Translation never on UI screenshots:** localized app screenshots, only captions written per language.
 
+## The finished video, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
+
+- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
+- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
+- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
+- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
+- **Hook text** on screen from the first frame, 40 characters at most.
+- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
+- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
+- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
+
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
 
 - Every screen: `references/fidelity-and-screens.md`
 - A phone in a hand or an end card: `references/phone-shot-and-end-card.md`

@@ -34,7 +34,7 @@ In Lyra every version of a finished creative is a **variation** of its workflow:
 4. Write the change in with `update_node`, only on the nodes that carry the changed layers (layer map below). Everything else stays word for word. Another segment or market with its own kit → `assign_brand_kit` on this variation (each variation has its own).
 5. Read the price on the nodes that will rerun and put it in the approval message (`lyra-workflow-steps` Step 6: one question, then run everything). Unchanged nodes keep the copied results.
 6. Repeat from step 2 for the next version (always copy from the original, not from another version).
-7. When done, `switch_variation` back to the original if the user wants it shown first, and say which variation holds which version.
+7. When done, always `switch_variation` back to the original (it stays main, the control), and say which variation holds which version.
 
 ### The layer map: which nodes to update, what to rerun
 

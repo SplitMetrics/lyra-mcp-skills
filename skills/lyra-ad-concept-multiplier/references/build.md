@@ -28,11 +28,11 @@ In Lyra every version of a creative is a **variation** of its workflow: the **Cr
 2. Put the notes ("Concept card" or "Concept DNA", "Angle bank" or "Reason bank", "Multiplier sheet") in the original's Sources Section before copying, so every variation carries them (notes don't feed generation).
 3. `create_variation` with `copy_from_variation_uuid` = the original and `title` = code, angle or reason, person or situation, language: "C1 · A2 · teacher · EN", "C1 · A1 · R2 · takeout costs · office kitchen · EN". The copy carries the original's results, so what doesn't change (music, end card, screenshots, and in mode B the character) never reruns.
 4. `switch_variation` to it (Lyra renames the workflow after the main variation; tell the user which one is open), then `get_workflow`.
-5. Write the angle or reason in with `update_node`, by the node map below. New nodes if needed (a character in mode A, a scene image, a new screenshot upload, a phone shot, hook clips and their Video Editors), connected at build time with `connect_nodes`; `disconnect_nodes` an image of the old place or old person from the clip if it would pull them in.
+5. Write the angle or reason in with `update_node`, by the node map below. New nodes if needed (a character in mode A, a scene image, a new screenshot upload, a phone shot, hook clips and their Video Editors), connected at build time with `connect_nodes`; `disconnect_nodes` an image of the old place or old person from the clip if it would pull them in. **The proof beat changes with the reason:** the words promise a new result ("moved her to the window, new leaf"), so the frame must show it, by a new proof shot or a reused insert that shows exactly that; a proof line over a shot of something else is a fail.
 6. `get_workflow` on the variation and search every prompt for the old one: the old pain words, the old place, old props, old lines, and in mode A the old person. One forgotten line puts two ads in one.
 7. Read the price on the nodes that will rerun and put it in the approval message (`lyra-workflow-steps` Step 6: one question, then run everything). Unchanged nodes keep the copied results.
 8. Repeat from step 3 for the next one (always copy from the original, never from another variation).
-9. When done, `switch_variation` back to the original if the user wants it shown first, and say which variation holds which angle or reason.
+9. When done, always `switch_variation` back to the original (it stays main, the control), and say which variation holds which angle or reason.
 
 ### The node map: what to update, what reruns
 
