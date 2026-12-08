@@ -62,6 +62,15 @@ For each concept, one block: the name, the hypothesis line, awareness level · f
 - Placeholder numbers and reviews in the examples are placeholders: in a real script only the Brand Kit's.
 - Rules stay soft and few. A hard rule ("never show the product before…") clashes with the next new format and nobody remembers why it was there.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Choosing frameworks: `references/frameworks.md` (the full entries, not only the table above)
+- Choosing the execution: `references/formats.md` and `references/executions.md`
+- Writing each concept card: `../lyra-ad-standard/references/concept-angle-hook.md`
+- Before showing the outline: `references/outline-and-swipe.md`
+
 ## Reference files
 
 | File | Read when |
