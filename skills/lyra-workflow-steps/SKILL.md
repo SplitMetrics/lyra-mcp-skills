@@ -30,6 +30,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **Count 2 is not a choice:** it returns the same face twice. Two different people are two nodes with two prompts (`references/two-people.md`).
 - **A new version is a variation, not a new workflow.** Check the Video Editor right after `create_variation`: it can come out empty.
 - **Ask the user to close an open canvas** before editing it through the tools: an open tab can write its old state over the edits.
+- **A skill file that comes back empty:** read it again at once; still empty → say in the next message which file didn't load, never go on as if you had read it.
 - **Set picked results yourself;** don't send the user to tick them in Lyra.
 - **Every question is a card** (the client's question tool), the recommended option first: the quiz, the approval, the character pick, modes, fixes. Never a question in plain text when the tool exists.
 - **Two characters, the user picks:** A and B run first and are shown in the chat; the person's stages wait for the pick (`references/two-people.md`).
