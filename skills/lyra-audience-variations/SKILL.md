@@ -33,7 +33,7 @@ Takes a video ad that works (a Lyra workflow, a finished video, or a concept abo
 - **Different enough to count:** the tested difference reads at thumbnail size in the first second. A new T-shirt color teaches nothing.
 - **The one-story test:** the layers still tell one life (a nurse needs the scrubs, the morning light and the tiredness).
 - **Copied results stay** in a variation: rerun only the nodes that carry the changed layer, and read their prices before the approval.
-- **Seedance only for video** (2.5 for people, 2.0 for stylized and UI); an original made on another model gets its versions on Seedance, said once in the plan. The one exception: Kling 3.0 Motion Control when the original's movement must be repeated exactly.
+- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); an original made on another model gets its versions on Seedance, said once in the plan. The one exception: Kling 3.0 Motion Control when the original's movement must be repeated exactly.
 - **A version for another segment changes the concept's segment part** in the Ads Manager name; motivation and awareness level stay.
 
 ## Reference files

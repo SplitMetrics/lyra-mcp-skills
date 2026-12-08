@@ -35,7 +35,7 @@ Reels / TikTok · 9:16 · 15 s (6 to 20 s for social) · English · no person on
 - **Check every combined image against the screenshot** before any video is made from it. A wrong letter in a frame becomes a wrong letter in the whole video.
 - **The more UI, the shorter the clip and the lower the rung.** Anything read word for word that keeps failing goes in as the original file on top.
 - **Logo, icon and store badges are never generated**; no drawn install button on the end card, the arrow points to the platform's own.
-- **Seedance only for video:** Seedance 2.0 with frames for every UI shot, 2.5 for person-led clips; no Kling, Veo or other video models (Kling 3.0 Motion Control only to repeat a person's movement exactly, never for UI).
+- **Seedance by default for video:** Seedance 2.0 with frames for every UI shot, 2.5 for person-led clips; the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); no Kling, Veo or other video models without the user's yes (Kling 3.0 Motion Control only to repeat a person's movement exactly, never for UI).
 - **Image Translation never on UI screenshots:** localized app screenshots, only captions written per language.
 
 ## Reference files

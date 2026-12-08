@@ -50,7 +50,7 @@ Cold traffic · Reels / TikTok · 9:16 · 15 s, the end card included · English
 
 ## Gotchas
 
-- **Seedance 2.5 only for UGC**, never another video model, references only (its first / last frame fields error out). Cheaper on request: say faces and speech will lose quality and let the user decide.
+- **Seedance 2.5 recommended for UGC**, references only (its first / last frame fields error out). The model and quality are still a quiz question with prices, times and pros and cons (`../lyra-video-ad-generation/references/models.md` → Model choice); MiniMax H3 is the cheaper option for people (expressive, but its sound must be lowered in the edit).
 - **Music under the live voice can't be removed.** Every clip with speech says "Only her live in-camera speech and the room's natural sounds; no music, no background music, no soundtrack, no score"; our music, if any, goes in the Video Editor.
 - **The phone is the camera.** Every prompt says who holds it and how; it never mentions a second phone in the scene, and the screen faces her unless there is a real screenshot.
 - **A plastic image makes a plastic video.** Check skin and room on the character image before spending video credits.

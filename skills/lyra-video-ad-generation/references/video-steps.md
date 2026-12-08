@@ -17,7 +17,8 @@ When the user gives a task for a video, send the quiz (form and rules: `../lyra-
   8. **CTA / offer:** the Brand Kit's offer · a plain "Download" · other. The CTA sits inside the video, before the ending (`../lyra-ad-standard/references/cta.md`).
   8b. **Ending:** the standard end card (recommended) · native, ending on the person (CTA in the speech + the app icon as a small panel in the last 2 s) · both, for an A/B (`../lyra-ad-standard/references/end-card.md`).
   9. **Captions:** yes (recommended when someone speaks) · no.
-  10. **Model and quality:** Seedance 2.5, 720p (recommended, ≈ X credits) · 1080p (sharper faces and details, ≈ 2.4× the price) · a cheaper model.
+  10. **Model and quality (always asked):** Seedance 2.5 720p (recommended for people) · Seedance 2.0 · MiniMax H3 · Flux 3 Max · 1080p; each with this plan's price, the time per clip and one line of pros and cons (`models.md` → Model choice).
+- **Always in a video quiz**, whatever else is skipped: who is on screen (3) and model and quality (10).
 
 ## Step 2: the plan, a worked example
 
@@ -46,8 +47,8 @@ Connections specific to video: **first / last frame** from a generated image nee
 
 ## Step 7: run order and report
 
-Run order: sources → images → clips → Video Editor last. A video ad's final is the Video Editor result; clip links only when the user asks. Timing: images about 1 min, a Seedance clip 3 to 8 min, a Video Editor render 1 to 3 min.
+Run order: sources → images → clips → Video Editor last. A video ad's final is the Video Editor result; clip links only when the user asks. **Show it in the chat:** `show_run_results` for the final render, so the video plays right in the chat, then the links. The same after the characters and keyframes (each stage with images is shown in the chat). Timing: images about 1 min, a Seedance clip 3 to 8 min, a Video Editor render 1 to 3 min.
 
 Report:
-> Parla · video ad · "café": done. Video: {video url} · Workflow: https://app.lyra.splitmetrics.com/workflows/{uuid}. Spent {x} credits · balance {X}. Canvas: STEP 1 Script → STEP 2 Cast → STEP 3 Keyframes → STEP 4 Clips → STEP 5 Voiceover and music → STEP 6 Video Editor. Character A went into the clip; say "take B" to switch. Open the workflow to edit any prompt and rerun.
+> Parla · video ad · "café": done. Video: {video url} · Workflow: https://app.lyra.splitmetrics.com/workflows/{uuid}. Spent {x} credits · balance {X}. Canvas: STEP 1 Script → STEP 2 Cast → STEP 3 Keyframes → STEP 4 Clips → STEP 5 Voiceover and music → STEP 6 Video Editor. You picked Character A; B stays on the canvas. Open the workflow to edit any prompt and rerun.
 

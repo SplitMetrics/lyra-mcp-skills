@@ -18,7 +18,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
 5. **Pre-run check** right before every `run_node`: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
-6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question. `references/plan-and-approval.md`.
+6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question; the one planned stop is the character pick (A or B, shown in the chat). `references/plan-and-approval.md`.
 7. **Run and report.** Stage by stage, status lines while waiting, picked results set by you, the final labelled "FINAL · …", the right links, the real spend; then `lyra-result-check` straight away. **Load the skills themselves, not from memory:** `lyra-video-editor` before building any edit, `lyra-result-check` after every final render and after every fix. A check made without loading `lyra-result-check` doesn't count. `references/build-and-run.md`.
 8. **Verify** the final assets against the base skill's quality gates; fix only what fails, within the budget, with its credits.
 
@@ -31,6 +31,10 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **A new version is a variation, not a new workflow.** Check the Video Editor right after `create_variation`: it can come out empty.
 - **Ask the user to close an open canvas** before editing it through the tools: an open tab can write its old state over the edits.
 - **Set picked results yourself;** don't send the user to tick them in Lyra.
+- **Every question is a card** (the client's question tool), the recommended option first: the quiz, the approval, the character pick, modes, fixes. Never a question in plain text when the tool exists.
+- **Two characters, the user picks:** A and B run first and are shown in the chat; the person's stages wait for the pick (`references/two-people.md`).
+- **Show results in the chat:** `show_run_results` after every stage with images and after the final render.
+- **Video quiz always asks the model and quality,** with prices, time and pros and cons.
 - **Never describe or grade a result you haven't seen.** "I couldn't listen" is no reason to skip the sound: measure it (`lyra-result-check`).
 - **Don't recommend an angle the brand already has:** read its workflows first; the recommended option is the strongest angle not made yet.
 - **Look at the brand's uploads yourself** (open each file's `browser_url`) before asking the user to send screens or a logo.

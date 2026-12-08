@@ -2,7 +2,21 @@
 
 Always call `list_node_configs` first: it is the live source of models, durations, resolutions and limits.
 
-**Seedance only for video.** Every video clip in every Lyra skill is made on Seedance: **Seedance 2.5** for real people, UGC, speech, realism and 3D animation; **Seedance 2.0** for 2D illustration, flat cartoon, stylized, UI/UX, moving text and exact start / end frames. No Kling, Veo, Sora, Runway or other video models, even when cheaper or when a template uses them (switch the template's model to Seedance). **The one exception: Kling 3.0 Motion Control**, only when a movement must be repeated exactly from a video (a dance, a gesture, a walk), said in the plan. Another model only if the user insists on it, written in the plan as their choice. Say the price plainly: "This is the more expensive option, but it gives the best quality for this video." Give the cost in the plan (Credit prices below).
+**Seedance by default, the model is the user's choice.** The recommended model is Seedance: **Seedance 2.5** for real people, UGC, speech, realism and 3D animation; **Seedance 2.0** for 2D illustration, flat cartoon, stylized, UI/UX, moving text and exact start / end frames. Every video quiz asks the model and the quality (Model choice, below); the other options are MiniMax H3 and Flux 3 Max with their trade-offs. Kling, Veo, Sora, Runway and the rest are never offered or used without the user's explicit yes, even when cheaper or when a template uses them (switch the template's model to Seedance).
+
+## Model choice (a quiz question in every video skill)
+
+Always asked, never skipped: model and quality together in one card, the recommended option first. Each option: the price of this plan's clips, the time per clip, one line of pros and cons. From Lyra's node prices and an in-house test (Dec 2026: the same image and prompt, 8 s clips, UGC, a 3D mascot, hands with a product, an app screen):
+
+| Option | Price per second | Time per 8 s clip | Strong at | Weak at |
+|---|---|---|---|---|
+| **Seedance 2.5, 720p** (recommended for people) | 32.4 | 3.3–4.6 min | the most natural people and speech; recomposes the shot | small text on screens drifts; can cut between shots on its own |
+| Seedance 2.0, 720p (recommended for hands with a product, app screens, 2D) | 27 | 3–4.3 min | one continuous shot from an exact first frame; the cleanest small UI text; physics of hands and liquids | speech can end early with a silent tail |
+| MiniMax H3, 2K | 19.5 (12 at 768P) | 4.6–5.1 min | the cheapest; very expressive people and mascots; 2K | sound comes very loud (peaks near 0 dB, lower it in the edit); garbles small text |
+| Flux 3 Max, 720p | 25.5 | 7.3–8.9 min | smooth motion for mascots and simple actions; images as keyframes at set times | the slowest; quiet mono sound; jumps and odd grips in hand actions |
+| 1080p (any Seedance) | 2.4× the 720p price | a bit longer | sharper faces and details | the price |
+
+Example option: "Seedance 2.5, 720p (recommended) · ≈ 490 credits · ~4 min a clip · the most natural face and speech". Write the numbers for this plan, never the table. **The one exception: Kling 3.0 Motion Control**, only when a movement must be repeated exactly from a video (a dance, a gesture, a walk), said in the plan. Another model only on the user's choice, written in the plan. Say the price plainly: "This is the more expensive option, but it gives the best quality for this video." Give the cost in the plan (Credit prices below).
 
 **Cheaper, still Seedance** (one step at a time, show the new price): 720p instead of 1080p → shorter clips or fewer takes → drafts on **Seedance 2.0 Fast** or **Mini**, then only the winner rerun on 2.5 or 2.0. For people talking, say that faces and speech lose quality on the draft models and let the user decide.
 

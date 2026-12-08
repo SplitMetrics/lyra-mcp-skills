@@ -35,7 +35,7 @@ Mode recommended by Claude, the user picks · same length, ratio and platform as
 - **Look test on the whole video:** a viewer must not think ours is theirs. Change the person, place, palette or line until it passes.
 - **Their claims, footage, music, UI and people never go in.** Our screens come from our screenshots or our screen recording (used as a layer in the Video Editor); missing → look on the store pages and the official site, then ask.
 - **No "as in the reference" in a prompt.** Describe each shot in words; the model never sees their ad unless a video reference is connected on purpose (remake only, on request, with its job stated and a leak check).
-- **Seedance only for video** (2.5 for people, 2.0 for stylized and UI). The one exception: Kling 3.0 Motion Control when a signature movement must be repeated exactly, from footage we own.
+- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice). The one exception: Kling 3.0 Motion Control when a signature movement must be repeated exactly, from footage we own.
 - **Page links from Ad Library or TikTok are not files.** Ask for the downloaded file or an upload in Lyra; don't retry the link.
 
 ## Reference files
