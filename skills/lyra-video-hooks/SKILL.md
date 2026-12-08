@@ -69,8 +69,8 @@ Cold traffic · about 30 hooks scored, 4 built · 9:16 · Reels / TikTok · Engl
 
 The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
 
-- The pains: `references/pain-map-and-research.md`
-- Writing: `references/writing-one-hook.md`; scoring: `references/rubric-format-corrections.md`
+- The pains: `references/pain-map-and-research.md`, then the 20–30 situations: `references/stem-hooks.md`
+- Writing: `references/writing-one-hook.md` and `../lyra-ad-standard/references/hook.md`; scoring all ~30, not 10: `references/rubric-format-corrections.md`
 - Before showing the four: `references/common-mistakes.md`
 - Building the videos: `references/build.md`
 
