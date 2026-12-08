@@ -33,6 +33,8 @@ The assembly and finishing skill for every Lyra video. The video skills (`lyra-v
 - **The editor's brand-kit logo track didn't show in renders:** upload the logo and lay it as its own layer, then check it in the render.
 - **A screen recording the user gives** goes in as its own layer, as is.
 - **Keywords and text never over a face or on the caption band.**
+- **The end card is never silent:** silence in the last 2–3 s is the most common defect in tests. Measure the last 2 s before you report.
+- **One text at a time:** a CTA panel and the captions never say the same words together.
 
 ## Reference files
 

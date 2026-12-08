@@ -13,13 +13,13 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 ## The 8 steps, in order
 
-1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site. `references/context.md`.
+1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`.
 2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
 3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
 5. **Pre-run check** right before every `run_node`: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
 6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question. `references/plan-and-approval.md`.
-7. **Run and report.** Stage by stage, status lines while waiting, picked results set by you, the final labelled "FINAL · …", the right links, the real spend; then `lyra-result-check` straight away. `references/build-and-run.md`.
+7. **Run and report.** Stage by stage, status lines while waiting, picked results set by you, the final labelled "FINAL · …", the right links, the real spend; then `lyra-result-check` straight away. **Load the skills themselves, not from memory:** `lyra-video-editor` before building any edit, `lyra-result-check` after every final render and after every fix. A check made without loading `lyra-result-check` doesn't count. `references/build-and-run.md`.
 8. **Verify** the final assets against the base skill's quality gates; fix only what fails, within the budget, with its credits.
 
 ## Gotchas
@@ -31,7 +31,10 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **A new version is a variation, not a new workflow.** Check the Video Editor right after `create_variation`: it can come out empty.
 - **Ask the user to close an open canvas** before editing it through the tools: an open tab can write its old state over the edits.
 - **Set picked results yourself;** don't send the user to tick them in Lyra.
-- **Never describe or grade a result you haven't seen.**
+- **Never describe or grade a result you haven't seen.** "I couldn't listen" is no reason to skip the sound: measure it (`lyra-result-check`).
+- **Don't recommend an angle the brand already has:** read its workflows first; the recommended option is the strongest angle not made yet.
+- **Look at the brand's uploads yourself** (open each file's `browser_url`) before asking the user to send screens or a logo.
+- **Format skills:** a story of 30 s or longer (drama, cartoon, animated story, mini-series) → `lyra-short-drama`, then `lyra-short-drama-staging` for the build; UGC → `lyra-ugc-video`; hooks → `lyra-video-hooks`; a competitor's ad → `lyra-copy-competitor-ad`; fixing a finished ad → `lyra-fix`.
 - **Only two kinds of link:** the workflow link and the file's `browser_url`; never signed file links.
 
 ## Reference files

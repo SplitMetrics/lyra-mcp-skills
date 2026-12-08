@@ -16,9 +16,9 @@ The main video skill for Lyra: the core video rules (models, brief, audio, app U
 ## What is specific to video in the steps
 
 1. **Quiz:** the video question bank, the ending type included: `references/video-steps.md`.
-2. **Plan:** a worked node table, one clip by default and when to split, the stages: `references/video-steps.md`. The concept and the best way to build: `references/video-ads.md`. Prices: `references/models.md`.
+2. **Format skill first:** a story of 30 s or longer, a cartoon or an animated story → `lyra-short-drama` (the story) and `lyra-short-drama-staging` (the build); a person talking to camera → `lyra-ugc-video`. Load it before the plan. **Plan:** a worked node table, one clip by default and when to split, the stages: `references/video-steps.md`. The concept and the best way to build: `references/video-ads.md`. Prices: `references/models.md`.
 4. **Build:** the canvas sections for a video, frame links on frame models: `references/video-steps.md`. Prompts: `references/video-ads.md` → Prompt rules.
-7. **Run:** sources → images → clips → Video Editor last, the report example: `references/video-steps.md`. Then `lyra-result-check`.
+7. **Run:** sources → images → clips → Video Editor last (load `lyra-video-editor` for it), the report example: `references/video-steps.md`. Then load `lyra-result-check` and run it on the render.
 8. **Verify:** `references/video-ads.md` → Quality gates.
 
 ## Defaults (the quiz's recommended options; say them if the quiz is skipped)

@@ -30,10 +30,17 @@
 | Edits with the workflow open in a tab | Move the tab off first, reopen after |
 | Reports a render without looking at it | Edit check (Step 6), then `lyra-result-check` |
 | A 30 s cut made by cutting the master's VO mid-sentence | Its own short VO per version |
+| A silent end card (an ad without music, the speech ends before the card) | Room tone carried on unlooped, or a short sting; measure the last 2 s |
+| A flat end card on a plain background, no arrow | The template in `lyra-ad-standard`: the last frame blurred under a brand panel, icon, line, Download, arrow, badge |
+| A CTA panel with the same words the captions show at the same time | One text at a time: the panel says something else, or the captions carry it alone |
+| Captions cut mid-phrase ("dead in a", "when each") | Lines break at meaning: a whole phrase or clause per caption, never a dangling article or preposition |
+| Captions over a phone insert | Move them off the screen for the insert's length, or shrink the insert above them |
+| The hook text appears at 0.5–1 s, frame 0 is empty | The hook text starts at 0 ms |
+| A store promo frame (mockup, headline, coloured background) used as the app insert | Crop to the bare screen first (`lyra-workflow-steps` context) |
 
 ## Quality gates (final video)
 
-**Edit check (Step 6):** no black tail, the planned length · the hook frame and its text at 0 s · captions without a box, the highlight colour from the brand or the video, size 80, at 75%, the words as in the script · punch-ins keep faces in frame · keywords off faces and off the caption band · the end card complete.
+**Edit check (Step 6):** no black tail, the planned length · the hook frame and its text at 0 s · captions without a box, the highlight colour from the brand or the video, size 80, at 75%, the words as in the script · punch-ins keep faces in frame · keywords off faces and off the caption band · the end card complete, with sound measured in its last 2 s.
 
 **Everything else** (faces, hands, screen, logo, cuts, text, the measured sound, and the questions to the user about pronunciation and voice) → `lyra-result-check`.
 

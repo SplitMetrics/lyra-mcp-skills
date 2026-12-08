@@ -2,11 +2,11 @@
 
 Always call `list_node_configs` first: it is the live source of models, durations, resolutions and limits.
 
-**Seedance only for video.** Every video clip in every Lyra skill is made on Seedance: **Seedance 2.5** for real people, UGC, speech and realism; **Seedance 2.0** for illustration, cartoon, stylized, UI/UX, moving text and exact start / end frames. No Kling, Veo, Sora, Runway or other video models, even when cheaper or when a template uses them (switch the template's model to Seedance). **The one exception: Kling 3.0 Motion Control**, only when a movement must be repeated exactly from a video (a dance, a gesture, a walk), said in the plan. Another model only if the user insists on it, written in the plan as their choice. Say the price plainly: "This is the more expensive option, but it gives the best quality for this video." Give the cost in the plan (Credit prices below).
+**Seedance only for video.** Every video clip in every Lyra skill is made on Seedance: **Seedance 2.5** for real people, UGC, speech, realism and 3D animation; **Seedance 2.0** for 2D illustration, flat cartoon, stylized, UI/UX, moving text and exact start / end frames. No Kling, Veo, Sora, Runway or other video models, even when cheaper or when a template uses them (switch the template's model to Seedance). **The one exception: Kling 3.0 Motion Control**, only when a movement must be repeated exactly from a video (a dance, a gesture, a walk), said in the plan. Another model only if the user insists on it, written in the plan as their choice. Say the price plainly: "This is the more expensive option, but it gives the best quality for this video." Give the cost in the plan (Credit prices below).
 
 **Cheaper, still Seedance** (one step at a time, show the new price): 720p instead of 1080p → shorter clips or fewer takes → drafts on **Seedance 2.0 Fast** or **Mini**, then only the winner rerun on 2.5 or 2.0. For people talking, say that faces and speech lose quality on the draft models and let the user decide.
 
-**Task → model:** real people, UGC, dialogue, product or nature realism → Seedance 2.5 · illustration, cartoon, UI/UX, moving text, exact first + last frame → Seedance 2.0 · a movement repeated exactly from a video (the user's own footage, never a competitor's) → **Kling 3.0 Motion Control** (Pro; Standard cheaper), the only non-Seedance model; speech parts stay on Seedance 2.5 · drafts → Seedance 2.0 Fast / Mini.
+**Task → model:** real people, UGC, dialogue, product or nature realism, 3D animation (feature-film style) → Seedance 2.5 · 2D illustration, flat cartoon, UI/UX, moving text, exact first + last frame → Seedance 2.0 · a movement repeated exactly from a video (the user's own footage, never a competitor's) → **Kling 3.0 Motion Control** (Pro; Standard cheaper), the only non-Seedance model; speech parts stay on Seedance 2.5 · drafts → Seedance 2.0 Fast / Mini.
 
 **Model cards (Lyra, Oct 2026)**
 - **Seedance 2.5** (flagship, real people): 4–30 s or `adaptive` (fits length to the dialogue/script); the only Lyra model up to 30 s. **References only: never first/last frame (the fields exist but error out).** Technical max 30 images / 10 videos / 10 audio, never pushed (see reference policy). Refs are named [Image1], [Image2]… in the prompt. Default 720p (our default too; 1080p only on the user's choice). Angle and details can shift.
@@ -24,7 +24,7 @@ Always call `list_node_configs` first: it is the live source of models, duration
 
 | Node | Price |
 |---|---|
-| Seedance 2.5 | 720p: 28.5 per second · 1080p: 67.5 per second · `adaptive` counts as 30 s |
+| Seedance 2.5 | 720p: 32.4 per second · 1080p: 76.5 per second · `adaptive` counts as 30 s (Dec 2026) |
 | Seedance 2.0 | 720p: 27 per second · 1080p: 67.5 per second |
 | Seedance 2.0 Fast | 720p: 22.5 per second |
 | Kling 3.0 Motion Control (exact movement only) | ≈ 54 per second |

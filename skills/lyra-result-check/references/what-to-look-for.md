@@ -9,9 +9,10 @@ Look only at what is in the frame; compare with the script, the screenshots and 
 
 **Hands and fingers**
 - five fingers on each visible hand · no merged, extra or missing fingers · the hand touches what it holds (no floating phone or mug) · one phone in one hand, held the way a person holds it (POV inserts: her own hand from the bottom of the frame, nobody opposite).
+- **Every frame with a hand and a phone, at full size, one by one.** Ask how the phone is physically held: which side of the hand faces the camera, where the thumb and the fingers are. A thumb on the screen with the back of the hand towards the camera, or fingers on the front of a screen that faces the viewer, is a blocker even when the fingers count is right. "Hands look clean" is written only after this check.
 
 **Phone screen and logo**
-- screen text word by word against the user's screenshot or screen recording: app name, headings, buttons, numbers · no invented screens or UI that changes between frames of the same shot · the logo and icon exactly as uploaded: shape, colors, letters, not warped or redrawn · a store badge only as the official file.
+- screen text word by word against the user's screenshot or screen recording: app name, headings, buttons, numbers · no invented screens or UI that changes between frames of the same shot · the insert is the bare app screen, not a store promo frame with its headline and background · what the screen shows fits the story (the same plant, product or name as the hero) · the logo and icon exactly as uploaded: shape, colors, letters, not warped or redrawn · a store badge only as the official file.
 
 **Captions**
 - never over a face or the mouth (house default under the faces, ~75% of the height; `lyra-video-editor`) · size 80 on 1080×1920, max 2 lines · first word visible at frame 0 · words against the script: the app name, names, numbers, punctuation and ellipses · inside the platform's safe zone.

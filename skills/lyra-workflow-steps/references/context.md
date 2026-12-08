@@ -20,4 +20,10 @@
 - **Files the user sends in the chat** (screenshots, a logo, a reference image or video): `list_uploads` first (maybe already there). With a shell that has network: `create_upload` with `{file_name, content_type, size_bytes}`, send the file with the returned descriptor (curl), `complete_upload`, then `attach_upload`. Without a shell: `open_upload_widget` once for all the files. A public link: `{url}`. A client that passes an attached file (`file`): use it. Only when all of these fail, ask the user to upload in Lyra, and say why.
 - **Screenshots up front.** If the ad shows the app, ask for 2 to 4 real screenshots in the intake quiz (or take them from the store page and confirm); never draw app UI.
 
+**What the brand already has.** Before the quiz: `list_workflows` for the brand and `list_uploads`.
+- **Angles already made:** read the titles and, for a finished ad, its script or text nodes. The quiz's recommended angle is the strongest one **not made yet**; an angle that repeats an existing ad is offered only as "the same angle, new execution" and said so. Hooks and lines from earlier ads are not reused.
+- **Files already there:** screenshots, icon, logo, badges. Open each one's `browser_url` in the browser to see which screen it is before asking the user; never ask for a file that is already uploaded.
+- **Store screenshots are promo frames:** most App Store images are a phone mockup on a coloured background with a headline. For a phone in the ad, crop to the bare screen first (a Nano Banana Pro edit: "crop to the phone screen only, keep every pixel of the UI"); never put the whole promo frame into a video as an insert.
+- **The screen must fit the story:** if the screenshot shows another plant, product or name than the hero of the ad, change the hero to match the screen, or say in the plan that they differ.
+
 **Task.** The quiz covers the inputs in the base skill's Inputs and defaults; the defaults are its recommended options. Everything in one message; never re-ask what the user said. Call `list_workspaces` (credits) and `list_node_configs` (models, ratios, resolutions) now.

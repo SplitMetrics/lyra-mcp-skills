@@ -32,7 +32,7 @@ Comes up with what to make before anyone builds it: the concept, its structure a
 
 2. **What the brief has that is strong.** Among the candidates, take the one built on it: a sharp pain → PAS; a visible result → BAB; a feature that shows in seconds → demonstration; an unusual way the app works → unique mechanism; real stories → Hook–Story–Offer.
 3. **Format, then execution.** Format from the formats table; execution from the assets: is there an actor or avatar, real screenshots or a screen recording, a brand style that calls for a cartoon. No real UI → ask for screenshots, never draw a fake one.
-4. **A set for a test.** Several concepts → different frameworks or different angles, never one PAS with another actor. In iterations change one variable at a time (More / Better / New in `lyra-ad-standard`).
+4. **A set for a test.** Several concepts → different frameworks or different angles, never one PAS with another actor. Offer the two kinds of set in the quiz: **learn which pain wins** (one framework and format, only the pain changes; recommended while the brand has no winner) or **explore widely** (different frameworks and formats: the winner shows what works, not why). Say in the plan which variable each set tests. In iterations change one variable at a time (More / Better / New in `lyra-ad-standard`).
 
 **Combining:** one main framework + at most one modifier (open loop, objection first, unique mechanism). 15 s: no modifier, or one open loop. VSL only for 60 s and longer and for funnels with a landing page.
 
