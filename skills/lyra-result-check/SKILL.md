@@ -30,6 +30,13 @@ Looks at a finished Lyra video or image ad the way a careful reviewer would, so 
 - **No browser, or the file won't download:** a Creative Analysis node on the result looks for the big defects by meaning, then the check list for the user.
 - **Unsure → "please look at 0:07"**, neither a problem nor fine. Pronunciation, voice quality and lip sync are questions to the user.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Every check, all four: `references/scope-and-frames.md`, `references/what-to-look-for.md`, `references/sound.md`, `references/report-and-checklist.md`
+- Before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

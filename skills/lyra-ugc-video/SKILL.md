@@ -60,6 +60,16 @@ Cold traffic · Reels / TikTok · 9:16 · 15 s, the end card included · English
 - **An AI person is never a real customer or expert:** no fake testimonials, ratings, "verified user", white coats or titles.
 - **Hook and body by the same person:** same character card and voice anchor, or they won't cut together.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Step 1: `references/intake-and-concept.md`, then the one picked profile in `references/formats/`
+- Before the characters: `references/person.md`
+- Before the script and the prompts: `references/voice-and-speech.md` and `references/prompts.md`
+- The app on screen: `references/app-ugc.md`; the hook: `references/hooks-in-ugc.md`
+- The build: `references/build.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

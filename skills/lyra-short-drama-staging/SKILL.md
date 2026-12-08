@@ -32,6 +32,15 @@ Turns a finished short drama story into a film in Lyra made of **the fewest gene
 - **Show the choices in the chat.** After the cast runs, show A and B of each person with `show_run_results` and ask which; never leave the user to look in the nodes. Set the pick yourself.
 - **The phone screen only from the real logo or screenshots,** else turned away; no notifications or OS UI; no feature names on cards.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The takes: `references/takes.md` and `references/take-card.md`
+- The cast and places: `references/cast-and-consistency.md`
+- The prompts: `references/clip-prompts.md`; the build: `references/build-in-lyra.md`
+- Before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

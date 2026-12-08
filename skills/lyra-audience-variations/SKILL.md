@@ -36,6 +36,14 @@ Takes a video ad that works (a Lyra workflow, a finished video, or a concept abo
 - **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); an original made on another model gets its versions on Seedance, said once in the plan. The one exception: Kling 3.0 Motion Control when the original's movement must be repeated exactly.
 - **A version for another segment changes the concept's segment part** in the Ads Manager name; motivation and awareness level stay.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Step 1: `references/intake-and-map.md`
+- A new person or world: `references/casting-and-world.md`
+- The run: `references/prompts-and-run.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

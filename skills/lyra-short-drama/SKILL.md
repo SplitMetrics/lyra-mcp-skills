@@ -62,6 +62,15 @@ One way of writing, seven format profiles. The long film is the default when the
 - **The win in front of the people from the start:** a hook witness who never returns takes energy the story never pays back.
 - **Never imitate phone UI** (notifications, OS buttons); the app's screen only from real screenshots, or turned away.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Step 1: `references/intake.md`, then the one picked profile in `references/formats/`
+- Concepts: `references/concepts.md`; the story: `references/beat-sheet.md`
+- Before showing the script: `references/truth-and-safety.md` and `references/review.md`
+- The build: the skill `lyra-short-drama-staging`
+
 ## Reference files
 
 | File | Read when |

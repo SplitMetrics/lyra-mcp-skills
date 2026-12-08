@@ -38,6 +38,14 @@ Mode recommended by Claude, the user picks · same length, ratio and platform as
 - **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice). The one exception: Kling 3.0 Motion Control when a signature movement must be repeated exactly, from footage we own.
 - **Page links from Ad Library or TikTok are not files.** Ask for the downloaded file or an upload in Lyra; don't retry the link.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The reference: `references/video-analysis-standard.md` and `references/analysis.md`
+- Before writing: `references/copy-rules.md` and `references/transfer-map-and-script.md`
+- The build: `references/build.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

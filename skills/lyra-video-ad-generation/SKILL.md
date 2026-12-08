@@ -37,6 +37,16 @@ Reels / TikTok · 9:16 · 15 s, end card included · English · voiceover on · 
 - **The VO is about 1 s shorter than the video;** too long → cut words, never regenerate the video.
 - **A rerun with an unchanged prompt fixes nothing:** change the prompt, reference or model.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The quiz and the plan: `references/video-steps.md` and `references/models.md`
+- Before writing any prompt: `references/video-ads.md` and `references/consistency.md`
+- The app on screen (a phone shot, an insert, any UI): `references/app-ui.md`
+- Every video (every video has sound): `references/audio.md`
+- The edit: the skill `lyra-video-editor`; after the render: the skill `lyra-result-check`
+
 ## Reference files
 
 Other skills point to these by their old names ("base Step 6", "base Reference C", "Part 1"): the table says where each one is now.

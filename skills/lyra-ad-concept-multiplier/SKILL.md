@@ -37,6 +37,13 @@ One new angle or reason = one Lyra **variation** of the original workflow. A con
 - **No new claims arrive with the new angle or reason;** the offer and the CTA stay.
 - **Judge each new ad by the cost per result of its goal,** never by CTR alone.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- First: `references/modes.md`, then the picked mode: `references/mode-a-angles.md` or `references/mode-b-reasons.md`
+- The build: `references/build.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |

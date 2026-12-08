@@ -41,6 +41,16 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **Format skills:** a story of 30 s or longer (drama, cartoon, animated story, mini-series) → `lyra-short-drama`, then `lyra-short-drama-staging` for the build; UGC → `lyra-ugc-video`; hooks → `lyra-video-hooks`; a competitor's ad → `lyra-copy-competitor-ad`; fixing a finished ad → `lyra-fix`.
 - **Only two kinds of link:** the workflow link and the file's `browser_url`; never signed file links.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Step 1: `references/context.md`
+- Steps 2, 3 and 6: `references/plan-and-approval.md`
+- Any ad with a person, before the plan: `references/two-people.md`
+- Step 4 before the build, and Step 7 before the report: `references/build-and-run.md`
+- Before the first run: `references/prompt-rules-and-mistakes.md`
+
 ## Reference files
 
 | File | Read when |

@@ -30,6 +30,16 @@ The repair skill for every Lyra creative, video and image. The creative skills b
 - **"Go back"** = pin the old result again; nothing is deleted.
 - **Seedance for every new clip** (Kling 3.0 Motion Control only where a movement is repeated exactly).
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- First: `references/fix-or-variation.md`
+- Before any change: `references/find-and-change.md`
+- Before the rerun: `references/reruns-and-plan.md`
+- The run and the report: `references/run-and-report.md`; before the report: `references/checks.md`
+- After the fix: the skill `lyra-result-check` on the fixed part
+
 ## Reference files
 
 | File | Read when |

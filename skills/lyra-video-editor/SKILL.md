@@ -36,6 +36,15 @@ The assembly and finishing skill for every Lyra video. The video skills (`lyra-v
 - **The end card is never silent:** silence in the last 2–3 s is the most common defect in tests. Measure the last 2 s before you report.
 - **One text at a time:** a CTA panel and the captions never say the same words together.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Before building the edit: `references/editor-facts.md` and `references/plan-and-build.md`
+- Captions (when the user said yes): `references/captions.md`
+- Before and after the render: `references/render-and-report.md` and `references/checks.md`
+- After the render: the skill `lyra-result-check`
+
 ## Reference files
 
 | File | Read when |

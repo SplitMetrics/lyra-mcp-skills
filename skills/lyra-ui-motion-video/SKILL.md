@@ -38,6 +38,14 @@ Reels / TikTok · 9:16 · 15 s (6 to 20 s for social) · English · no person on
 - **Seedance by default for video:** Seedance 2.0 with frames for every UI shot, 2.5 for person-led clips; the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); no Kling, Veo or other video models without the user's yes (Kling 3.0 Motion Control only to repeat a person's movement exactly, never for UI).
 - **Image Translation never on UI screenshots:** localized app screenshots, only captions written per language.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Every screen: `references/fidelity-and-screens.md`
+- A phone in a hand or an end card: `references/phone-shot-and-end-card.md`
+- The build: `references/build.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |
