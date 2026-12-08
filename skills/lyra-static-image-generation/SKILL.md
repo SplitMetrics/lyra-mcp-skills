@@ -33,6 +33,16 @@ Meta Feed · 4:5 master (9:16 for Stories / Reels, 1:1 when asked); other ratios
 - **Image Translation never on images with UI:** localized screenshots and text written in that language, a new Pro node.
 - **Transparent background:** not on Nano Banana Pro; GPT Image 2 with `background: transparent`.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The quiz and the plan: `references/static-steps.md` and `references/models.md`
+- The concept and the look: `references/statics-concept-and-look.md`
+- The app, a phone or a logo in the image: `references/app-ui.md`
+- Before writing any prompt: `references/realism.md` and `references/de-slop.md`
+- The build and the check: `references/statics-build-and-checks.md`; after the images: the skill `lyra-result-check`
+
 ## Reference files and the old names
 
 Other skills still say "base Reference D" or "Part 2 → Concept and layout"; this table maps the old names to the files.

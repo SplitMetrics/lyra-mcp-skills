@@ -29,6 +29,12 @@ Lime `#bef26480`: the idea and text to read (script, concept, hook bank, Text Sp
 - **Sizes and languages never go into the main variation:** each in its own variation, the main keeps the master.
 - **Look before handing over:** Fit view and a screenshot when a browser is there; otherwise `get_workflow` and the check list.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- Every canvas: `references/path-sections-labels.md` and `references/build-and-check.md`
+
 ## Reference files
 
 | File | Read when |

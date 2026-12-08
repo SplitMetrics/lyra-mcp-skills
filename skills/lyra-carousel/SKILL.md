@@ -35,6 +35,14 @@ A story carousel · 5 cards (3 when the idea is simple, up to 7 for steps or lis
 - **Logo, icon and badge are official files**, connected and placed exactly as supplied; not in the kit → found on the store pages and the official site, then confirmed.
 - **Story order is locked** in Ads Manager; auto-ordering only for a showcase.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The brief and the story: `references/brief-and-concept.md` and `references/thinking-and-story.md`
+- The build: `references/build-and-prompts.md`; a card with an app screen: `../lyra-static-image-generation/references/app-ui.md`
+- Before the report: `references/checks.md`; after the images: the skill `lyra-result-check`
+
 ## Reference files
 
 | File | Read when |

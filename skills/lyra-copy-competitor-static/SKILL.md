@@ -37,6 +37,14 @@ Both modes offered, Claude recommends one · the reference's ratio and placement
 - **A chat, post or review in the static is stylised and ours:** never a copy of iOS, WhatsApp or Instagram UI; a review or rating only when real and in the kit.
 - **Check every letter** at phone size before the user sees the result; a block that keeps failing → Ideogram test or a clean zone for the designer.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card).
+
+- The reference: `references/static-analysis-standard.md` and `references/analysis.md`
+- Before writing: `references/copy-rules.md` and `references/transfer-map-texts-prompt.md`
+- The build: `references/build-and-variants.md`; before the report: `references/checks.md`
+
 ## Reference files
 
 | File | Read when |
