@@ -25,6 +25,10 @@ Look only at what is in the frame; compare with the script, the screenshots and 
 - TikTok: keep ~130 px top, ~485 px bottom, ~45 px left and ~140 px right clear (the right side holds the like and share buttons).
 - These figures change; when in doubt, use the overlay in the Video Editor or the platform's own template.
 
+**Motion: nothing freezes**
+- Measure it, don't guess from stills: draw the video every 0.25 s into a small canvas (e.g. 160×284) and take the mean pixel difference between neighbouring frames. A run of 1 s or more with almost no difference (the person, a hand or the whole frame stopped) outside the end card is a freeze: report its timecode as **noticeable**, with the fix: cut it in the edit (free) or make the clip again with an action to its last second.
+- Typical places: the last seconds of a clip after the spoken line ends; a hand that stops in the air; a phone insert that holds one screen with no motion at all.
+
 **Cuts and the edit**
 - no black or empty frame · no jump of person, outfit, accessories (jewellery, glasses, a bag), props, light or place where the script has one continuous scene · the CTA said or shown before the end card · the end card complete by the template (`lyra-ad-standard`), 1.5 to 3 s, the official logo and badge, the real offer from the Brand Kit, no drawn install button.
 

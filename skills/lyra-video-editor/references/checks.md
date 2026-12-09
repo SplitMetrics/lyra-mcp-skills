@@ -4,6 +4,7 @@
 
 | Mistake | Prevention |
 |---|---|
+| A person freezes on screen (a frozen tail after the line, a freeze frame used to stretch a clip) | Trim every clip where its motion stops; freeze frames only under the end card; check motion in `lyra-result-check` |
 | Opens the editor in a new variation and renders an empty edit | Read the composition after `create_variation`; rebuild it by the tools |
 | Runs an empty Video Editor ("Remotion render failed") | Pre-render check: clips on the tracks |
 | Adds a Video Editor and leaves it outside any section, with no STEP note | Step 1: its own rose section and STEP note by `lyra-workflow-layout`; offer the tidy-up of the rest |
