@@ -13,12 +13,12 @@ When the user gives a task for a video, send the quiz (form and rules: `../lyra-
   4. **Length and placement:** 10 s · 15 s (recommended for Reels / TikTok) · 30 s · 60 s.
   5. **Voice:** the person speaks on camera · voiceover · music and text only; language.
   6. **Music:** 2–3 moods that fit the idea · no music.
-  7. **App on screen:** show real screens (then ask for screenshots) · no UI.
+  7. **App screens (always asked when the ad shows the app):** I find them on the official store page and site (recommended) · you send your own (screenshots or a screen recording) · use the ones already in Lyra (only when the brand has uploads) · no app screen in this ad. Never take them silently.
   8. **CTA / offer:** the Brand Kit's offer · a plain "Download" · other. The CTA sits inside the video, before the ending (`../lyra-ad-standard/references/cta.md`).
   8b. **Ending:** the standard end card (recommended) · native, ending on the person (CTA in the speech + the app icon as a small panel in the last 2 s) · both, for an A/B (`../lyra-ad-standard/references/end-card.md`).
   9. **Captions:** yes (recommended when someone speaks) · no.
   10. **Model and quality (always asked):** four options, Seedance 2.5 720p (recommended for people) · Seedance 2.5 1080p · Seedance 2.0 720p · Flux 3 Max 720p, Flux always on the card, MiniMax H3 only on the user's ask; each with this plan's price, the time per clip and one line of pros and cons (`models.md` → Model choice).
-- **Always in a video quiz**, whatever else is skipped: who is on screen (3) and model and quality (10).
+- **Always in a video quiz**, whatever else is skipped: who is on screen (3), the app screens (7) when the ad shows the app, and model and quality (10).
 
 ## Step 2: the plan, a worked example
 
