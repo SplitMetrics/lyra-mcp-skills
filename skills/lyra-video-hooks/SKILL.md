@@ -13,7 +13,9 @@ Writes hooks from the audience's real pains, picks four by a checkable rubric, a
 
 ## Start here
 
-**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
+**Hooks as text only ("write 10 hooks") are the same process, not a shortcut:** the Brand Kit (`get_brand_context`) and the brand's past ads first, then the pain map, ~30 stem situations, all ~30 scored by the rubric with the scores shown, the corrections, and only then the hooks asked for. Never hooks from general knowledge of the app. The on-screen text follows the hook's sound: a spoken hook gets a short line (up to ~40 characters), a silent one the full 8–14-word sentence.
+
+**Load first, when the hooks become videos:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished video, always
 
