@@ -20,8 +20,8 @@ A new version of something that already lives in a workflow goes into a **variat
 - **Open canvas:** before editing an existing workflow through the tools, ask the user to close its tab or switch away (an open canvas can write its old state over the tool edits), and tell them when it's safe to open it again.
 
 ## Step 5. Pre-run check
-Right before **every** `run_node` (the first run, each next stage, reruns, follow-ups). The canvas changes between build and run: the user edits it, and an edit on the canvas can drop or overwrite connections. A run with a missing input spends credits for nothing, so never trust what you built a few minutes ago.
-1. `get_workflow` now, not from memory.
+Right before **every** stage of runs (the first run, each next stage, reruns, follow-ups); nodes started together share one check. The canvas changes between build and run: the user edits it, and an edit on the canvas can drop or overwrite connections. A run with a missing input spends credits for nothing, so never trust what you built a few minutes ago.
+1. `get_workflow` now, not from memory (once for the stage; for waiting on a run use `get_run_results`).
 2. Compare it with the plan: every planned edge (source → target) is there · every node that takes images has them as planned (`image_inputs_usage`: references or frames; a frame points to an existing result) · every node `is_valid`, no `validation_error` · no empty prompt · settings as planned (model, ratio, duration, resolution, count).
 3. Lost or changed by accident → restore it (`connect_nodes`, `update_node`) and say it in one line ("the link Character → Clip 1 was gone, reconnected"). Changed by the user on purpose (their prompt, model, a node they added) → keep it and use the workflow as it is now; never overwrite their edits. Not sure which → ask before running.
 4. Inputs ready: a node runs only when every node it takes from has a result. Never run a node with a missing input.

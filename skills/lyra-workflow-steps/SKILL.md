@@ -17,7 +17,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
 3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
-5. **Pre-run check** right before every `run_node`: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
+5. **Pre-run check** right before every stage of runs: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
 6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question; the one planned stop is the character pick (A or B, shown in the chat). `references/plan-and-approval.md`.
 7. **Run and report.** Stage by stage, status lines while waiting, picked results set by you, the final labelled "FINAL · …", the right links, the real spend; then `lyra-result-check` straight away. **Load the skills themselves, not from memory:** `lyra-video-editor` before building any edit, `lyra-result-check` after every final render and after every fix. A check made without loading `lyra-result-check` doesn't count. `references/build-and-run.md`.
 8. **Verify** the final assets against the base skill's quality gates; fix only what fails, within the budget, with its credits.
@@ -26,7 +26,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 - **Never a separate question about money or about running:** the cost is in the one approval message, and its yes starts the run.
 - **Never `run_node` on a running node:** that is a second paid run. Poll `get_run_results`.
-- **Never trust a graph you built a few minutes ago:** the user edits the canvas, and an edit can drop connections. `get_workflow` before every run.
+- **Never trust a graph you built a few minutes ago:** the user edits the canvas, and an edit can drop connections. `get_workflow` before every stage of runs (one read covers the nodes started together); poll a running node with `get_run_results`, never with `get_workflow`, whose answer is long and eats the chat's context.
 - **Count 2 is not a choice:** it returns the same face twice. Two different people are two nodes with two prompts (`references/two-people.md`).
 - **A new version is a variation, not a new workflow.** Check the Video Editor right after `create_variation`: it can come out empty.
 - **Ask the user to close an open canvas** before editing it through the tools: an open tab can write its old state over the edits.
@@ -43,7 +43,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **Only two kinds of link:** the workflow link and the file's `browser_url`; never signed file links.
 - **Done means rendered and checked:** the final render (or the picked images) exists and `lyra-result-check` ran on it. A turn never ends on a half-built ad in silence: anything left (a render not run, a fix not made, a reply that broke off) is the first line of the next message, with the next step.
 - **Back to main:** work in a new variation ends with `switch_variation` back to the original, and the report names both variations. The node tools only edit the main variation, so say which one is open while working.
-- **Real spend next to the estimate** in every report ("spent 710, approved ≈640"); over by more than 15% → say why in one line.
+- **The price is honest:** the plan gives the estimate and what a second try adds; every extra run is said with its credits before it runs; the report gives the real spend next to the estimate and lists the extras. Never raise resolution or count without asking.
 - **Read skill files one at a time:** reads sent together have come back empty.
 
 ## Always read (not optional)
