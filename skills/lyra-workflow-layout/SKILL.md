@@ -11,6 +11,12 @@ Helper skill for every Lyra skill. The other skills decide **what** to build; th
 
 **Fixed:** every node in a section · one STEP note per section · steps in run order · the color code · labels a person understands · no empty or stray nodes · each size and language in its own variation · Lyra's technical limits.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Every canvas: `references/path-sections-labels.md` and `references/build-and-check.md`
+
 ## How to work
 
 1. **The house style and the tools** (how the templates are laid out, what the MCP tools can and can't do with frames, notes and positions): `references/house-style-and-tools.md`.
@@ -28,12 +34,6 @@ Lime `#bef26480`: the idea and text to read (script, concept, hook bank, Text Sp
 - **Variations copy the whole canvas:** keep the layout, update only the notes and labels that name what changed.
 - **Sizes and languages never go into the main variation:** each in its own variation, the main keeps the master.
 - **Look before handing over:** Fit view and a screenshot when a browser is there; otherwise `get_workflow` and the check list.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Every canvas: `references/path-sections-labels.md` and `references/build-and-check.md`
 
 ## Reference files
 

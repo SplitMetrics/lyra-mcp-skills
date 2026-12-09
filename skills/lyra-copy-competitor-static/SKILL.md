@@ -13,6 +13,28 @@ Takes a static ad that works for someone else, finds out **why** it works, and r
 
 **Fixed:** the line between mechanism and identity (we copy how the ad works, never whose it is) · truth (no invented claims, reviews or numbers; the competitor's claims are never ours) · the Brand Kit's facts and forbidden claims, checked at every step · UI fidelity (the user's screenshots, exactly) · Lyra's limits · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the price) and `lyra-static-image-generation` (the base image rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
+
+## The finished image, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
+
+- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`../lyra-static-image-generation/references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
+- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
+- **The same person, palette and type** on every card and size.
+- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
+- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
+
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- The reference: `references/static-analysis-standard.md` and `references/analysis.md`
+- Before writing: `references/copy-rules.md` and `references/transfer-map-texts-prompt.md`
+- The build: `references/build-and-variants.md`; before the report: `references/checks.md`
+
 ## How to work
 
 1. **Rules of copying and the two modes** (close remake or free adaptation): `references/copy-rules.md`. Read it first.
@@ -36,24 +58,6 @@ Both modes offered, Claude recommends one · the reference's ratio and placement
 - **No "like the reference" in a prompt.** Layout top to bottom with shares, every text in quotes, "The only text in the image is …".
 - **A chat, post or review in the static is stylised and ours:** never a copy of iOS, WhatsApp or Instagram UI; a review or rating only when real and in the kit.
 - **Check every letter** at phone size before the user sees the result; a block that keeps failing → Ideogram test or a clean zone for the designer.
-
-## The finished image, always
-
-Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
-
-- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`../lyra-static-image-generation/references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
-- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
-- **The same person, palette and type** on every card and size.
-- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
-- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- The reference: `references/static-analysis-standard.md` and `references/analysis.md`
-- Before writing: `references/copy-rules.md` and `references/transfer-map-texts-prompt.md`
-- The build: `references/build-and-variants.md`; before the report: `references/checks.md`
 
 ## Reference files
 

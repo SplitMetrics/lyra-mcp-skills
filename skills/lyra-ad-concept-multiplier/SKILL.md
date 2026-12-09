@@ -16,26 +16,9 @@ One new angle or reason = one Lyra **variation** of the original workflow. A con
 
 **Fixed:** truth (no invented claims, reviews, numbers or credentials; an AI person is never a real customer or expert), the Brand Kit's facts (every angle and reason answers a real pain or desire with a real feature), the locked part of the mode, the product's real UI, the Pocket (CTA, offer, end card), the user's explicit choices.
 
-## How to work
+## Start here
 
-1. **Pick the mode with the user,** in plain words, with a recommendation (a validated winner whose format holds → B; a concept card, an early concept, or an angle that lives on its speaker → A). `references/modes.md`.
-2. **The source and the bank:** read the source (workflow, video, card), the Brand Kit and pain map, what already ran; write the bank of angles or reasons (8–12 rows), recommend 3. `references/bank-sheet-script.md`.
-3. **Mode A:** the concept card, the angles, then hooks per angle after the angles are approved. `references/mode-a-angles.md`. **Mode B:** the Concept DNA (the mechanism, locked), the reason, its situation, the same person. `references/mode-b-reasons.md`.
-4. **The multiplier sheet and the scripts** in the approval message, with the cost. `references/bank-sheet-script.md`.
-5. **Build:** one variation per angle or reason, copied from the original, only what changes rerun. `references/build.md`.
-6. **Check, name, hand over, read the test.** `references/checks.md`.
-
-**Defaults (state, don't ask):** mode B for a validated winner, mode A for a concept card · mode A: 2–3 angles × 2 hooks for a first round · mode B: 3 reasons + the original as control, distance 2 (new situation), the same person · one variation per angle or reason · the same length, Pocket and music as the original · images first for new people and places.
-
-## Gotchas
-
-- **The angle and the actor.** An angle test freezes the concept, the actor and the ending (the standard). A new speaker for an angle (an expert, a parent) is a second variable: write "CHANGES: angle + speaker" on the card.
-- **Mode B never touches the wrapper.** Changing the format, beat order, hook mechanism or person "so the reason fits" is mode A or a new concept; pick a reason that fits.
-- **Different enough to count:** "too tired to cook" and "no energy for dinner" are one reason; "a trainer" and "a gym coach" are one angle.
-- **Always copy a variation from the original,** never from another variation; check the Video Editor right after `create_variation` (it can come out empty).
-- **Search every prompt for the old pain words** after rewriting a variation: one stray line keeps the old reason alive.
-- **No new claims arrive with the new angle or reason;** the offer and the CTA stay.
-- **Judge each new ad by the cost per result of its goal,** never by CTR alone.
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished video, always
 
@@ -58,6 +41,27 @@ The "Read when" table below is for everything else; these files are read every t
 
 - First: `references/modes.md`, then the picked mode: `references/mode-a-angles.md` or `references/mode-b-reasons.md`
 - The build: `references/build.md`; before the report: `references/checks.md`
+
+## How to work
+
+1. **Pick the mode with the user,** in plain words, with a recommendation (a validated winner whose format holds → B; a concept card, an early concept, or an angle that lives on its speaker → A). `references/modes.md`.
+2. **The source and the bank:** read the source (workflow, video, card), the Brand Kit and pain map, what already ran; write the bank of angles or reasons (8–12 rows), recommend 3. `references/bank-sheet-script.md`.
+3. **Mode A:** the concept card, the angles, then hooks per angle after the angles are approved. `references/mode-a-angles.md`. **Mode B:** the Concept DNA (the mechanism, locked), the reason, its situation, the same person. `references/mode-b-reasons.md`.
+4. **The multiplier sheet and the scripts** in the approval message, with the cost. `references/bank-sheet-script.md`.
+5. **Build:** one variation per angle or reason, copied from the original, only what changes rerun. `references/build.md`.
+6. **Check, name, hand over, read the test.** `references/checks.md`.
+
+**Defaults (state, don't ask):** mode B for a validated winner, mode A for a concept card · mode A: 2–3 angles × 2 hooks for a first round · mode B: 3 reasons + the original as control, distance 2 (new situation), the same person · one variation per angle or reason · the same length, Pocket and music as the original · images first for new people and places.
+
+## Gotchas
+
+- **The angle and the actor.** An angle test freezes the concept, the actor and the ending (the standard). A new speaker for an angle (an expert, a parent) is a second variable: write "CHANGES: angle + speaker" on the card.
+- **Mode B never touches the wrapper.** Changing the format, beat order, hook mechanism or person "so the reason fits" is mode A or a new concept; pick a reason that fits.
+- **Different enough to count:** "too tired to cook" and "no energy for dinner" are one reason; "a trainer" and "a gym coach" are one angle.
+- **Always copy a variation from the original,** never from another variation; check the Video Editor right after `create_variation` (it can come out empty).
+- **Search every prompt for the old pain words** after rewriting a variation: one stray line keeps the old reason alive.
+- **No new claims arrive with the new angle or reason;** the offer and the CTA stay.
+- **Judge each new ad by the cost per result of its goal,** never by CTR alone.
 
 ## Reference files
 

@@ -9,6 +9,15 @@ Comes up with what to make before anyone builds it: the concept, its structure a
 
 **Fixed:** truth (no invented numbers, reviews, ratings, experts, guarantees or scarcity: only the Brand Kit or the user's confirmation), the Brand Kit's facts and forbidden claims, the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Choosing frameworks: `references/frameworks.md` (the full entries, not only the table above)
+- Choosing the execution: `references/formats.md` and `references/executions.md`
+- Writing each concept card: `../lyra-ad-standard/references/concept-angle-hook.md`
+- Before showing the outline: `references/outline-and-swipe.md`
+
 ## How to work
 
 1. **Brand Kit and pains.** Read the kit; build or reuse the pain map (`lyra-brand-kit`, pains section). Pains come from reviews and competitors, not from the feature list. Name 3–4 segments, not one. Look at what already exists in the brand (`list_workflows`) so the set doesn't repeat what was made.
@@ -61,15 +70,6 @@ For each concept, one block: the name, the hypothesis line, awareness level · f
 - A long brief pulls jargon and forgotten rules into every script; two strong reference scripts work better (`references/outline-and-swipe.md`).
 - Placeholder numbers and reviews in the examples are placeholders: in a real script only the Brand Kit's.
 - Rules stay soft and few. A hard rule ("never show the product before…") clashes with the next new format and nobody remembers why it was there.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Choosing frameworks: `references/frameworks.md` (the full entries, not only the table above)
-- Choosing the execution: `references/formats.md` and `references/executions.md`
-- Writing each concept card: `../lyra-ad-standard/references/concept-angle-hook.md`
-- Before showing the outline: `references/outline-and-swipe.md`
 
 ## Reference files
 

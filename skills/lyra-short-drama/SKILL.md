@@ -11,6 +11,19 @@ Writes the story of a short drama ad for a mobile app, from the brief to an appr
 
 **Fixed:** truth (the story is fiction, never a real customer; only the Brand Kit's features, claims, offers and timelines), the Brand Kit's forbidden claims, platform policy, the user's explicit choices. Everything else is a tool: when another choice serves the story better, take it and say why in one line.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
+
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Step 1: `references/intake.md`, then the one picked profile in `references/formats/`
+- Concepts: `references/concepts.md`; the story: `references/beat-sheet.md`
+- Before showing the script: `references/truth-and-safety.md` and `references/review.md`
+- The build: the skill `lyra-short-drama-staging`
+
 ## The laws of the format
 
 Every story this skill writes keeps these. The rest of the skill is how to meet them.
@@ -61,15 +74,6 @@ One way of writing, seven format profiles. The long film is the default when the
 - **Thin lines are under-played drama,** but every line must be an event; a messenger who explains the app is a VSL with actors.
 - **The win in front of the people from the start:** a hook witness who never returns takes energy the story never pays back.
 - **Never imitate phone UI** (notifications, OS buttons); the app's screen only from real screenshots, or turned away.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Step 1: `references/intake.md`, then the one picked profile in `references/formats/`
-- Concepts: `references/concepts.md`; the story: `references/beat-sheet.md`
-- Before showing the script: `references/truth-and-safety.md` and `references/review.md`
-- The build: the skill `lyra-short-drama-staging`
 
 ## Reference files
 

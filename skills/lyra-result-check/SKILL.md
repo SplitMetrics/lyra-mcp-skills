@@ -13,6 +13,13 @@ Looks at a finished Lyra video or image ad the way a careful reviewer would, so 
 
 **Fixed:** look before judging · frames chosen from the edit, not at random · say what was checked and what wasn't · every problem with a time, a picture and a fix · sound measured, never claimed "heard" · fixes only through `lyra-fix` and only after a yes.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Every check, all four: `references/scope-and-frames.md`, `references/what-to-look-for.md`, `references/sound.md`, `references/report-and-checklist.md`
+- Before the report: `references/checks.md`
+
 ## How to work
 
 1. **What can and can't be checked, find the result, read the workflow, pick the frames, take them at full resolution:** `references/scope-and-frames.md`.
@@ -29,13 +36,6 @@ Looks at a finished Lyra video or image ad the way a careful reviewer would, so 
 - **The start and the end:** the hook text (8 to 14 words) on frame 1 and the hook started by 0.3 s; the CTA before the end card; the end card complete, 1.5 to 3 s, with sound to the last frame.
 - **No browser, or the file won't download:** a Creative Analysis node on the result looks for the big defects by meaning, then the check list for the user.
 - **Unsure → "please look at 0:07"**, neither a problem nor fine. Pronunciation, voice quality and lip sync are questions to the user.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Every check, all four: `references/scope-and-frames.md`, `references/what-to-look-for.md`, `references/sound.md`, `references/report-and-checklist.md`
-- Before the report: `references/checks.md`
 
 ## Reference files
 

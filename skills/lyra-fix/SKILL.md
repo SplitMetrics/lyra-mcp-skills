@@ -13,22 +13,9 @@ The repair skill for every Lyra creative, video and image. The creative skills b
 
 **Fixed:** change only what was asked · edit the result instead of regenerating it · fix at the source · compare old and new before calling it fixed · the cost in the same question · never an unchanged rerun · the old results kept · the right links.
 
-## How to work
+## Start here
 
-1. **Fix or variation:** a new person, story, angle, opening, size or language is a variation and goes to its skill: `references/fix-or-variation.md`.
-2. **Find the node where the problem is born, then pick the cheapest change that works** (another existing result, a Video Editor change, an edit on Pro, a clip again from the fixed image, an insert, a prompt change, another model): `references/find-and-change.md`.
-3. **What reruns, the plan and its cost in one question, in place or in a variation:** `references/reruns-and-plan.md`. Free fixes run straight away; everything paid waits for the yes.
-4. **Run, compare, pin the new result, put it back in the edit, report:** `references/run-and-report.md`. Then `lyra-result-check` on the fixed part.
-5. **Mistakes and quality gates:** `references/checks.md`.
-
-## Gotchas
-
-- **Text and logo in a video are cheaper in the edit:** on-screen text and captions are fixed in the Video Editor for free; never a new clip for them.
-- **Wrong screen text** → a UI insert from the user's screenshot or screen recording, not a new clip.
-- **Pin the new result** on every node after it, or the edit keeps the old one.
-- **Two rounds that don't fix it → stop:** the total so far and the other ways.
-- **"Go back"** = pin the old result again; nothing is deleted.
-- **Seedance for every new clip** (Kling 3.0 Motion Control only where a movement is repeated exactly).
+**Load first, before the quiz and before anything else:** the skill `lyra-workflow-steps` and the base skill of the format (`lyra-video-ad-generation` for a video, `lyra-static-image-generation` for an image). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished video, always
 
@@ -54,6 +41,23 @@ The "Read when" table below is for everything else; these files are read every t
 - Before the rerun: `references/reruns-and-plan.md`
 - The run and the report: `references/run-and-report.md`; before the report: `references/checks.md`
 - After the fix: the skill `lyra-result-check` on the fixed part
+
+## How to work
+
+1. **Fix or variation:** a new person, story, angle, opening, size or language is a variation and goes to its skill: `references/fix-or-variation.md`.
+2. **Find the node where the problem is born, then pick the cheapest change that works** (another existing result, a Video Editor change, an edit on Pro, a clip again from the fixed image, an insert, a prompt change, another model): `references/find-and-change.md`.
+3. **What reruns, the plan and its cost in one question, in place or in a variation:** `references/reruns-and-plan.md`. Free fixes run straight away; everything paid waits for the yes.
+4. **Run, compare, pin the new result, put it back in the edit, report:** `references/run-and-report.md`. Then `lyra-result-check` on the fixed part.
+5. **Mistakes and quality gates:** `references/checks.md`.
+
+## Gotchas
+
+- **Text and logo in a video are cheaper in the edit:** on-screen text and captions are fixed in the Video Editor for free; never a new clip for them.
+- **Wrong screen text** → a UI insert from the user's screenshot or screen recording, not a new clip.
+- **Pin the new result** on every node after it, or the edit keeps the old one.
+- **Two rounds that don't fix it → stop:** the total so far and the other ways.
+- **"Go back"** = pin the old result again; nothing is deleted.
+- **Seedance for every new clip** (Kling 3.0 Motion Control only where a movement is repeated exactly).
 
 ## Reference files
 

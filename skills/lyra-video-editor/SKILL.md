@@ -11,6 +11,30 @@ The assembly and finishing skill for every Lyra video. The video skills (`lyra-v
 
 **When it runs.** As stage 3 of a video skill: the plan already has the Video Editor node and the approval message already carries the captions question, so start at Step 2. On its own (edit, assemble, captions, music, end card, more dynamic, short versions): start at Step 1.
 
+## The finished video, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
+
+- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
+- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
+- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
+- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
+- **Hook text** on screen from the very first frame, never from 1 s or later.
+- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
+- **A person on screen → the user picks from two pictures:** A and B are generated and shown in the chat (`show_run_results` plus each one's `browser_url` as a link), then the pick card; never a pick from descriptions.
+- **Nothing freezes:** no stretch of 1 s or more where the person, a hand or the camera stops dead in the middle of the action (a hand that moved and then hangs, a person who goes still). Cut the frozen part in the edit (free), or make the clip again with an action that lasts to its last second. A freeze frame only under the end card or a held CTA, never on a person mid-scene.
+- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
+- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
+
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Before building the edit: `references/editor-facts.md` and `references/plan-and-build.md`
+- Captions (when the user said yes): `references/captions.md`
+- Before and after the render: `references/render-and-report.md` and `references/checks.md`
+- After the render: the skill `lyra-result-check`
+
 ## How to work
 
 1. **Know the editor:** the composition fields as Lyra saves them, what the UI offers, known behaviour to check every time: `references/editor-facts.md`.
@@ -35,30 +59,6 @@ The assembly and finishing skill for every Lyra video. The video skills (`lyra-v
 - **Keywords and text never over a face or on the caption band.**
 - **The end card is never silent:** silence in the last 2–3 s is the most common defect in tests. Measure the last 2 s before you report.
 - **One text at a time:** a CTA panel and the captions never say the same words together.
-
-## The finished video, always
-
-Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
-
-- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
-- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
-- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
-- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
-- **Hook text** on screen from the very first frame, never from 1 s or later.
-- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
-- **A person on screen → the user picks from two pictures:** A and B are generated and shown in the chat (`show_run_results` plus each one's `browser_url` as a link), then the pick card; never a pick from descriptions.
-- **Nothing freezes:** no stretch of 1 s or more where the person, a hand or the camera stops dead in the middle of the action (a hand that moved and then hangs, a person who goes still). Cut the frozen part in the edit (free), or make the clip again with an action that lasts to its last second. A freeze frame only under the end card or a held CTA, never on a person mid-scene.
-- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
-- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Before building the edit: `references/editor-facts.md` and `references/plan-and-build.md`
-- Captions (when the user said yes): `references/captions.md`
-- Before and after the render: `references/render-and-report.md` and `references/checks.md`
-- After the render: the skill `lyra-result-check`
 
 ## Reference files
 

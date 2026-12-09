@@ -11,6 +11,34 @@ Writes hooks from the audience's real pains, picks four by a checkable rubric, a
 
 **Fixed:** truth (no invented claims, reviews or numbers), the Brand Kit's facts and forbidden claims, Lyra's limits, the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
+
+## The finished video, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
+
+- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
+- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
+- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
+- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
+- **Hook text** on screen from the very first frame, never from 1 s or later.
+- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
+- **A person on screen → the user picks from two pictures:** A and B are generated and shown in the chat (`show_run_results` plus each one's `browser_url` as a link), then the pick card; never a pick from descriptions.
+- **Nothing freezes:** no stretch of 1 s or more where the person, a hand or the camera stops dead in the middle of the action (a hand that moved and then hangs, a person who goes still). Cut the frozen part in the edit (free), or make the clip again with an action that lasts to its last second. A freeze frame only under the end card or a held CTA, never on a person mid-scene.
+- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
+- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
+
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- The pains: `references/pain-map-and-research.md`, then the 20–30 situations: `references/stem-hooks.md`
+- Writing: `references/writing-one-hook.md` and `../lyra-ad-standard/references/hook.md`; scoring all ~30, not 10: `references/rubric-format-corrections.md`
+- Before showing the four: `references/common-mistakes.md`
+- Building the videos: `references/build.md`
+
 ## How to work
 
 1. **Pains first.** Brand Kit → pain map; voice of customer from the store page and reviews; the intake quiz; first ideas in the first reply: `references/pain-map-and-research.md`.
@@ -64,30 +92,6 @@ Cold traffic · about 30 hooks scored, 4 built · 9:16 · Reels / TikTok · Engl
 - Hook clip set to 1.5 s is rejected: generate 4–5 s, trim in the Video Editor.
 - Different face in hook and body: a still of the body's person as reference, or a faceless hook.
 - Hooks written from the feature list: pains from reviews and real moments (stems), not features.
-
-## The finished video, always
-
-Kept here so it holds even when a reference file isn't opened. Check each line on the render before saying it's done.
-
-- **Sound to the last frame:** room tone or a short sting under the end card; the last 2 s below −45 dB is a fail. Measure it, don't guess.
-- **End card:** the app icon, one line from the Brand Kit, the CTA, an arrow to the button, the store badge; the app name once (an icon that carries the name gets no name line). Never a flat card with nothing but text.
-- **Proof on screen:** whatever the script promises ("a new leaf", "it worked", "saved $200") is shown in the frame, not only said.
-- **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
-- **Hook text** on screen from the very first frame, never from 1 s or later.
-- **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
-- **A person on screen → the user picks from two pictures:** A and B are generated and shown in the chat (`show_run_results` plus each one's `browser_url` as a link), then the pick card; never a pick from descriptions.
-- **Nothing freezes:** no stretch of 1 s or more where the person, a hand or the camera stops dead in the middle of the action (a hand that moved and then hangs, a person who goes still). Cut the frozen part in the edit (free), or make the clip again with an action that lasts to its last second. A freeze frame only under the end card or a held CTA, never on a person mid-scene.
-- **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
-- **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- The pains: `references/pain-map-and-research.md`, then the 20–30 situations: `references/stem-hooks.md`
-- Writing: `references/writing-one-hook.md` and `../lyra-ad-standard/references/hook.md`; scoring all ~30, not 10: `references/rubric-format-corrections.md`
-- Before showing the four: `references/common-mistakes.md`
-- Building the videos: `references/build.md`
 
 ## Reference files
 

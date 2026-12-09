@@ -13,29 +13,9 @@ The main video skill for Lyra: the core video rules (models, brief, audio, app U
 
 **Fixed:** truth (no invented features, UI, numbers, reviews or offers), the Brand Kit's forbidden claims (enforced absolutely), brand safety (no profanity, politics, unsubstantiated health claims, competitor digs), Lyra's limits. Everything is built on the Brand Kit: the user's chat → the kit connected to the workspace or workflow → ask once.
 
-## What is specific to video in the steps
+## Start here
 
-1. **Quiz:** the video question bank, the ending type included: `references/video-steps.md`.
-2. **Format skill first:** a story of 30 s or longer, a cartoon or an animated story → `lyra-short-drama` (the story) and `lyra-short-drama-staging` (the build); a person talking to camera → `lyra-ugc-video`. Load it before the plan. **Plan:** a worked node table, one clip by default and when to split, the stages: `references/video-steps.md`. The concept and the best way to build: `references/video-ads.md`. Prices: `references/models.md`.
-4. **Build:** the canvas sections for a video, frame links on frame models: `references/video-steps.md`. Prompts: `references/video-ads.md` → Prompt rules.
-7. **Run:** sources → images → clips → Video Editor last (load `lyra-video-editor` for it), the report example: `references/video-steps.md`. Then load `lyra-result-check` and run it on the render.
-8. **Verify:** `references/video-ads.md` → Quality gates.
-
-## Defaults (the quiz's recommended options; say them if the quiz is skipped)
-
-Reels / TikTok · 9:16 · 15 s, end card included · English · voiceover on · instrumental music as its own node in the Video Editor · Seedance 2.5 for real people, Seedance 2.0 for illustration and UI · 720p (1080p only on the user's choice, with its price) · sound on at generation · Nano Banana Pro for keyframes · two different characters A and B for any person · one result per node · captions asked in the approval message · CTA inside the video, the standard end card.
-
-## Gotchas
-
-- **Seedance 2.5 takes references only:** an image connected as first / last frame errors out.
-- **Music under speech can't be removed.** Every clip where someone speaks gets the no-music sound line; our music is its own node. `references/audio.md`.
-- **Count 2 is not a choice of character:** it returns the same face twice. Two nodes, A and B, two clearly different people (`lyra-workflow-steps`).
-- **A text node never makes a character consistent:** only the character image connected as a reference, plus anchors repeated word for word in every prompt.
-- **Never generated UI, logos, icons or badges.** Real screenshots, the user's screen recording as a layer, official files; no screens otherwise.
-- **No on-screen text in video prompts:** text goes on in the Video Editor.
-- **No model makes 60 s in one clip:** two 30 s halves, joined in the Video Editor.
-- **The VO is about 1 s shorter than the video;** too long → cut words, never regenerate the video.
-- **A rerun with an unchanged prompt fixes nothing:** change the prompt, reference or model.
+**Load first, before the quiz and before anything else:** the skill `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished video, always
 
@@ -61,6 +41,30 @@ The "Read when" table below is for everything else; these files are read every t
 - The app on screen (a phone shot, an insert, any UI): `references/app-ui.md`
 - Every video (every video has sound): `references/audio.md`
 - The edit: the skill `lyra-video-editor`; after the render: the skill `lyra-result-check`
+
+## What is specific to video in the steps
+
+1. **Quiz:** the video question bank, the ending type included: `references/video-steps.md`.
+2. **Format skill first:** a story of 30 s or longer, a cartoon or an animated story → `lyra-short-drama` (the story) and `lyra-short-drama-staging` (the build); a person talking to camera → `lyra-ugc-video`. Load it before the plan. **Plan:** a worked node table, one clip by default and when to split, the stages: `references/video-steps.md`. The concept and the best way to build: `references/video-ads.md`. Prices: `references/models.md`.
+4. **Build:** the canvas sections for a video, frame links on frame models: `references/video-steps.md`. Prompts: `references/video-ads.md` → Prompt rules.
+7. **Run:** sources → images → clips → Video Editor last (load `lyra-video-editor` for it), the report example: `references/video-steps.md`. Then load `lyra-result-check` and run it on the render.
+8. **Verify:** `references/video-ads.md` → Quality gates.
+
+## Defaults (the quiz's recommended options; say them if the quiz is skipped)
+
+Reels / TikTok · 9:16 · 15 s, end card included · English · voiceover on · instrumental music as its own node in the Video Editor · Seedance 2.5 for real people, Seedance 2.0 for illustration and UI · 720p (1080p only on the user's choice, with its price) · sound on at generation · Nano Banana Pro for keyframes · two different characters A and B for any person · one result per node · captions asked in the approval message · CTA inside the video, the standard end card.
+
+## Gotchas
+
+- **Seedance 2.5 takes references only:** an image connected as first / last frame errors out.
+- **Music under speech can't be removed.** Every clip where someone speaks gets the no-music sound line; our music is its own node. `references/audio.md`.
+- **Count 2 is not a choice of character:** it returns the same face twice. Two nodes, A and B, two clearly different people (`lyra-workflow-steps`).
+- **A text node never makes a character consistent:** only the character image connected as a reference, plus anchors repeated word for word in every prompt.
+- **Never generated UI, logos, icons or badges.** Real screenshots, the user's screen recording as a layer, official files; no screens otherwise.
+- **No on-screen text in video prompts:** text goes on in the Video Editor.
+- **No model makes 60 s in one clip:** two 30 s halves, joined in the Video Editor.
+- **The VO is about 1 s shorter than the video;** too long → cut words, never regenerate the video.
+- **A rerun with an unchanged prompt fixes nothing:** change the prompt, reference or model.
 
 ## Reference files
 

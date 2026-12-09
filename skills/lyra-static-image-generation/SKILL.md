@@ -13,25 +13,9 @@ The base image skill for Lyra: the core rules for every static ad and image (con
 
 **Fixed:** truth (no invented claims, reviews, numbers, UI or logos) · the Brand Kit's facts and forbidden claims · UI fidelity (the user's screenshots, exactly) · Lyra's limits · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
-## How to work
+## Start here
 
-1. **The 8 steps with the statics specifics** (what to ask, the plan table, stages, canvas sections, run order, the report, what to check): `references/static-steps.md`.
-2. **The concept and the look** (quality bar, inputs and defaults, image types, the concept card and layout map, on-image text, realism, styles): `references/statics-concept-and-look.md`.
-3. **Build and check** (the graph per request, Lyra's image nodes, prompt rules with worked prompts, a series, common mistakes, quality gates, truth, naming, after the test): `references/statics-build-and-checks.md`.
-4. **Details, when the step needs them:** the reference files below.
-
-## Defaults (say them, don't ask)
-
-Meta Feed · 4:5 master (9:16 for Stories / Reels, 1:1 when asked); other ratios recomposed, not cropped · English · photo-real unless the brand or brief says otherwise · Nano Banana Pro for every final, 2K (4K for small text, a UI screen or a close face) · one Image Generation node per ad, the whole layout and every text in the prompt · headline 2 to 8 words, up to 3 text blocks, text on about 20% of the canvas or less · hook, product and CTA in one frame; a CTA line, no drawn button for the Meta feed; the official logo or icon small in a corner · a carousel's last card is the standard end card · every person as Persona A and B (two clearly different people, two nodes, count 1 each) · each size and language in its own Lyra variation, the main one keeps the master.
-
-## Gotchas
-
-- **Logo, icon, badges and UI only from official files**, exactly as supplied. Not in the Brand Kit → look on the store pages and the official site, then ask. Never generated.
-- **Screens come from screenshots** (a frame of the user's screen recording works too); no screenshot → the screen faces away or is out of frame.
-- **"The only text in the image is …"** in every ad prompt, every text in quotes; then check every letter with the user before anything is built on the image.
-- **Realism comes from observable signs** (pores, creases, one light logic, lived-in details), not from "8K, hyper-realistic, flawless".
-- **Image Translation never on images with UI:** localized screenshots and text written in that language, a new Pro node.
-- **Transparent background:** not on Nano Banana Pro; GPT Image 2 with `background: transparent`.
+**Load first, before the quiz and before anything else:** the skill `lyra-workflow-steps` (the 8 steps, cards for every question, the price). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished image, always
 
@@ -52,6 +36,26 @@ The "Read when" table below is for everything else; these files are read every t
 - The app, a phone or a logo in the image: `references/app-ui.md`
 - Before writing any prompt: `references/realism.md` and `references/de-slop.md`
 - The build and the check: `references/statics-build-and-checks.md`; after the images: the skill `lyra-result-check`
+
+## How to work
+
+1. **The 8 steps with the statics specifics** (what to ask, the plan table, stages, canvas sections, run order, the report, what to check): `references/static-steps.md`.
+2. **The concept and the look** (quality bar, inputs and defaults, image types, the concept card and layout map, on-image text, realism, styles): `references/statics-concept-and-look.md`.
+3. **Build and check** (the graph per request, Lyra's image nodes, prompt rules with worked prompts, a series, common mistakes, quality gates, truth, naming, after the test): `references/statics-build-and-checks.md`.
+4. **Details, when the step needs them:** the reference files below.
+
+## Defaults (say them, don't ask)
+
+Meta Feed · 4:5 master (9:16 for Stories / Reels, 1:1 when asked); other ratios recomposed, not cropped · English · photo-real unless the brand or brief says otherwise · Nano Banana Pro for every final, 2K (4K for small text, a UI screen or a close face) · one Image Generation node per ad, the whole layout and every text in the prompt · headline 2 to 8 words, up to 3 text blocks, text on about 20% of the canvas or less · hook, product and CTA in one frame; a CTA line, no drawn button for the Meta feed; the official logo or icon small in a corner · a carousel's last card is the standard end card · every person as Persona A and B (two clearly different people, two nodes, count 1 each) · each size and language in its own Lyra variation, the main one keeps the master.
+
+## Gotchas
+
+- **Logo, icon, badges and UI only from official files**, exactly as supplied. Not in the Brand Kit → look on the store pages and the official site, then ask. Never generated.
+- **Screens come from screenshots** (a frame of the user's screen recording works too); no screenshot → the screen faces away or is out of frame.
+- **"The only text in the image is …"** in every ad prompt, every text in quotes; then check every letter with the user before anything is built on the image.
+- **Realism comes from observable signs** (pores, creases, one light logic, lived-in details), not from "8K, hyper-realistic, flawless".
+- **Image Translation never on images with UI:** localized screenshots and text written in that language, a new Pro node.
+- **Transparent background:** not on Nano Banana Pro; GPT Image 2 with `background: transparent`.
 
 ## Reference files and the old names
 

@@ -13,28 +13,9 @@ Takes a video ad that works (a Lyra workflow, a finished video, or a concept abo
 
 **Fixed:** truth (no invented claims, reviews or numbers; an AI person is never a real customer) · the Brand Kit's facts and forbidden claims · casting ethics (no real people or lookalikes, no stereotypes, adults only as speakers) · the product and its real UI · Lyra's limits · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
-## How to work
+## Start here
 
-1. **Is it a variation or the multiplier, which layers can vary, mode A (one layer, a clean test) or B (the bundle for a segment or market), the one-story test:** `references/thinking.md`.
-2. **The source, the original world card (V1), the Brand Kit, the variation map, the quiz:** `references/intake-and-map.md`.
-3. **Casting and world-building** for each version: `references/casting-and-world.md`.
-4. **The variation sheet** for approval (lock list, world cards, line audit, side by side): `references/variation-sheet.md`. Approval as in `lyra-workflow-steps` Step 2.
-5. **Build:** the graph per source, a variation per version, which nodes to update and rerun, the portrait rules, frame swaps, voice: `references/build.md`. Prompts and run order: `references/prompts-and-run.md`.
-6. **Check and hand over** (truth, naming, mistakes, quality gates, reading the test): `references/checks.md`.
-
-## Defaults (say them, don't ask)
-
-2 versions + the original as control · one variation per version, copied from the original, which stays Main and untouched · mode A for tests, B for a new segment or market · the cheapest informative layer first when the user has no preference (voice on a separate VO, a prop, wardrobe) · same length, ratio and platform as the original · real people on Seedance 2.5, references only, the original's resolution (720p by default), sound on · Nano Banana Pro for every image, 9:16, 2K (4K for close selfies) · every new person as Character A and B (two clearly different people, two nodes, count 1 each) · captions changed only where words changed · the same music, CTA and end card.
-
-## Gotchas
-
-- **Never in a variation:** the product and the feature, the UI (the user's screenshots or screen recording, the same in every version), claims, offer and CTA, the angle and the message, beats and timing, the hook mechanism. A change there is the multiplier or a new concept.
-- **The border rule:** words changing beyond the identity-bound ones, or a new situation where another pain happens, is the multiplier, not a variation.
-- **Different enough to count:** the tested difference reads at thumbnail size in the first second. A new T-shirt color teaches nothing.
-- **The one-story test:** the layers still tell one life (a nurse needs the scrubs, the morning light and the tiredness).
-- **Copied results stay** in a variation: rerun only the nodes that carry the changed layer, and read their prices before the approval.
-- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); an original made on another model gets its versions on Seedance, said once in the plan. The one exception: Kling 3.0 Motion Control when the original's movement must be repeated exactly.
-- **A version for another segment changes the concept's segment part** in the Ads Manager name; motivation and awareness level stay.
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the character pick, the price) and `lyra-video-ad-generation` (the base video rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
 
 ## The finished video, always
 
@@ -58,6 +39,29 @@ The "Read when" table below is for everything else; these files are read every t
 - Step 1: `references/intake-and-map.md`
 - A new person or world: `references/casting-and-world.md`
 - The run: `references/prompts-and-run.md`; before the report: `references/checks.md`
+
+## How to work
+
+1. **Is it a variation or the multiplier, which layers can vary, mode A (one layer, a clean test) or B (the bundle for a segment or market), the one-story test:** `references/thinking.md`.
+2. **The source, the original world card (V1), the Brand Kit, the variation map, the quiz:** `references/intake-and-map.md`.
+3. **Casting and world-building** for each version: `references/casting-and-world.md`.
+4. **The variation sheet** for approval (lock list, world cards, line audit, side by side): `references/variation-sheet.md`. Approval as in `lyra-workflow-steps` Step 2.
+5. **Build:** the graph per source, a variation per version, which nodes to update and rerun, the portrait rules, frame swaps, voice: `references/build.md`. Prompts and run order: `references/prompts-and-run.md`.
+6. **Check and hand over** (truth, naming, mistakes, quality gates, reading the test): `references/checks.md`.
+
+## Defaults (say them, don't ask)
+
+2 versions + the original as control · one variation per version, copied from the original, which stays Main and untouched · mode A for tests, B for a new segment or market · the cheapest informative layer first when the user has no preference (voice on a separate VO, a prop, wardrobe) · same length, ratio and platform as the original · real people on Seedance 2.5, references only, the original's resolution (720p by default), sound on · Nano Banana Pro for every image, 9:16, 2K (4K for close selfies) · every new person as Character A and B (two clearly different people, two nodes, count 1 each) · captions changed only where words changed · the same music, CTA and end card.
+
+## Gotchas
+
+- **Never in a variation:** the product and the feature, the UI (the user's screenshots or screen recording, the same in every version), claims, offer and CTA, the angle and the message, beats and timing, the hook mechanism. A change there is the multiplier or a new concept.
+- **The border rule:** words changing beyond the identity-bound ones, or a new situation where another pain happens, is the multiplier, not a variation.
+- **Different enough to count:** the tested difference reads at thumbnail size in the first second. A new T-shirt color teaches nothing.
+- **The one-story test:** the layers still tell one life (a nurse needs the scrubs, the morning light and the tiredness).
+- **Copied results stay** in a variation: rerun only the nodes that carry the changed layer, and read their prices before the approval.
+- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice); an original made on another model gets its versions on Seedance, said once in the plan. The one exception: Kling 3.0 Motion Control when the original's movement must be repeated exactly.
+- **A version for another segment changes the concept's segment part** in the Ads Manager name; motivation and awareness level stay.
 
 ## Reference files
 

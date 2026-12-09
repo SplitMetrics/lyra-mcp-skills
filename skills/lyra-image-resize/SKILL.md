@@ -13,6 +13,10 @@ Takes an image that is already approved (a static ad, carousel cards, an end car
 
 **Fixed:** every element of the source kept, texts identical letter by letter, style and colors kept · the logo, icon, badges and UI only from official files · Lyra's limits · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the price) and `lyra-static-image-generation` (the base image rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on.
+
 ## How to work
 
 1. **How to think about a resize** (what changes, what never does, the moves) and **the Image Resize node** (what it does, its limits, price): `references/thinking-and-node.md`.

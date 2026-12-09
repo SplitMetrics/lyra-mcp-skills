@@ -11,6 +11,16 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 **Whose instructions win:** (1) the user's explicit instructions in this chat · (2) the skills' best practices and defaults · (3) the Brand Kit: real app facts, claims, value proposition, features, audience, colors. Best practices are defaults, not rules for the user. When a user's choice will likely hurt the result, follow it and say once in the plan what you'd do instead and why; don't argue twice. When a choice breaks a hard limit, explain and offer the closest build that works.
 
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- Step 1: `references/context.md`
+- Steps 2, 3 and 6: `references/plan-and-approval.md`
+- Any ad with a person, before the plan: `references/two-people.md`
+- Step 4 before the build, and Step 7 before the report: `references/build-and-run.md`
+- Before the first run: `references/prompt-rules-and-mistakes.md`
+
 ## The 8 steps, in order
 
 1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`.
@@ -45,16 +55,6 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **Back to main:** work in a new variation ends with `switch_variation` back to the original, and the report names both variations. The node tools only edit the main variation, so say which one is open while working.
 - **The price is honest:** the plan gives the estimate and what a second try adds; every extra run is said with its credits before it runs; the report gives the real spend next to the estimate and lists the extras. Never raise resolution or count without asking.
 - **Read skill files one at a time:** reads sent together have come back empty.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- Step 1: `references/context.md`
-- Steps 2, 3 and 6: `references/plan-and-approval.md`
-- Any ad with a person, before the plan: `references/two-people.md`
-- Step 4 before the build, and Step 7 before the report: `references/build-and-run.md`
-- Before the first run: `references/prompt-rules-and-mistakes.md`
 
 ## Reference files
 

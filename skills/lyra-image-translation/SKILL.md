@@ -13,6 +13,10 @@ Takes an image that is already approved (a static ad, carousel cards, an end car
 
 **Fixed:** truth (no claim, price or offer a market's Brand Kit doesn't approve) · the Brand Kit's facts and forbidden claims per market · brand names, the logo and badges never translated (the official localized badge file instead) · the UI never machine-translated · Lyra's limits · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the price) and `lyra-static-image-generation` (the base image rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on.
+
 ## How to work
 
 1. **How to think about it** (what gets localized, what is kept), **the four routes** (Image Translation node, Pro text-replace edit, rebuild with localized screenshots, clean plate for the designer) and **the Image Translation node**: `references/thinking-routes-node.md`.

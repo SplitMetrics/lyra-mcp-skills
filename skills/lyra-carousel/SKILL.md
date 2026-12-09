@@ -13,6 +13,28 @@ Builds a carousel ad as **one story told in N cards**: a hook card that stops th
 
 **Fixed:** truth (no invented claims, reviews, numbers, UI or logos) · the Brand Kit's facts and forbidden claims · UI fidelity · Lyra's limits · how the Text Split node cuts · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
+## Start here
+
+**Load first, before the quiz and before anything else:** the skills `lyra-workflow-steps` (the 8 steps, cards for every question, the price) and `lyra-static-image-generation` (the base image rules). Load them with the skill tool, not from memory; they hold the rules this skill builds on. Then read the files under "Always read" below, each at its step.
+
+## The finished image, always
+
+Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
+
+- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`../lyra-static-image-generation/references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
+- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
+- **The same person, palette and type** on every card and size.
+- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
+- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
+
+## Always read (not optional)
+
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+
+- The brief and the story: `references/brief-and-concept.md` and `references/thinking-and-story.md`
+- The build: `references/build-and-prompts.md`; a card with an app screen: `../lyra-static-image-generation/references/app-ui.md`
+- Before the report: `references/checks.md`; after the images: the skill `lyra-result-check`
+
 ## How to work
 
 1. **How to think about a carousel** (story or showcase, how many cards), **the Story Bible** (character, world, palette, type, layout grid, continuity devices, device), **story arcs** for apps: `references/thinking-and-story.md`.
@@ -34,24 +56,6 @@ A story carousel · 5 cards (3 when the idea is simple, up to 7 for steps or lis
 - **Screens come from screenshots** (or a frame of the user's screen recording), each connected only to its card, checked word by word.
 - **Logo, icon and badge are official files**, connected and placed exactly as supplied; not in the kit → found on the store pages and the official site, then confirmed.
 - **Story order is locked** in Ads Manager; auto-ordering only for a showcase.
-
-## The finished image, always
-
-Kept here so it holds even when a reference file isn't opened. Check each line on every image before saying it's done.
-
-- **The app screen is the real screenshot:** a scene with a plain screen first, then a Nano Banana Pro edit that puts the exact screenshot in (`../lyra-static-image-generation/references/app-ui.md`); never a screen the model drew, never a store promo frame with its headline.
-- **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
-- **The same person, palette and type** on every card and size.
-- **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
-- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
-
-## Always read (not optional)
-
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
-
-- The brief and the story: `references/brief-and-concept.md` and `references/thinking-and-story.md`
-- The build: `references/build-and-prompts.md`; a card with an app screen: `../lyra-static-image-generation/references/app-ui.md`
-- Before the report: `references/checks.md`; after the images: the skill `lyra-result-check`
 
 ## Reference files
 
