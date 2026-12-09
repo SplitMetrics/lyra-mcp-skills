@@ -2,11 +2,16 @@
 
 Always call `list_node_configs` first: it is the live source of models, durations, resolutions and limits.
 
-**Seedance by default, the model is the user's choice.** The recommended model is Seedance: **Seedance 2.5** for real people, UGC, speech, realism and 3D animation; **Seedance 2.0** for 2D illustration, flat cartoon, stylized, UI/UX, moving text and exact start / end frames. Every video quiz asks the model and the quality (Model choice, below); the other option on the card is Flux 3 Max with its trade-offs; MiniMax H3 only when the user asks for it or for the cheapest option. Kling, Veo, Sora, Runway and the rest are never offered or used without the user's explicit yes, even when cheaper or when a template uses them (switch the template's model to Seedance).
+**Seedance by default, the model is the user's choice.** The recommended model is Seedance: **Seedance 2.5** for real people, UGC, speech, realism and 3D animation; **Seedance 2.0** for 2D illustration, flat cartoon, stylized, UI/UX, moving text and exact start / end frames. Every video quiz asks the model and the quality (Model choice, below); the other options are Flux 3 Max and MiniMax H3 with their trade-offs. Kling, Veo, Sora, Runway and the rest are never offered or used without the user's explicit yes, even when cheaper or when a template uses them (switch the template's model to Seedance).
 
 ## Model choice (a quiz question in every video skill)
 
-Always asked, never skipped. **The card has these four options** (a card holds at most four), the recommended one first: **Seedance 2.5, 720p** · **Seedance 2.5, 1080p** · **Seedance 2.0, 720p** · **Flux 3 Max, 720p**. For 2D, stylized, UI and exact frames Seedance 2.0 goes first as the recommended one. Flux 3 Max is always on the card, even when it isn't the best fit (say why in its line). MiniMax H3 is not on the card: only when the user asks for it, or for the cheapest option. Each option: the price of this plan's clips, the time per clip, one line of pros and cons. From Lyra's node prices and an in-house test (Dec 2026: the same image and prompt, 8 s clips, UGC, a 3D mascot, hands with a product, an app screen):
+Always asked, never skipped, as **two questions** (a card holds at most four options, so model and quality are split):
+
+1. **Model:** Seedance 2.5 · Seedance 2.0 · Flux 3 Max · MiniMax H3, all four every time, the recommended first (Seedance 2.5 for people, UGC, speech, realism and 3D; Seedance 2.0 for 2D, stylized, UI and exact frames). Each with this plan's price at standard quality, the time per clip and one line of pros and cons.
+2. **Quality:** Standard, 720p (MiniMax 768P), recommended · High, 1080p (MiniMax 2K), with the recommended model's price for this plan at each ("720p ≈ 580 · 1080p ≈ 1 250").
+
+Both go in the same quiz card set, next to each other. Each option: the price of this plan's clips, the time per clip, one line of pros and cons. From Lyra's node prices and an in-house test (Dec 2026: the same image and prompt, 8 s clips, UGC, a 3D mascot, hands with a product, an app screen):
 
 | Option | Price per second | Time per 8 s clip | Strong at | Weak at |
 |---|---|---|---|---|
