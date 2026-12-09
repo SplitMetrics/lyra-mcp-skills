@@ -23,7 +23,7 @@ The "Read when" table below is for everything else; these files are read every t
 1. **Brand Kit and pains.** Read the kit; build or reuse the pain map (`lyra-brand-kit`, pains section). Pains come from reviews and competitors, not from the feature list. Name 3–4 segments, not one. Look at what already exists in the brand (`list_workflows`) so the set doesn't repeat what was made.
 2. **Choose the structure** with the algorithm below. Frameworks: `references/frameworks.md`. Formats: `references/formats.md`. Executions: `references/executions.md`.
 3. **A concept card** for each concept, by `../lyra-ad-standard/references/concept-angle-hook.md` (hypothesis line, awareness level, framework, format, execution, hook type, ending type, LOCKED / CHANGES, feature and proof, Ads Manager name, metric).
-4. **Show the set** (below) and wait for the user's pick.
+4. **Show the set** (below) and ask the pick with a card (several can be picked), never as a question in plain text.
 5. **Outline, then script.** The outline first (idea, situation, characters, what happens), the user corrects it, then the script in the example form: `references/outline-and-swipe.md` and `references/example-scripts.md`. 60 s and longer: `references/vsl.md`.
 6. **Hand over to the build skill** (table below). Hooks for a picked concept: `lyra-video-hooks`.
 
@@ -47,7 +47,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 ## What to show the user
 
-For each concept, one block: the name, the hypothesis line, awareness level · framework · format · execution · length, the hook in one line, the beats in one line, the ending type, what it tests. The recommended one first, and it is the strongest one not yet made. 3–5 concepts by default. The full cards go on the canvas as a text node after the user picks.
+For each concept, one block: the name, the hypothesis line, awareness level · framework · format · execution · length, the hook in one line, the beats in one line, the ending type, what it tests, and **what it takes to make**: the build skill, an approximate price in credits at standard quality (`../lyra-video-ad-generation/references/models.md` → Credit prices) and how hard it is (simple: one clip and an edit · medium: a person and a few clips · hard: several scenes, a story, a skit). The recommended one first, and it is the strongest one not yet made. 3–5 concepts by default. The full cards go on the canvas as a text node after the user picks.
 
 ## Who builds it
 
