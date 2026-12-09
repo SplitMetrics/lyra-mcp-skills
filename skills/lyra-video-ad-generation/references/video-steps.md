@@ -17,7 +17,7 @@ When the user gives a task for a video, send the quiz (form and rules: `../lyra-
   8. **CTA / offer:** the Brand Kit's offer · a plain "Download" · other. The CTA sits inside the video, before the ending (`../lyra-ad-standard/references/cta.md`).
   8b. **Ending:** the standard end card (recommended) · native, ending on the person (CTA in the speech + the app icon as a small panel in the last 2 s) · both, for an A/B (`../lyra-ad-standard/references/end-card.md`).
   9. **Captions:** yes (recommended when someone speaks) · no.
-  10. **Model and quality (always asked):** Seedance 2.5 720p (recommended for people) · Seedance 2.0 · MiniMax H3 · Flux 3 Max · 1080p; each with this plan's price, the time per clip and one line of pros and cons (`models.md` → Model choice).
+  10. **Model and quality (always asked):** the four models as the four options, Seedance 2.5 720p (recommended for people) · Seedance 2.0 · MiniMax H3 · Flux 3 Max, never one of them dropped for 1080p (its price goes in the recommended option's line, or its own card); each with this plan's price, the time per clip and one line of pros and cons (`models.md` → Model choice).
 - **Always in a video quiz**, whatever else is skipped: who is on screen (3) and model and quality (10).
 
 ## Step 2: the plan, a worked example

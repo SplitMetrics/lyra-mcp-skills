@@ -6,7 +6,7 @@ Always call `list_node_configs` first: it is the live source of models, duration
 
 ## Model choice (a quiz question in every video skill)
 
-Always asked, never skipped: model and quality together in one card, the recommended option first. Each option: the price of this plan's clips, the time per clip, one line of pros and cons. From Lyra's node prices and an in-house test (Dec 2026: the same image and prompt, 8 s clips, UGC, a 3D mascot, hands with a product, an app screen):
+Always asked, never skipped, the recommended option first. **A card holds at most four options, so the four models are the four options:** Seedance 2.5, Seedance 2.0, MiniMax H3 and Flux 3 Max, every time, Flux included even when it isn't the best fit (say why in its line). 1080p is never one of the four: put its price in the recommended option's line ("720p · 1080p is ≈ 1 250") or ask it as its own card. Each option: the price of this plan's clips, the time per clip, one line of pros and cons. From Lyra's node prices and an in-house test (Dec 2026: the same image and prompt, 8 s clips, UGC, a 3D mascot, hands with a product, an app screen):
 
 | Option | Price per second | Time per 8 s clip | Strong at | Weak at |
 |---|---|---|---|---|
