@@ -66,7 +66,7 @@ Full prompt craft (nine blocks, video formula, camera, light, materials, physics
 | Voiceover runs over the video | Words for (video − 1 s) at a calm pace; shorten text or faster voice, never regenerate video |
 | Artist name in the music brief (error) | Describe genre, tempo, mood |
 | Sound turned off at generation | Keep sound on; mute in Video Editor |
-| The model chosen silently, or a model outside the list offered | The model is a quiz question (`models.md` → Model choice): Seedance 2.5 recommended for people, 2.0 for stylized, UI and exact frames, MiniMax H3 and Flux 3 Max as options; Kling and the rest only on the user's yes |
+| The model chosen silently, or a model outside the list offered | The model is a quiz question (`models.md` → Model choice): Seedance 2.5 recommended for people, 2.0 for stylized, UI and exact frames, Flux 3 Max and 1080p on the card, MiniMax H3 only on the user's ask; Kling and the rest only on the user's yes |
 | Claims a text brief/script node keeps the character consistent | A text doesn't make the character consistent; consistency = character image as reference + anchors |
 | Clips where someone speaks come with their own background music under the voice, a different track in each | The no-music sound line in every clip with speech + "background music" in Avoid; our music only as its own node in the Video Editor; a clip with speech that still has music is rerun |
 | Whole graph in one Section, uploads at the end | One Section per stage, left to right, uploads next to the node they feed (`lyra-workflow-layout`) |
