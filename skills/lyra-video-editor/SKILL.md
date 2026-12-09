@@ -46,6 +46,7 @@ Kept here so it holds even when a reference file isn't opened. Check each line o
 - **The app as a real screen in a hand:** the bare screenshot, cropped out of any store promo frame (no headline, phone frame or background); never a screen the model drew.
 - **Hook text** on screen from the very first frame, never from 1 s or later.
 - **Captions** break at meaning, never mid-phrase ("Yellow leaves on my / monstera" is wrong), and never over an app insert.
+- **A person on screen → the user picks from two pictures:** A and B are generated and shown in the chat (`show_run_results` plus each one's `browser_url` as a link), then the pick card; never a pick from descriptions.
 - **The same things stay the same:** the person, the hero object (the plant, the pot), the room and the light match in every shot.
 - **Done means rendered and checked:** the final render exists and `lyra-result-check` ran on it. Anything left (a render not run, a fix not made) is the first line of the reply. Work in a new variation ends with the original switched back to main.
 

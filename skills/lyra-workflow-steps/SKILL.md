@@ -33,7 +33,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 - **A skill file that comes back empty:** read it again at once; still empty → say in the next message which file didn't load, never go on as if you had read it.
 - **Set picked results yourself;** don't send the user to tick them in Lyra.
 - **Every question is a card** (the client's question tool), the recommended option first: the quiz, the approval, the character pick, modes, fixes. Never a question in plain text when the tool exists.
-- **Two characters, the user picks:** A and B run first and are shown in the chat; the person's stages wait for the pick (`references/two-people.md`).
+- **Two characters, the user picks from the pictures:** A and B run first; the pick card comes only after both pictures are shown in that same reply (`show_run_results`, plus each one's `browser_url` as a link "Character A", "Character B"); never a pick from descriptions alone. The person's stages wait for the pick (`references/two-people.md`).
 - **Show results in the chat:** `show_run_results` after every stage with images and after the final render.
 - **Video quiz always asks the model and quality,** with prices, time and pros and cons.
 - **Never describe or grade a result you haven't seen.** "I couldn't listen" is no reason to skip the sound: measure it (`lyra-result-check`).
