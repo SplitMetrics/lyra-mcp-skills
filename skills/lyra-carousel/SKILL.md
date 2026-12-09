@@ -25,11 +25,11 @@ Kept here so it holds even when a reference file isn't opened. Check each line o
 - **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
 - **The same person, palette and type** on every card and size.
 - **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
-- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply.
+- **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply. The report ends with "Rules read:" for the files of this step (`realism.md`, `de-slop.md`, the checks, `lyra-result-check`).
 
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once. Never skip one to save time or context, and never replace one with a past workflow of the brand: a past workflow shows the layout, not the rules.
 
 - The brief and the story: `references/brief-and-concept.md` and `references/thinking-and-story.md`
 - The build: `references/build-and-prompts.md`; a card with an app screen: `../lyra-static-image-generation/references/app-ui.md`

@@ -13,7 +13,7 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 ## Always read (not optional)
 
-The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once.
+The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once. Never skip one to save time or context, and never replace one with a past workflow of the brand: a past workflow shows the layout, not the rules.
 
 - Step 1: `references/context.md`
 - Steps 2, 3 and 6: `references/plan-and-approval.md`
@@ -25,7 +25,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`.
 2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
-3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance. The yes also starts the run. Nothing is created in Lyra before it.
+3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance, and one line **"Rules read:"** naming the "Always read" files of every skill in use read so far. A file that isn't read can't be listed: read it before sending the message. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
 5. **Pre-run check** right before every stage of runs: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
 6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question; the one planned stop is the character pick (A or B, shown in the chat). `references/plan-and-approval.md`.
