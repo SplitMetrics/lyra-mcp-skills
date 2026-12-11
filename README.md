@@ -72,6 +72,7 @@ Core skills hold the shared rules; the others point to them.
 | `lyra-copy-competitor-static` | Remake a competitor's static ad or carousel for the user's app |
 | `lyra-audience-variations` | The same video ad for another audience: person, wardrobe, setting, market, voice |
 | `lyra-ad-concept-multiplier` | New angles on a winning concept, as Lyra variations |
+| `lyra-hypothesis-to-workflow` | Build a mobile app ad from a connected ad account's hypothesis backlog: pick the best-evidenced idea, approve its brief, then fill in and run the workflow Lyra builds from it |
 | `lyra-image-resize` | An approved image recomposed for other ratios and placements |
 | `lyra-image-translation` | An approved image localized into other languages |
 | `lyra-fix` | Fix one part of a finished video or image ad without rebuilding it |
