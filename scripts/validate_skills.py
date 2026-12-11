@@ -22,6 +22,8 @@ IGNORED_SKILL_REFERENCES = {"lyra-fix-test-plan"}
 # written before "references/" (such as "./" or "skills/lyra-x/"), group 2 is
 # the file name.
 REFERENCE_FILE_PATTERN = re.compile(r"([\w./-]*?)(?<![\w.-])references/([\w.-]+\.md)")
+# Allowed prefixes: none (the skill's own file), or "../<skill>/" (another skill's file).
+REFERENCE_PREFIX_PATTERN = re.compile(r"(\.\./[\w-]+/)?")
 
 # Hard limit from the Skills spec.
 DESCRIPTION_MAX_LENGTH = 1024
@@ -48,6 +50,14 @@ class Skill:
     def reference_mentions(self) -> list[tuple[str, str]]:
         """Return (prefix, file name) for every references/*.md mentioned in the body."""
         return REFERENCE_FILE_PATTERN.findall(self.body)
+
+    def referenced_files(self) -> list[tuple[str, Path]]:
+        """Return (path as written, resolved path) for every reference mentioned with an allowed prefix."""
+        return [
+            (f"{prefix}references/{name}", (self.path.parent / prefix / "references" / name).resolve())
+            for prefix, name in self.reference_mentions()
+            if REFERENCE_PREFIX_PATTERN.fullmatch(prefix)
+        ]
 
 
 def load_skill(path: Path) -> tuple[Skill | None, str | None]:
@@ -128,48 +138,49 @@ def check_skill_references(skill: Skill) -> str | None:
     return None
 
 
-# A reference file of another skill, like ../lyra-ad-standard/references/hook.md.
-OTHER_SKILL_PREFIX_PATTERN = re.compile(r"\.\./(lyra-[a-z0-9]+(?:-[a-z0-9]+)*)/")
-
-
 def check_reference_paths_relative(skill: Skill) -> str | None:
-    """Check reference files are mentioned by a path relative to the skill folder, like references/audio.md,
-    or as another skill's file, like ../lyra-ad-standard/references/hook.md, which must exist."""
+    """Check reference files are mentioned as references/<name>.md or ../<skill>/references/<name>.md."""
     bad = sorted({
         f"{prefix}references/{name}"
         for prefix, name in skill.reference_mentions()
-        if prefix and not (
-            (match := OTHER_SKILL_PREFIX_PATTERN.fullmatch(prefix))
-            and (SKILLS_DIR / match.group(1) / "references" / name).is_file()
-        )
+        if not REFERENCE_PREFIX_PATTERN.fullmatch(prefix)
     })
     if bad:
-        return f"reference paths must be relative to the skill folder, like references/<name>.md, or point to an existing file of another skill, like ../lyra-x/references/<name>.md: {', '.join(bad)}"
+        return (
+            "reference paths must be references/<name>.md or ../<skill>/references/<name>.md: "
+            f"{', '.join(bad)}"
+        )
     return None
 
 
 def check_references_exist(skill: Skill) -> str | None:
-    """Check every references/<name>.md mentioned in the body exists in the skill's references/ folder."""
-    missing = sorted({
-        f"references/{name}"
-        for prefix, name in skill.reference_mentions()
-        if not prefix and not (skill.references_dir / name).is_file()
-    })
+    """Check every reference file mentioned in the body exists."""
+    missing = sorted({written for written, path in skill.referenced_files() if not path.is_file()})
     if missing:
         return f"references to files that do not exist: {', '.join(missing)}"
     return None
 
 
+def mentioned_reference_files() -> set[Path]:
+    """Return the resolved path of every reference file mentioned in any SKILL.md."""
+    mentioned = set()
+    for path in SKILLS_DIR.glob("*/SKILL.md"):
+        skill, _ = load_skill(path)
+        if skill:
+            mentioned |= {resolved for _, resolved in skill.referenced_files()}
+    return mentioned
+
+
 def check_references_used(skill: Skill) -> str | None:
-    """Check every .md file in the skill's references/ folder is mentioned in the body."""
-    mentioned = {name for prefix, name in skill.reference_mentions() if not prefix}
+    """Check every .md file in the skill's references/ folder is mentioned in this or another SKILL.md."""
+    mentioned = mentioned_reference_files()
     unused = sorted(
         f"references/{path.name}"
         for path in skill.references_dir.glob("*.md")
-        if path.name not in mentioned
+        if path.resolve() not in mentioned
     )
     if unused:
-        return f"reference files not mentioned in SKILL.md: {', '.join(unused)}"
+        return f"reference files not mentioned in any SKILL.md: {', '.join(unused)}"
     return None
 
 
