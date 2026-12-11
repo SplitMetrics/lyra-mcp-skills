@@ -48,3 +48,4 @@
 - Editing through MCP while the workflow page is open (the page saves an older canvas).
 - STEP 0, gaps, repeats, "3&4"; a note that says one thing while the nodes do another.
 - Step numbers in node labels; titles in a language the user doesn't use.
+- `\n` typed into a note's `text` instead of a real line break.
