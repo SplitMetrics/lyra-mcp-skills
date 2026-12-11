@@ -1,0 +1,3 @@
+# One story for several apps (short drama format)
+
+Produce the story and its people once; the apps differ in exactly two blocks: the app's part of the messenger scene (method, name, offer; the scene's opening is shared) and the practice montage. Outside these two blocks no app is seen or named (hook, backgrounds, ending), and the name in the last line is a slot recorded over the shoulder, so each app only needs a new voice line. The objection is the same for all; the shared story promises nothing that only one app delivers; each version has its own end card and disclaimer; the two blocks run within ±2 s across versions. Deliver one shared beat sheet with the two blocks marked as swap A and swap B, then each app's two blocks under the same beat numbers.
