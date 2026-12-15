@@ -1,0 +1,3 @@
+# Series (short drama format)
+
+On request, or for retargeting: 2–3 episodes or more, 60–90 s each by default, longer when the story needs it. Each episode is a complete ad (opens on conflict, has its own arc, names the app, ends with the end card): episode 1 runs to the app and stops before the win ("…tomorrow I'll find out if it works"); episode 2 opens with a 2–3 s "previously" and pays off; episode 3 can be another pain or the comeback. Media plan suggestion: episode 1 to cold audiences; people who watched 50%+ get episode 2; installers excluded; the media buyer decides. Names add `-E1`, `-E2`.

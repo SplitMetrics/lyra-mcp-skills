@@ -1,0 +1,22 @@
+# Intake: the source, the audience, the variation map
+
+## Step 1 additions: the source, the audience, the variation map
+
+1. **The source.**
+   - **A Lyra workflow** (built with our skills, or the user's own): `list_variations` and `get_workflow` on the original. Find every node by the layer it carries: the person (character, keyframes, phone shots, B-roll with hands, clips, talking head), the place and time (every image and clip prompt's environment line), props, voice (clip voice anchors, VO node), style. Read the prompts: they give the original world.
+   - **A finished video, the user's own ad** (a file or a public direct link): `create_upload` → `attach_upload`. Analyse it as in `../lyra-copy-competitor-ad/references/analysis.md` (Path 2) (frames every 3 s and at each cut, transcript with timestamps); only the production breakdown is needed: shots with times, person, wardrobe, place, props, light, camera setup, voice, speech, sound, UI moments, end card. It is the user's footage, so it may serve as an editing or motion reference (`references/build.md`).
+   - **A concept not built yet** → build it with the matching skill and plan the versions from the start; this skill gives the variation map.
+   Check `list_uploads` first.
+2. **The original world card ("V1, control").** One note in the `lyra-ugc-video` format plus the world: **person** (age, look, hair, skin, energy, archetype) · **wardrobe** · **setting** (place, 2 to 3 lived-in details) · **props** (including any vehicle) · **time, season, light** · **market markers** · **voice** (anchor, language) · **polish and palette**. Every version is written against it, layer by layer.
+3. **Brand Kit and audience** (`lyra-brand-kit`; several kits → ask which; never mix two). Read: segments and their daily life, pains in their words, desires, objections, markets and languages, positioning, must include / must exclude, forbidden claims. Reuse the pain map (`lyra-video-hooks` Step 1). No segments in the kit → 3 to 5 segment hypotheses from the app card, to confirm, and keep moving in the same message.
+4. **Variation map** (user text node "Variation map"). One line per candidate: code · segment · mode A (the one layer) or B (the bundle) · what changes, layer by layer · hypothesis · why this segment matters. Offer 3 to 5, recommend 2 with one line why.
+   (The original V1: the Stride storytime from `lyra-ugc-video`, Dana, 31, office worker, on her doorstep at 7 am in new running shoes.)
+   > V2 · office workers (same segment as V1) · A: person only (a converted skeptic, Leo, 33) · a doubting peer earns more trust than a self-ironic one
+   > V3 · office workers · A: setting only (the stairwell of her building instead of the doorstep) · a cramped, grey stairwell is closer to most people's mornings
+   > V4 · night-shift nurses (kit segment 2) · B: person, wardrobe (scrubs under an open jacket, mask marks), time (9 am, after the shift), 3 words · nurses stop for someone who runs on the wrong clock like them
+   > V5 · Brazil, office workers · B: person, setting, market markers, voice and language (Brazilian Portuguese) · a local face, street and voice beat a dubbed import
+5. **Intake quiz** (`lyra-workflow-steps` Step 1 format: one message, multiple choice, options from the Brand Kit, the recommended option first): which segments, markets or layers (with your recommendation) · mode A or B per version · how many (default 2 + the original as control) · language per version · screenshots or a screen recording, if a phone moment must be rebuilt and they aren't in the workflow (look on the store pages first) · anything the brand doesn't want on screen (an age group, a car class, a look).
+
+**Defaults (state, don't ask):** 2 versions + the original as control · **one variation per version**, copied from the original, which stays Main and untouched · mode A for tests, B for a new segment or market · cheapest informative layer first when the user has no preference (voice on a separate VO, a prop, wardrobe) · same length, ratio and platform as the original · real people: Seedance 2.5, references only, the original's resolution (720p by default), sound on · Nano Banana Pro for every image, 9:16, 2K (4K for close selfies) · captions changed only where words changed · same music, end card, CTA and hook.
+
+**Recommended first run:** A. The changed images (portraits, wardrobe or world frames for every version; images are cheap, and they show whether the variation reads in one glance).
