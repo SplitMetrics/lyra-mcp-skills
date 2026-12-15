@@ -61,6 +61,7 @@ Core skills hold the shared rules; the others point to them.
 | `lyra-static-image-generation` | **Core image skill.** Static ads and images end to end: concept, layout, on-image text, realism, models, references, de-slop |
 | `lyra-video-ad-generation` | **Core video skill.** Video ads end to end: brief, script, scenes, keyframes, clips, voiceover, music, assembly |
 | `lyra-brand-kit` | **Core brand skill.** Build the app's Brand Kit from what the user sends, fill it into Lyra, and the rules every skill follows to read it |
+| `lyra-capsule` | Reusable characters, settings and styles: create with a preview (preset and voice chosen by the user), add to a workflow, pick which images, text and voice reach downstream nodes |
 | `lyra-workflow-layout` | Canvas layout for every workflow Claude builds or changes: sections in run order, STEP notes, the team's color code |
 | `lyra-video-editor` | Assembly stage of every video: mix, end card, text, captions, pacing, SFX, render check, 59/30/15 s cutdowns |
 | `lyra-ugc-video` | UGC-style ads: a realistic person talking to the camera (talking head, testimonial, storytime, street interview) |
