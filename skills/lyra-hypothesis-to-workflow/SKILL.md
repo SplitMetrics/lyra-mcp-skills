@@ -51,20 +51,9 @@ Load each with the Skill tool, `get_skill` on the Lyra MCP server, or by reading
 1. `list_ad_accounts`. One account → name it ("Reading the backlog of {name}"); several → ask which. Keep its `brand_kit_uuid`: Step 3 needs it.
 2. `list_hypotheses(ad_account_id)` — default order `-refreshed_at`; page with `limit`/`offset` (max 100 per page).
 3. **Show the backlog short**, one line each: title · `creative_type` · `status` · how many `evidences` · what it bets on in ≤8 words. Never paste a `description` here.
-4. **Which one is best.** Call `get_creative_metrics` first, for every hypothesis with evidence worth comparing — pass each one's evidence `ad_asset_id`s and its own `ad_account_id`; an id the lake has no data for is absent from the result, not zero. Then read these signals, in no fixed priority order, and say which you weighed:
+4. **Which one is best.** Call `get_creative_metrics` first, for every hypothesis with evidence worth comparing — pass each one's evidence `ad_asset_id`s and its own `ad_account_id`; an id the lake has no data for is absent from the result, not zero. Compare the same metric across hypotheses (ThruPlays against ThruPlays), never different metrics. Then weigh, in no fixed order, and say which you used: evidence volume (`len(evidences)`: several creatives is a pattern, not one lucky ad) · numbers in the hypothesis `description` as a fallback · whether the evidence creatives are still live · `status` (`in_progress` already has a workflow via `automation_uuid` — open it, don't rebuild; `not_started` means someone picked it up) · `refreshed_at` · fit with the request (the user's explicit wish wins) · `creative_type` (decides the base skill in Step 2). Table: `references/ranking-signals.md`.
 
-   | Signal | Where to read it | How to read it |
-   |---|---|---|
-   | Real performance | `get_creative_metrics` on the evidence `ad_asset_id`s | the strongest signal when present; compare the same metric across hypotheses (ThruPlays against ThruPlays), never different metrics against each other |
-   | Evidence volume | length of `evidences` | several creatives behind an idea is a repeated pattern, not one lucky ad |
-   | Numbers in the idea itself | the hypothesis `description` | fallback for what `get_creative_metrics` didn't cover; still never mix metrics |
-   | Evidence creatives still live | `evidences[].url`, with a browser or the user's Ads Manager | an idea built on an ad still running beats one built on a dead ad |
-   | `status` | `new` / `not_started` / `in_progress` | `in_progress` already has a workflow (`automation_uuid` set) — open it, don't rebuild; `not_started` means someone already picked it up |
-   | `refreshed_at` | how recently the daily run re-derived it | fresher evidence, same idea, is worth a fresh look |
-   | Fit with the request | title and description against what the user asked | the user's explicit wish wins over every row above |
-   | `creative_type` | `video` or `image` | decides which base skill loads in Step 2 |
-
-   **Honesty rule.** `evidences` carries only `ad_asset_id`, `ad_asset_name` and `url` — no metrics live on the hypothesis object. Numbers `get_creative_metrics` has no data for, and numbers not quoted in the hypothesis's own `description`, must not be invented — say the gap plainly and rank on evidence count and fit instead.
+   **Honesty rule.** `evidences` carries only `ad_asset_id`, `ad_asset_name` and `url` — no metrics on the hypothesis object. Never invent numbers `get_creative_metrics` lacks or the `description` doesn't quote; say the gap plainly and rank on evidence count and fit.
 5. **Offer the recurring check** — once per conversation, on every entry path (here, or when arriving from `get_hypotheses_summary`), even if the user is only browsing or declines to build. See "Recurring check" below. Create it only if they agree.
 6. **Recommend one**, with the reason in one line, and say in one line each what the runners-up bet on. Let the user pick; never pick for them.
 7. **Park without building:** the user wants to claim an idea but not build yet → `pick_up_hypothesis(hypothesis_uuid)` (sets `not_started`), say it's marked, stop.
@@ -72,7 +61,7 @@ Load each with the Skill tool, `get_skill` on the Lyra MCP server, or by reading
 
 ### Recurring check
 
-Offer it if nothing already checks this account's backlog daily. Cadence is daily — the backlog only refreshes once a day (`refreshed_at`), so anything tighter finds nothing new. How to set one up is host-specific (a scheduling skill or slash command, a Tasks/routines feature, or none); use whatever the current client exposes, and if it's unclear whether one exists, ask once rather than skipping it or inventing a mechanism. Whatever the host, give the schedule's recurring prompt this literal instruction, not a paraphrase: *call `get_hypotheses_summary`, and if it names an account, follow `lyra-hypothesis-to-workflow` from Step 1 for that account.* That keeps an unattended fire from skipping brief approval or the Step 4 audit.
+Offer it if nothing already checks this account's backlog daily (the backlog only refreshes once a day). Host-specific: use whatever scheduling facility the client exposes; if unclear whether one exists, ask once rather than skip or invent one. Whatever the host, the schedule's recurring prompt is this literal text, not a paraphrase: *call `get_hypotheses_summary`, and if it names an account, follow `lyra-hypothesis-to-workflow` from Step 1 for that account.* That keeps an unattended fire from skipping brief approval or the Step 4 audit. Detail: `references/recurring-check.md`.
 
 ---
 
@@ -106,31 +95,27 @@ Offer it if nothing already checks this account's backlog daily. Cadence is dail
 
 ## Step 4. Audit what came back — before any `run_node`
 
-`lyra-workflow-review`'s rule **"`is_valid: true` is not enough"** applies here harder than anywhere: some nodes come back invalid with a clear `validation_error` (easy to fix); at least one kind comes back **valid and still fails its run with no message at all**.
+`lyra-workflow-review`'s rule **"`is_valid: true` is not enough"** applies here harder than anywhere: some nodes come back invalid with a clear `validation_error`; at least one kind comes back **valid and still fails its run with no message at all**.
 
 **Procedure:** `get_workflow` → `list_node_configs` once → `list_voices` if there's a voiceover node → walk every node → `update_node` with listed values only → `get_workflow` again and confirm each value stored.
 
-| Check | How to see it | What to do | Weight |
-|---|---|---|---|
-| No model on a generation node | `is_valid: false`, `validation_error: "settings.data is missing required keys: model_name"` — seen on `video_script`, `text_voiceover_generation`, `text_for_music_generation`, `audio_voiceover_generation`, `audio_music_generation` | `update_node` with a model `list_node_configs` lists for that node's type and action | Blocks |
-| **Voiceover node (`audio_voiceover_generation`) with no `voice`** | `data` has `model_name` and **no `voice`**; `is_valid` stays **`true`**, no `validation_error`, nothing names the problem. The run then fails outright with a generic "Internal error, something went wrong" — no fallback to a default voice | `list_voices` (`search` by the brief's language or market); pick on language, accent, gender, age and description against the persona in the brief; `update_node {voice: "<uuid>", language_code: "<xx>"}`. Offer `preview_url` if the user wants to hear it | **Blocks** |
-| Model arrived pre-filled (seen on the video-generation node) | `is_valid: true`, a `model_name` and settings (e.g. duration) nobody here chose | check against the base skill's Reference A and the brief's length; name it and the recommended alternative with the price difference (Step 5) | Wastes credits |
-| No prompt on a text-generation node **that already has an incoming text edge** | no `prompt` in `data`, an edge from the brief node present | the edge is the **source material**, not the instruction — `video_script`, `text_voiceover_generation` and `text_for_music_generation` each need their **own** prompt saying what to write *from* that input (base Prompt rules) | Blocks |
-| No prompt, no text edge in | no `prompt`, no text edge | write it from the brief (base Prompt rules / Reference F) | Blocks |
-| A prompt that doesn't belong to this ad | content clearly unrelated to the brief, on a node you didn't write to | say what you found, ask before overwriting; verify prompt content even on nodes that look valid — backend-carried state isn't automatically trustworthy | Wastes credits |
-| An upload with no file | no `files` in `data` (`upload_video` "Brand video asset" can be empty and still `is_valid: true` — an optional slot) | check the assigned Brand Kit for a brand video asset: it has one → attach it (`create_upload` → `attach_upload`); none → `delete_node` it rather than leave an empty node wired into the composer. The logo usually arrives attached from the Brand Kit, so in practice this is almost always the brand-video-asset node. Ask the user only if it's genuinely unclear whether the brand has one | Confusing if left empty |
-| `credits: null` on a paid node | a setting is missing | set it — the node can't be priced until then | Blocks |
-| Settings against the brief | duration, ratio, resolution vs. the brief's ratio and length | `update_node` with listed values | Wastes credits |
-| Edges | brief → music brief → music · brief → voiceover script → voiceover · brief → video script → video · {logo, brand asset, music, voiceover, video} → composer | observed pre-wired correctly in every build so far; check anyway, `connect_nodes` whatever's missing | Blocks if missing |
-| Composer arrives with an empty timeline | `video_composer`, ratio set, no tracks yet | normal — it absorbs its connected inputs on first run (Step 7) | — |
+**Checks, each a pre-run blocker unless noted** (full table with how-to-see-it and an observed build: `references/node-audit.md`):
+- **No `model_name` on a generation node** (`validation_error: "settings.data is missing required keys: model_name"`; seen on `video_script`, `text_voiceover_generation`, `text_for_music_generation`, `audio_voiceover_generation`, `audio_music_generation`) → `update_node` with a model `list_node_configs` lists for that node's type and action.
+- **A voiceover node (`audio_voiceover_generation`) with no `voice`** → `data` has a `model_name` and no `voice`, yet `is_valid` stays **`true`** with no `validation_error`; the run then fails outright with a generic "Internal error, something went wrong" (no default-voice fallback). `list_voices` (`search` by the brief's language or market), pick on language, accent, gender, age and description against the persona, `update_node {voice: "<uuid>", language_code: "<xx>"}`; offer `preview_url` if the user wants to hear it.
+- **A text-generation node with no `prompt`, even with an incoming text edge** — the edge is source material, not the instruction. `video_script`, `text_voiceover_generation` and `text_for_music_generation` each need their **own** prompt saying what to write *from* that input (base Prompt rules).
+- **A prompt that doesn't belong to this ad** (on a node you didn't write to) → say what you found and ask before overwriting; verify prompt content even on nodes that look valid. *(Wastes credits.)*
+- **A pre-filled model nobody chose** (seen on the video-generation node, with e.g. `duration: 5`) → check against base Reference A and the brief's length; name it and the alternative with the price difference in Step 5. *(Wastes credits.)*
+- **An upload with no file** (`upload_video` "Brand video asset" can be empty and still `is_valid: true`; the logo usually arrives attached) → the assigned Brand Kit has a brand video asset: attach it (`create_upload` → `attach_upload`); none: `delete_node` it rather than leave an empty node wired into the composer. Ask only if it's unclear whether the brand has one.
+- **`credits: null` on a paid node** → a setting is missing; set it.
+- **Settings against the brief** (duration, ratio, resolution) → `update_node` with listed values. *(Wastes credits.)*
+- **Edges**: brief → music brief → music · brief → voiceover script → voiceover · brief → video script → video · {logo, brand asset, music, voiceover, video} → composer. Observed pre-wired correctly so far; check anyway and `connect_nodes` whatever's missing.
+- The composer arriving with an empty timeline is normal — it absorbs its inputs on first run (Step 7).
 
-**Does the graph match what was approved?** The table catches a half-filled node, not the backend including or omitting the wrong node entirely. Check the graph against `elements_to_include` and the brief's `description` before Step 5:
-- A node for an element the brief **excluded** (e.g. a voiceover node when `voiceover` was dropped) → name it and `delete_node` it; nothing has run, so there's no result to lose.
-- Something the `description` clearly asks for that no `elements_to_include` value can express (a persona shot, an extra screen, a second scene) with no node in the graph → add it with the matching `create_*_node` tool and `connect_nodes`.
-- Name every addition or removal in the Step 4 report; the user approved a brief, not a specific graph, and should see where the two diverged.
-- Bounded by `delete_node`'s own rule: a node with actual content that doesn't trace back to an excluded element, or an upload the user did attach, is not this skill's to remove without asking first.
-
-**One observed build** (not a contract): a 9:16 video hypothesis with `elements_to_include: [music, voiceover, logo, brand_video_asset]` came back as a `user_text` brief (filled, valid) · an `upload_image` logo (pre-attached from the Brand Kit, valid) · an `upload_video` brand asset (no file, still valid — deleted since the Brand Kit had none) · `text_for_music_generation` + `audio_music_generation` (label-only, no `model_name`) · `text_voiceover_generation` + `audio_voiceover_generation` (label-only, no `model_name`) · a `video_script` (label-only, no `model_name`) · a `video_generation` (pre-filled with a Kling turbo model, `duration: 5`, valid) · a `video_composer` with the ratio set and an empty timeline.
+**Does the graph match what was approved?** Check it against `elements_to_include` and the brief's `description` before Step 5:
+- A node for an element the brief **excluded** → name it and `delete_node` it; nothing has run.
+- Something the `description` clearly asks for that no `elements_to_include` value can express (a persona shot, an extra screen) with no node → add it with the matching `create_*_node` tool and `connect_nodes`.
+- Name every addition or removal in the Step 4 report; the user approved a brief, not a specific graph.
+- Bounded by `delete_node`'s own rule: a node with real content that doesn't trace back to an excluded element, or an upload the user attached, is not this skill's to remove without asking.
 
 ---
 
@@ -179,16 +164,14 @@ Sections for a hypothesis-built video, in reading order: **Creative brief** (lim
 
 ## Runtime failures in a hypothesis-built workflow
 
-Base Reference G covers model errors in general. What's specific here is a run failing with a bare **"Internal error, something went wrong"** — no `validation_error`, on a node that was `is_valid: true`; seen on text-generation and voiceover nodes. The ladder:
+Base Reference G covers model errors in general. What's specific here is a run failing with a bare **"Internal error, something went wrong"** — no `validation_error`, on a node that was `is_valid: true`. The ladder:
 
-| # | Do | Why |
-|---|---|---|
-| 1 | `audio_voiceover_generation`? Check `voice` **first**; not set → Step 4's voice fix, rerun | three blank failures in a row across two models, fixed first try by the voice alone |
-| 2 | Any node: `get_workflow`, read the actual prompt or content. Empty, or not this ad's? Fix and rerun | a node can be valid and still have nothing — or the wrong thing — to work from |
-| 3 | Still failing → **one** retry with a different `model_name` from `list_node_configs` for that action; say which and its credits in the same message | observed once: a text node failed on one vendor's models and ran first time on another's — a fact about one deployment on one day, **not** a rule; re-test it, never hard-code "never use X" |
-| 4 | **Two failed tries on the same node → stop.** One message: what was tried, what it has cost, and 2-3 ways on (another model, a simpler prompt, drop that element and rebuild the edit without it, leave it to the user) | `lyra-fix`'s stop rule — never loop through the model list unasked |
+1. `audio_voiceover_generation`? Check `voice` **first**; not set → Step 4's voice fix, rerun.
+2. Any node: `get_workflow` and read the actual prompt or content. Empty, or not this ad's? Fix and rerun.
+3. Still failing → **one** retry with a different `model_name` from `list_node_configs`; say which and its credits in the same message. (One observed case where another vendor's model worked is a fact about one deployment on one day, not a rule — never hard-code "never use X".)
+4. **Two failed tries on the same node → stop** (`lyra-fix`'s rule). One message: what was tried, what it has cost, and 2-3 ways on (another model, a simpler prompt, drop that element, leave it to the user). Never loop through the model list unasked.
 
-Every failed try spends credits; put the running spend in the same message (base Step 6).
+Every failed try spends credits; put the running spend in the same message (base Step 6). Why-column and history: `references/runtime-failures.md`.
 
 ---
 
