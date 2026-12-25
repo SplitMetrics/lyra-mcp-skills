@@ -7,7 +7,7 @@ description: Base skill for video ads in Lyra. Builds a mobile app video ad end 
 
 The main video skill for Lyra: the core video rules (models, brief, audio, app UI, consistency, prompt craft, errors, de-slop) the smaller video skills point to. Open each reference only at the step that names it.
 
-**Other skills, when you need them.** How a converting ad is built (six blocks, hook, CTA, end card, proof, the words concept / angle / hook, Ads Manager names): `lyra-ad-standard`, read it before planning. Structures to pick from: `lyra-ad-concepts`. Canvas: `lyra-workflow-layout`, read it now, it lays out every build before the first `run_node`. Assembly and captions (stage 3): `lyra-video-editor`, read it now. After the final render: `lyra-result-check`, straight away. Format skills (UGC, hooks, short drama, UI motion, copy competitor, variations) add their own rules on top of this one.
+**Other skills, when you need them.** How a converting ad is built (six blocks, hook, CTA, end card, proof, the words concept / angle / hook, Ads Manager names): `lyra-ad-standard`, read it before planning. Structures to pick from: `lyra-ad-concepts`. Canvas: `lyra-workflow-layout`, read it now, it lays out every build before the first `run_node`. Assembly and captions (stage 3): `lyra-video-editor`, read it now. After the final render: `lyra-result-check`, straight away. The same finished video in another aspect ratio: `lyra-video-resize`. Format skills (UGC, hooks, short drama, UI motion, copy competitor, variations) add their own rules on top of this one.
 
 **The 8 steps** every build follows (context and quiz, concept and plan, one approval message with the cost, build, pre-run check, credits and run, run and report, verify), variations, two different people A and B, picking results, links, follow-ups and failures: `lyra-workflow-steps`, read it now. Whose instructions win: the user's in this chat → the skills' defaults → the Brand Kit's facts.
 
@@ -52,7 +52,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 ## Defaults (the quiz's recommended options; say them if the quiz is skipped)
 
-Reels / TikTok · 9:16 · 15 s, end card included · English · voiceover on · instrumental music as its own node in the Video Editor · Seedance 2.5 for real people, Seedance 2.0 for illustration and UI · 720p (1080p only on the user's choice, with its price) · sound on at generation · Nano Banana Pro for keyframes · two different characters A and B for any person · one result per node · captions asked in the approval message · CTA inside the video, the standard end card.
+Reels / TikTok · 9:16 · length from the idea, no fixed default: Claude suggests the seconds the story needs and asks how long the user wants it (`references/video-steps.md`) · English · voiceover on · instrumental music as its own node in the Video Editor · Seedance 2.5 for real people, Seedance 2.0 for illustration and UI · 720p (1080p only on the user's choice, with its price) · sound on at generation · Nano Banana Pro for keyframes · two different characters A and B for any person · one result per node · captions asked in the approval message · CTA inside the video, the standard end card.
 
 ## Gotchas
 
@@ -65,6 +65,11 @@ Reels / TikTok · 9:16 · 15 s, end card included · English · voiceover on · 
 - **No model makes 60 s in one clip:** two 30 s halves, joined in the Video Editor.
 - **The VO is about 1 s shorter than the video;** too long → cut words, never regenerate the video.
 - **A rerun with an unchanged prompt fixes nothing:** change the prompt, reference or model.
+- **The user's words are never rewritten:** brand, product and feature names and every word the user wrote stay exactly as given, in every language. Listen for them in each clip; a wrong word → regenerate only that short clip, never the whole video (`references/audio.md` → The user's words).
+- **Exact audio or a word-perfect script → Talking Head, not Seedance speech:** Seedance changes words even with the audio connected as a reference; the Talking Head node keeps the given audio. Check every word after (`references/audio.md`).
+- **One style, locked:** the style anchor is written once and repeated word for word in every image and video prompt. After a style change (2D to 3D, warmer, another look) update every node that shows the style and check every scene, not only the one edited (`references/consistency.md`).
+- **Pace:** the picture changes every 2 to 3 s; plan more, shorter shots ("cut to" every 2 to 3 s). One unbroken shot longer than 3 to 4 s in a UGC or performance ad is a fail; a slow format (a slow song, a calm story) says its pace in the plan.
+- **Split screen:** each half is generated for the cell it fills and merged in the Video Editor, never two full 9:16 clips shrunk into a stack (`lyra-video-editor` → Split screen).
 
 ## Reference files
 

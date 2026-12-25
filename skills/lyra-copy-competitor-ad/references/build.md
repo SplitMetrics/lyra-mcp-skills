@@ -11,7 +11,7 @@ The format of the reference decides the build. The user's explicit choices overr
 | UI motion, floating phone, demo of screens | `lyra-ui-motion-video` | our screenshots → design frames → one Seedance 2.0 frame clip per shot → end card → Video Editor | nano-banana-pro · seedance-2.0 |
 | Lifestyle, POV, cinematic, real people without speech | base skill | character image → one multi-shot clip with "cut to" in the reference's order → VO + music → Video Editor | nano-banana-pro · seedance-2.5 |
 | Illustration, cartoon, stylized, moving text | base skill | keyframe per shot in our style → Seedance 2.0 with frames → Video Editor | nano-banana-pro · seedance-2.0 |
-| The mechanism is one signature movement (a dance, a gesture, a fall) | base skill | our character image + **a motion video we own or film**, never their footage → **Kling 3.0 Motion Control** (the only non-Seedance model, for an exact movement); speech parts stay on Seedance 2.5 | kling-v3-motion-control · seedance-2.5 |
+| The mechanism is one signature movement (a dance, a gesture, a fall) | base skill | our character image + **a motion video we own or film**, never their footage → **Seedance 2.5** with both as references (close to the movement, not exact: say it) | seedance-2.5 |
 | Longer than 30 s | `../lyra-video-ad-generation/references/models.md` | the script split in two parts at a natural beat, same references, two clips, joined in the Video Editor | seedance-2.5 |
 | A split screen, chat thread or comment reply | `lyra-video-hooks` (catchy formats) | as the hook skill; bubbles and comments stylised, our own text | nano-banana-pro · video_composer |
 

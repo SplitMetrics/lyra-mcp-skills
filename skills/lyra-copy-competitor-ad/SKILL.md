@@ -1,6 +1,6 @@
 ---
 name: lyra-copy-competitor-ad
-description: Copy a competitor's video ad for a mobile app in Lyra. Analyses the reference video in the team's video creative classification standard (Lyra's Creative Analysis node or Claude's own frame by frame teardown), takes every fact from the user's Brand Kit, offers ways to retell the reference, rewrites the script for the brand and the request, then generates the new video. Two modes, close remake (same beats, timing and shots) or free adaptation (same idea and structure). Use for "copy this competitor ad", "make an ad like this one", "remake this video for my app", "do this TikTok / Reel for us", "analyse this ad and make ours", a Meta Ad Library or TikTok link to a video, or any video reference to adapt. Static ads, banners and carousels go to lyra-copy-competitor-static. Core video rules come from lyra-video-ad-generation.
+description: Copy a competitor's video ad for a mobile app in Lyra. Analyses the reference video in the team's video creative classification standard (Lyra's Creative Analysis node every time, plus Claude's own frame by frame look), takes every fact from the user's Brand Kit, offers ways to retell the reference, rewrites the script for the brand and the request, then generates the new video. Two modes, close remake (same beats, timing and shots) or free adaptation (same idea and structure). Use for "copy this competitor ad", "make an ad like this one", "remake this video for my app", "do this TikTok / Reel for us", "analyse this ad and make ours", a Meta Ad Library or TikTok link to a video, or any video reference to adapt. Static ads, banners and carousels go to lyra-copy-competitor-static. Core video rules come from lyra-video-ad-generation.
 ---
 
 # lyra-copy-competitor-ad
@@ -44,7 +44,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 1. **Rules of copying and the two modes** (close remake or free adaptation): `references/copy-rules.md`. Read it first.
 2. **The reference and the request** (sources, why this ad, what the user wants changed, defaults): `references/intake.md`.
-3. **Analyse the reference** into one teardown with two layers (layer 1 the classification JSON, layer 2 the production breakdown), with Lyra's Creative Analysis node or Claude's own look: `references/analysis.md`. Layer 1 follows `references/video-analysis-standard.md` word for word.
+3. **Analyse the reference** into one teardown with two layers (layer 1 the classification JSON, layer 2 the production breakdown), always with Lyra's Creative Analysis node first (it hears the sound, Claude can't), then Claude's own look for what it missed: `references/analysis.md`. Say in the plan what the node found. Layer 1 follows `references/video-analysis-standard.md` word for word.
 4. **The Brand Kit sheet**, then **one message to the user**: the reference in 3 to 4 lines, the mode question in the kit's terms, 2 to 3 variations, the ending, only the open questions: `references/brand-kit-and-questions.md`.
 5. **Transfer map and new script**, side by side with the reference: `references/transfer-map-and-script.md`. The concept for approval follows `lyra-workflow-steps` Step 2.
 6. **Build and run** (the graph per reference format, the video reference policy, layout, prompt rules, run order): `references/build.md`.
@@ -62,7 +62,7 @@ Mode recommended by Claude, the user picks · same length, ratio and platform as
 - **Look test on the whole video:** a viewer must not think ours is theirs. Change the person, place, palette or line until it passes.
 - **Their claims, footage, music, UI and people never go in.** Our screens come from our screenshots or our screen recording (used as a layer in the Video Editor); missing → look on the store pages and the official site, then ask.
 - **No "as in the reference" in a prompt.** Describe each shot in words; the model never sees their ad unless a video reference is connected on purpose (remake only, on request, with its job stated and a leak check).
-- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice). The one exception: Kling 3.0 Motion Control when a signature movement must be repeated exactly, from footage we own.
+- **Seedance by default for video** (2.5 for people, 2.0 for stylized and UI); the model and quality are a quiz question with price, time and pros and cons of each option (`../lyra-video-ad-generation/references/models.md` → Model choice). A signature movement to repeat, from footage we own → Seedance 2.5 with that video as a reference. Kling, Veo, Gemini Omni and Runway only when the user asks for them by name.
 - **Page links from Ad Library or TikTok are not files.** Ask for the downloaded file or an upload in Lyra; don't retry the link.
 
 ## Reference files

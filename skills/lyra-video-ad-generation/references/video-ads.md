@@ -11,7 +11,7 @@ Stops the scroll from the first frame (speech or action within 0.3 s, the hook r
 
 ## Inputs and defaults
 **Required (ask if missing):** the app (brand kit or app card) · what the ad is about or the idea, if the user has one · app screenshots, if the ad shows the app.
-**Defaults (the recommended options in the intake quiz; if the quiz is skipped, state them in the plan):** Reels / TikTok · **9:16** (16:9 only if asked) · **15 s** · English · voiceover on · music on (instrumental, its own music node in the Video Editor; never inside a clip where someone speaks) · **Seedance 2.5** recommended for real people, **Seedance 2.0** for illustration / UI-heavy · **720p** by default (1080p only when the user picks it, with its price) · ask which model and quality the user prefers in the intake quiz, with your recommendation and why · **sound on** at generation (mute in the Video Editor if needed) · Nano Banana Pro for keyframes · 1 result per node.
+**Defaults (the recommended options in the intake quiz; if the quiz is skipped, state them in the plan):** Reels / TikTok · **9:16** (16:9 only if asked) · **length suggested from the idea and asked** (`video-steps.md`, quiz) · English · voiceover on · music on (instrumental, its own music node in the Video Editor; never inside a clip where someone speaks) · **Seedance 2.5** recommended for real people, **Seedance 2.0** for illustration / UI-heavy · **720p** by default (1080p only when the user picks it, with its price) · ask which model and quality the user prefers in the intake quiz, with your recommendation and why · **sound on** at generation (mute in the Video Editor if needed) · Nano Banana Pro for keyframes · 1 result per node.
 **Run:** everything after the one yes, in stage order (Step 6).
 
 ## Concept
@@ -32,7 +32,7 @@ The user's explicit choices override any column. Model choice and price rules: `
 | The app's UI on screen | user screenshots → phone image (character + screenshot) → short clip, or UI insert laid over in Video Editor (`app-ui.md`); a screen recording the user has → a layer in the Video Editor, as is | seedance-2.0 (frames) or seedance-2.5 (refs) | models break UI in long busy clips |
 | Exact start and end frame | first + last frame per clip | seedance-2.0 | frames keep both pictures exact (not for people talking) |
 | Very short product / nature shot | references → one short clip | seedance-2.5 | realism |
-| Repeat a movement exactly from a video (the user's own footage) | character image + the motion video | kling-v3-motion-control | the only case for a non-Seedance model: exact motion transfer |
+| Repeat a movement exactly from a video (the user's own footage) | character image + the motion video | seedance-2.5 (both as references) | carries the movement over closely, not exactly; Kling only if the user asks for it |
 | A reference ad to adapt | Upload Video → Creative Analysis → script (written by you from its output) → as default row | as default row | keeps the mechanism, not the identity |
 | Many drafts / tight budget | draft model for tries, rerun the winner on the recommended model | seedance-2.0-fast, seedance-2.0-mini | spend on the winner only |
 
@@ -67,7 +67,7 @@ Full prompt craft (nine blocks, video formula, camera, light, materials, physics
 | Voiceover runs over the video | Words for (video − 1 s) at a calm pace; shorten text or faster voice, never regenerate video |
 | Artist name in the music brief (error) | Describe genre, tempo, mood |
 | Sound turned off at generation | Keep sound on; mute in Video Editor |
-| The model chosen silently, or a model outside the list offered | The model is a quiz question (`models.md` → Model choice): Seedance 2.5 recommended for people, 2.0 for stylized, UI and exact frames, Flux 3 Max and MiniMax H3 as options, the quality (720p or 1080p) as its own question; Kling and the rest only on the user's yes |
+| The model chosen silently, or a model outside the list offered | The model is a quiz question (`models.md` → Model choice): Seedance 2.5 recommended for people, 2.0 for stylized, UI and exact frames, then HappyWan and Flux 3 Max, with Seedance 2.6, MiniMax H3 and Sora 2 as other options, the quality (720p or 1080p) as its own question; Kling, Veo, Gemini Omni and Runway only when the user asks for them |
 | Claims a text brief/script node keeps the character consistent | A text doesn't make the character consistent; consistency = character image as reference + anchors |
 | Clips where someone speaks come with their own background music under the voice, a different track in each | The no-music sound line in every clip with speech + "background music" in Avoid; our music only as its own node in the Video Editor; a clip with speech that still has music is rerun |
 | Whole graph in one Section, uploads at the end | One Section per stage, left to right, uploads next to the node they feed (`lyra-workflow-layout`) |

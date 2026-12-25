@@ -19,5 +19,5 @@
 | Face drifts | `consistency.md` → "When it breaks" |
 | Text appears in video | Remove it from the prompt; text goes on in the Video Editor |
 | Longer than the model allows | Two halves or split script (`models.md`) |
-| Another video model asked for (Kling, Veo, Sora…) | Build on it: it is the user's choice. Say once what Seedance does better for this ad, write the choice in the plan, check the result more strictly |
+| A model we don't recommend asked for by name (Kling, Veo, Gemini Omni, Runway) | Build on it: it is the user's choice. Say once what Seedance does better for this ad, write the choice in the plan, check the result more strictly |
 | Two failed tries | Rewrite the scene in the script; if the image confuses the model, use it as a reference instead of a frame (where allowed); never rerun unchanged |

@@ -2,7 +2,7 @@
 
 ## Step 1a: analyse the reference
 
-Two paths, one standard. Use Path 1 when it's available, Path 2 when it isn't, and both when Path 1 leaves gaps. The result is always one **teardown** with two layers, saved in the user text node "Reference teardown":
+Two paths, one standard. **Path 1 runs every time for a video reference:** only Lyra's Creative Analysis node hears the sound, and Claude and ChatGPT miss frames. Path 2 fills what Path 1 leaves out. Path 2 alone only when the node fails twice (retry once with another text model from `list_node_configs`: the node has failed on one model with "Internal error" and worked on another), and then say so in the plan. The result is always one **teardown** with two layers, saved in the user text node "Reference teardown":
 
 - **Layer 1, creative classification:** one JSON object in the team's video ad analysis standard (`references/video-analysis-standard.md`: taxonomy, schema, rules). It says what the ad **is**, in fixed categories the team can compare and pattern-match across many ads.
 - **Layer 2, production breakdown:** what Claude needs to **rebuild** it: shot list with times, person, camera setup, voice, pacing, don't copy list. Layer 1 alone isn't enough for a remake.

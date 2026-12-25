@@ -10,14 +10,14 @@ When the user gives a task for a video, send the quiz (form and rules: `../lyra-
   1. **Idea:** 2–3 short concept options built on different pains or angles (one line each, the hook in quotes) + "my own idea".
   2. **Format:** person talking to camera (UGC) · a short story with scenes · animated / 3D · app screens in motion · POV.
   3. **Who is on screen:** 2–3 personas from the audience (age, vibe, place) · no person. Whatever is picked, two different characters A and B are made from it (`../lyra-workflow-steps/references/two-people.md`).
-  4. **Length and placement:** 10 s · 15 s (recommended for Reels / TikTok) · 30 s · 60 s.
+  4. **Length and placement:** always asked, unless the user already gave the length. Read the idea first and recommend the length it needs, with one line why; the card's options sit around that number. 15 to 30 s is a common length, not a rule. Short dramas and song ads often run over 60 s, and that is normal: never push for a shorter cut.
   5. **Voice:** the person speaks on camera · voiceover · music and text only; language.
   6. **Music:** 2–3 moods that fit the idea · no music.
   7. **App screens (always asked when the ad shows the app):** I find them on the official store page and site (recommended) · you send your own (screenshots or a screen recording) · use the ones already in Lyra (only when the brand has uploads) · no app screen in this ad. Never take them silently.
   8. **CTA / offer:** the Brand Kit's offer · a plain "Download" · other. The CTA sits inside the video, before the ending (`../lyra-ad-standard/references/cta.md`).
   8b. **Ending:** the standard end card (recommended) · native, ending on the person (CTA in the speech + the app icon as a small panel in the last 2 s) · both, for an A/B (`../lyra-ad-standard/references/end-card.md`).
   9. **Captions:** yes (recommended when someone speaks) · no.
-  10. **Model and quality (always asked):** two questions next to each other: the model (Seedance 2.5, recommended for people · Seedance 2.0, recommended for 2D, UI and exact frames · Flux 3 Max · MiniMax H3, all four every time) and the quality (720p recommended · 1080p with its price); each with this plan's price, the time per clip and one line of pros and cons (`models.md` → Model choice).
+  10. **Model and quality (always asked):** two questions next to each other: the model (Seedance 2.5, recommended for people · Seedance 2.0, recommended for 2D, UI and exact frames · HappyWan · Flux 3 Max, all four every time; Seedance 2.6, MiniMax H3 and Sora 2 named in the question as other options) and the quality (720p recommended · 1080p with its price); each with this plan's price at 720p and 1080p, the time per clip and one line of pros and cons (`models.md` → Model choice).
 - **Always in a video quiz**, whatever else is skipped: who is on screen (3), the app screens (7) when the ad shows the app, and model and quality (10).
 
 ## Step 2: the plan, a worked example

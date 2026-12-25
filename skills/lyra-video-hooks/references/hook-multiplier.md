@@ -30,6 +30,8 @@ A round can mix hypotheses, but say which hook tests what, so the result teaches
 
 **4. Scale.** Four new hooks per round by default (the rubric's four); more when the budget allows, built in rounds from the shortlist and the bank. Each round's winners and losers go to the hook repository with the hypothesis they tested.
 
+**Change one thing inside the body** (a prop, a screen, one shot), not the hook: `../lyra-fix/references/change-one-thing.md`.
+
 **5. Reading the result.** The winning hypothesis is the learning, not only the winning video: a winning pain or segment feeds the next ads, angles and Brand Kit notes; a winning kind or framing becomes the default for the next round.
 
 **Double hook (optional, mode A):** a second proven hook right after the first (0 to 3 s, then 3 to 6 s). Offer as one extra variant when hold rate is low or CPC is high; it is a Better test.

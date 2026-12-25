@@ -11,7 +11,7 @@ The user's explicit choices override any row. Models and prices: `../lyra-video-
 | A workflow on frame models (Seedance 2.0) | as the default; the new or swapped frame becomes the clip's first (and last) frame, linked right after it has a result and the user selected one. An original made on another video model: the versions are built on Seedance (2.0 frames, 2.5 for people), said once in the plan, since the control was made on another model | nano-banana-pro · seedance-2.0 |
 | A version that needs its own workflow (another app or client, shared separately) | the workflow menu (⋮ next to the name) → **Save as a new workflow**; no MCP tool does this, so ask the user to click it (or do it in their browser if they allow), then work there as in the default row | as the original |
 | **A finished video, the person speaks** | frames + transcript → the new portrait and world frames (frame swaps on the key frames) → **one Seedance 2.5 clip** with them as references, the speech in quotes (same or audited lines), the shot plan from the breakdown as "cut to" with lengths → optional: the original video as **[Video1], editing reference only**, when the timing must match closely (it can leak the old person or place: check) → Video Editor with the original's music, end card and UI inserts, if the user has the files | nano-banana-pro · seedance-2.5 |
-| A finished video, no speech or a separate VO, the movement matters (a walk, a dance, a gesture) | new portrait + frame swap of the first frame → **Kling 3.0 Motion Control** with the original video as the motion source (the user's own footage; the only non-Seedance model, for an exact movement) → VO and music in the Video Editor | kling-v3-motion-control · elevenlabs/v3 |
+| A finished video, no speech or a separate VO, the movement matters (a walk, a dance, a gesture) | new portrait → **Seedance 2.5** with the portrait and the original video (the user's own footage) as references; the movement comes close, not exact: say it in the plan → VO and music in the Video Editor | seedance-2.5 · elevenlabs/v4 |
 | Voice or language only, with a separate VO | the cheapest version: a new VO node or voice (`list_voices`), the text in the new language if needed, new captions; no images or clips rerun | elevenlabs/v3 |
 | Hands only (POV) | the hands are the person: skin tone, age of the hands, nails, rings, sleeves, watch; plus the surface and props under them; UI on screen → Seedance 2.0 frames | nano-banana-pro · seedance-2.0 |
 | Car formats (car vlog, parked confession) | the car is a strong layer on its own: class, age, interior, what lies on the seat; swap it on the frames, keep the person and the mount | nano-banana-pro · seedance-2.5 |
@@ -78,8 +78,19 @@ Check every swapped frame for **bleed** (traces of the old face, outfit, room or
 
 - **Native speech** (Seedance 2.5): rewrite the voice anchor for the person and market; keep the pace, so the timing holds.
 - **Separate VO:** a new voice from `list_voices` (language, accent, gender, age, use case) with the same or audited text; check the real audio length (~1 s shorter than the video).
-- **Exact words or a fixed brand voice:** VO as an audio reference in the Seedance 2.5 clip (`../lyra-video-ad-generation/references/audio.md`).
+- **Exact words or a fixed brand voice:** a VO in the new language, then the speaking shots on a Talking Head node with that VO; Seedance with the VO as an audio reference still changes words (`../lyra-video-ad-generation/references/audio.md`). Brand words stay as given in every language.
 
 **Connections.** A variation copies the original's connections, so the graph already runs end to end. Only new nodes need links (`lyra-workflow-steps` Step 4): a frame swap node → the clip instead of the old frame; a swapped frame on a frame model, right after it has a result. The "Variation map" and "Variation sheet" text nodes are notes for the user: they don't feed generation; consistency comes from the images connected as references plus the anchors written into every prompt.
 
 **Layout and labels.** Each variation keeps the original's layout, Sections and order, so the user can flip between versions and see the same canvas. Put the "Variation map" and "Variation sheet" notes in the original's Sources Section before creating the variations, so every variation carries them. Relabel the nodes that changed with the version code: "V4 Ana: character", "V3: stairwell (frame)", "V4 Ana: clip", "Final: C1 · V4 nurses".
+
+### Localizing a finished ad
+
+Another market or new faces for an ad that already exists (the user's video or a Lyra workflow):
+
+1. **Analyse it in Lyra first** (Creative Analysis node): every scene with its start and end, what is said, who is on screen, the screens and any text.
+2. **A scene table** for approval: per scene, what changes (speech and language, the person, screens, on-screen text) and what stays. The timing of every scene stays as in the original.
+3. **Build per scene,** each with its own keyframe or frame swap and its own clip of the original length: the new person from the casting, screens from the app's real screenshots in the new language (`lyra-image-translation` for text on them), speech in the new language with brand words kept as given. Never the whole ad in one generation: one long run drifts and can't be fixed in parts.
+4. **Scenes that don't change** are reused from the original, cleaned by the rules in `lyra-video-editor` → Reusing the user's footage (no old captions or old-language UI).
+5. **The edit:** the original's order and timing, new captions in the new language, the end card localized; one Video Editor per language, each in its own variation.
+

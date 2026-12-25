@@ -12,6 +12,6 @@
 
 **Timing:** scene durations add up exactly to the total. A beat on screen is 1.5–5 s; a clip is generated at a length the model allows and trimmed in the Video Editor. UI clips ~4 s. The hook starts on the first frame (speech or action within 0.3 s) and reads by ~1.5 s (Reels/TikTok) to 3 s (Feed). The end card lasts 1.5–3 s, with sound to the last frame. 5 s clip beats: 0–1 establish · 1–3 action · 3–4 peak · 4–5 resolve.
 
-**Montage:** written by Claude in the script (shots, order, length, cuts). Default: the shots live inside one clip with explicit "cut to" markers. Separate clips joined in the Video Editor only for the reasons in Step 2 (over 30 s, UI insert, different models or frames, a failed shot, the user asks).
+**Montage:** written by Claude in the script (shots, order, length, cuts). Pace for ads: a new shot every 2 to 3 s (at least 10 cuts in 30 s); a shot longer than 3 to 4 s only for a held moment the script names. Default: the shots live inside one clip with explicit "cut to" markers. Separate clips joined in the Video Editor only for the reasons in Step 2 (over 30 s, UI insert, different models or frames, a failed shot, the user asks).
 
 **Keyframe:** the frame that starts the scene (start of the motion when used as first frame; the peak goes in as last frame on frame models). Generated at the video's ratio.

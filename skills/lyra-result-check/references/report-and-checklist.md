@@ -23,8 +23,7 @@ One message, short, in the user's language, with the problem frames attached as 
 
 ## Step 7. Without a browser: the check list
 
-When no browser is available (no Claude in Chrome, no built-in browser, or it can't open the result), two things first:
-- **Lyra looks for you.** `create_pattern_import_node` (Creative Analysis, any text model from `list_node_configs`) in a "Check" section, the final video or image connected, a prompt with the checks of Step 5 by meaning: the same person in every scene, how many hands, which way the phone screen faces and what it shows, whether each frame shows what its line or text claims, text over faces, music in the pauses, the end card complete. Run it (its price in the same message as the result), read its text, report what it found with times. It sees a transcript and key frames, so it catches big defects, not every finger: say so.
+When no browser is available (no Claude in Chrome, no built-in browser, or it can't open the result), the evals have already run (`evals.md`). First:
 - **Downloads blocked in Claude's sandbox:** tell the user once that adding `app.lyra.splitmetrics.com` and `upload.uploadcare.com` to the allowed domains of their Claude settings (Capabilities) lets Claude open the files itself next time.
 
 Then the check list:

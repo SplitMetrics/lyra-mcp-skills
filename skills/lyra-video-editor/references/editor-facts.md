@@ -58,7 +58,8 @@ Field values seen so far: transition `whipLeft`; effect `popIn`; caption styles 
 | **A clip is pinned to one result** (`sourceResultUuid`, `assetUrl`). After a clip is rerun or another result is picked, the edit still plays the old one | After any rerun, compare each clip's `assetUrl` with the result you want (`get_run_results`) and update it. |
 | **A node connected after the edit exists isn't added.** The editor adds new inputs only when it is opened | Add the clip (a new VO, music, insert) to the composition yourself with its `assetUrl`, `sourceNodeId`, `sourceResultUuid`. |
 | **A deleted clip comes back** while its node is still connected | To drop a source for good, also `disconnect_nodes` on the canvas. |
-| **Edit Video is disabled** when no video node is connected | Connect at least one video node, or build the edit by the tools. |
+| **Edit Video is disabled** when no video node is connected | Connect at least one video node, or build the edit by the tools. Even an edit built by the tools keeps its video nodes connected, so the user can open it. |
+| **Connected images land as full-length layers:** the icon, screenshots or keyframes connected to the editor are laid over the whole video | After every build or opening, list the layers against the edit plan and delete every one it doesn't name; set `canvas.durationMs` to the end of the last clip plus the end card. |
 | **Captions on a video without speech** stay "Parsing…" forever. **With speech** they take about a minute | Captions only on speech; wait up to ~90 s; no track after that → tell the user. |
 | **Whispered or quiet speech is transcribed in part** (whole lines missing) | Word check against the script, always (`references/captions.md`). |
 | **The editor may cut clips to 5 s on opening** (reported, not reproduced) | After any opening of the editor, read the composition and restore clip lengths and trims. |

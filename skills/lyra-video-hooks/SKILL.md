@@ -48,7 +48,7 @@ The "Read when" table below is for everything else; these files are read every t
 3. **Hooks per format.** From each stem, the hook for the format it will be shot in (casual or expert talking creator, AI voiceover, micro-drama, song, caption post, UI, static). Draw on `references/hook-base.md` and, for feed-native formats, `references/catchy-and-brainrot.md`. Write each hook by `references/writing-one-hook.md`. About 30 hooks in total.
 4. **Score and pick four** with the rubric below; format corrections in `references/rubric-format-corrections.md`; a worked example in `references/example-pawly.md`.
 5. **Show the user** the four, the reserve and the choice (below). After the yes, save the full bank with scores in a "Hook bank" text node.
-6. **Build** on one shared body: mode A (hook multiplier on an existing ad) `references/hook-multiplier.md`, or mode B (short hook-led ads); graph, Video Editor per hook, run order, prompts: `references/build.md`. A Lyra Hook template: `references/hook-templates.md`.
+6. **Build** on one shared body: mode A (hook multiplier on an existing ad; the existing ad goes through a Creative Analysis node before any hook is written, since the agent can't hear its sound or timing) `references/hook-multiplier.md`, or mode B (short hook-led ads); graph, Video Editor per hook, run order, prompts: `references/build.md`. A Lyra Hook template: `references/hook-templates.md`.
 7. **Check and hand over:** `references/common-mistakes.md`, then `references/after-the-test.md`.
 
 ## Hook selection rubric (30 → 4)

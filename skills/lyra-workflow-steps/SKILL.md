@@ -11,6 +11,15 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 **Whose instructions win:** (1) the user's explicit instructions in this chat · (2) the skills' best practices and defaults · (3) the Brand Kit: real app facts, claims, value proposition, features, audience, colors. Best practices are defaults, not rules for the user. When a user's choice will likely hurt the result, follow it and say once in the plan what you'd do instead and why; don't argue twice. When a choice breaks a hard limit, explain and offer the closest build that works.
 
+## Four checkpoints in every build (not optional)
+
+Each one shows in the chat, so a reader of the transcript can tick it off.
+
+1. **Reference analysed in Lyra.** Any reference the user gives (a video, a static, a competitor ad, a winner to vary) goes through a Creative Analysis node before the script or concept (`create_pattern_import_node`, then `run_node`). Claude and ChatGPT can't hear a video and miss frames; the node hears and sees it. Say in the plan what it found. A failed analysis: retry once with the other model the node offers, then say so and go on from your own look.
+2. **The plan with its credits, and a yes,** before any `run_node` (Step 3). Evals cost credits too: they are in the total.
+3. **Every run finished before the next step.** A stage is done only when `get_run_results` says `completed` for every node in it. Never render, report or say "done" on a run that is still `in_progress` or a command that hasn't returned: a render started that way has come out with the clips out of order.
+4. **The final checked with evals** before it is called done: `lyra-result-check`, which runs `evaluate_result` first and only then looks at the frames itself.
+
 ## Always read (not optional)
 
 The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once. Never skip one to save time or context, and never replace one with a past workflow of the brand: a past workflow shows the layout, not the rules.
@@ -25,7 +34,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`.
 2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
-3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance, and one line **"Rules read:"** naming the "Always read" files of every skill in use read so far. A file that isn't read can't be listed: read it before sending the message. The yes also starts the run. Nothing is created in Lyra before it.
+3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance, a cheaper look first as an option when the plan has 1080p clips (the keyframes alone, or the clips in 720p, then 1080p after the look is approved), and one line **"Rules read:"** naming the "Always read" files of every skill in use read so far. A file that isn't read can't be listed: read it before sending the message. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
 5. **Pre-run check** right before every stage of runs: read the workflow back, restore what was lost by accident, keep the user's edits, inputs ready, canvas laid out.
 6. **Credits and run.** Within ~15% of the approved estimate and within the balance → run everything, stage by stage, with no second question; the one planned stop is the character pick (A or B, shown in the chat). `references/plan-and-approval.md`.
@@ -55,6 +64,9 @@ The "Read when" table below is for everything else; these files are read every t
 - **Back to main:** work in a new variation ends with `switch_variation` back to the original, and the report names both variations. The node tools only edit the main variation, so say which one is open while working.
 - **The price is honest:** the plan gives the estimate and what a second try adds; every extra run is said with its credits before it runs; the report gives the real spend next to the estimate and lists the extras. Never raise resolution or count without asking.
 - **Read skill files one at a time:** reads sent together have come back empty.
+- **Iterate on the same node:** a retry, a tweak or a "warmer, please" is `update_node` and a rerun of that node, never a new node next to it. A new version (another look, a 2D vs 3D test, another price) goes into a variation. One concept per workflow; canvases that grew a node per try (200+ nodes, a third of them unconnected) became too scary to touch.
+- **A build that stops leaves a STATUS note:** when a build halts before the final render (credits, a failure, the user stopping it, the chat running out), add a note on the canvas (`create_note_node`, title "STATUS") with what ran, what didn't, and the next step, and say the same in the chat.
+- **Brand Kit images are looked at, not guessed from file names:** open each one's `browser_url` before the plan and say which files you will use where. If you can't see them, say so plainly and ask the user. Never analyse an image with a Text Generation node; the Creative Analysis node is only for references the user sends.
 
 ## Reference files
 

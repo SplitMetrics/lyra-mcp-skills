@@ -25,7 +25,7 @@ Reads a Lyra workflow the way a creative producer would. The creative skills bui
 
 - **`switch_variation` renames the whole workflow** after that variation: say it before, offer to switch back after.
 - **`delete_node` can't be undone** and clears the frame and reference settings that used the node; when in doubt, disconnect.
-- **An existing workflow on another video model is described as it is;** any model change offered is Seedance (Kling 3.0 Motion Control stays where a movement is repeated exactly).
+- **An existing workflow on another video model is described as it is;** any model change offered follows the order in `../lyra-video-ad-generation/references/models.md` (Seedance 2.5, Seedance 2.0, HappyWan, Flux 3 Max, then the rest), never Kling, Veo, Gemini Omni or Runway.
 - **Inside the edit,** a missing end card, one outside 1.5 to 3 s, or music that stops before the last frame is flagged; sizes or languages in the main variation are offered a move to their own variations.
 - **Creative opinions only when asked,** in a separate short block.
 

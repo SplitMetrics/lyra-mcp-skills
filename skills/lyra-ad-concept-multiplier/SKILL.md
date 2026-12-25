@@ -45,7 +45,7 @@ The "Read when" table below is for everything else; these files are read every t
 ## How to work
 
 1. **Pick the mode with the user,** in plain words, with a recommendation (a validated winner whose format holds → B; a concept card, an early concept, or an angle that lives on its speaker → A). `references/modes.md`.
-2. **The source and the bank:** read the source (workflow, video, card), the Brand Kit and pain map, what already ran; write the bank of angles or reasons (8–12 rows), recommend 3. `references/bank-sheet-script.md`.
+2. **The source and the bank:** read the source (workflow, video, card; a video goes through a Creative Analysis node first, `create_pattern_import_node`, because the agent can't hear it, and the plan says what it found), the Brand Kit and pain map, what already ran; write the bank of angles or reasons (8–12 rows), recommend 3. `references/bank-sheet-script.md`.
 3. **Mode A:** the concept card, the angles, then hooks per angle after the angles are approved. `references/mode-a-angles.md`. **Mode B:** the Concept DNA (the mechanism, locked), the reason, its situation, the same person. `references/mode-b-reasons.md`.
 4. **The multiplier sheet and the scripts** in the approval message, with the cost. `references/bank-sheet-script.md`.
 5. **Build:** one variation per angle or reason, copied from the original, only what changes rerun. `references/build.md`.

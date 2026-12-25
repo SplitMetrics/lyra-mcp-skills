@@ -59,6 +59,7 @@ The "Read when" table below is for everything else; these files are read every t
 - **Geography breaks quietly:** write where each object stands relative to the camera and the hero (a leaf can't fall on the keyboard from a plant behind her).
 - **Show the choices in the chat.** After the cast runs, show A and B of each person with `show_run_results` and ask which; never leave the user to look in the nodes. Set the pick yourself.
 - **The phone screen only from the real logo or screenshots,** else turned away; no notifications or OS UI; no feature names on cards.
+- **One style for the whole film:** the style block is the same words in every take. A style change goes into every take and every take is checked after it; a fix to one scene must not push another back to the old look (`../lyra-video-ad-generation/references/consistency.md` → Style lock). Iterate on the same node; a second look to compare goes into a variation.
 
 ## Reference files
 

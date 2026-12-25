@@ -50,14 +50,19 @@ The "Read when" table below is for everything else; these files are read every t
 4. **Run, compare, pin the new result, put it back in the edit, report:** `references/run-and-report.md`. Then `lyra-result-check` on the fixed part.
 5. **Mistakes and quality gates:** `references/checks.md`.
 
+**Keep the winner, change one thing** (a winning ad with one element changed for a test): `references/change-one-thing.md`. Ask "everything else identical?" first; frames edited on Nano Banana Pro and animated first to last frame beat a video reference for a small change.
+
 ## Gotchas
+
+- **Editing inside an image exists in Lyra** ("Tap to edit": Edit, Inpaint, Crop, Expand). Without an MCP tool for it, use the Nano Banana Pro edit node, or the editor in the user's browser: `references/find-and-change.md`. Never tell the user that Lyra can't edit an image.
 
 - **Text and logo in a video are cheaper in the edit:** on-screen text and captions are fixed in the Video Editor for free; never a new clip for them.
 - **Wrong screen text** → a UI insert from the user's screenshot or screen recording, not a new clip.
 - **Pin the new result** on every node after it, or the edit keeps the old one.
 - **Two rounds that don't fix it → stop:** the total so far and the other ways.
+- **A style fix touches every scene:** a change to the look (2D, 3D, palette, light) goes into the style block of every node and every scene is checked after it, not only the one that was asked about.
 - **"Go back"** = pin the old result again; nothing is deleted.
-- **Seedance for every new clip** (Kling 3.0 Motion Control only where a movement is repeated exactly).
+- **A new clip stays on the model the ad was made on** when it is in the recommended list (`../lyra-video-ad-generation/references/models.md`), else Seedance. Kling, Veo, Gemini Omni and Runway only when the user asks for them by name.
 
 ## Reference files
 
@@ -68,3 +73,4 @@ The "Read when" table below is for everything else; these files are read every t
 | `references/reruns-and-plan.md` | Steps 3 to 5: the rerun list, the one-question plan with credits, in place or a variation, going back |
 | `references/run-and-report.md` | Steps 6 and 7: pre-run check, run, compare, pin, the report |
 | `references/checks.md` | common mistakes and quality gates |
+| `references/change-one-thing.md` | a winner with one element changed: frames path, video to video, the splice |

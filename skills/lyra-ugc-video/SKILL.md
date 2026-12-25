@@ -75,19 +75,22 @@ One shared pipeline, fourteen format profiles. Pick exactly one from the pain mo
 
 ## Defaults (say them, don't ask)
 
-Cold traffic · Reels / TikTok · 9:16 · 15 s, the end card included · English · one persona, as Character A and B (two clearly different people, two nodes, count 1 each) · native speech in the clip, no separate voiceover · hook from `lyra-video-hooks` · CTA in the speech before the ending · ending: the standard end card (1.5–3 s with sound), native only when the quiz picks it · captions asked in the approval message · phone screen hidden unless there are screenshots or a screen recording · Seedance 2.5, references only, 720p (1080p on the user's choice), sound on, duration adaptive · Nano Banana Pro for every image, 9:16, 2K (4K for close-up selfies).
+Cold traffic · Reels / TikTok · 9:16 · length suggested from the idea and asked, the end card included · English · one persona, as Character A and B (two clearly different people, two nodes, count 1 each) · native speech in the clip, no separate voiceover · hook from `lyra-video-hooks` · CTA in the speech before the ending · ending: the standard end card (1.5–3 s with sound), native only when the quiz picks it · captions asked in the approval message · phone screen hidden unless there are screenshots or a screen recording · Seedance 2.5, references only, 720p (1080p on the user's choice), sound on, duration adaptive · Nano Banana Pro for every image, 9:16, 2K (4K for close-up selfies).
 
 ## Gotchas
 
-- **Seedance 2.5 recommended for UGC**, references only (its first / last frame fields error out). The model and quality are still a quiz question with prices, times and pros and cons (`../lyra-video-ad-generation/references/models.md` → Model choice); MiniMax H3 is the cheaper option for people (expressive, but its sound must be lowered in the edit).
+- **Seedance 2.5 recommended for UGC**, references only (its first / last frame fields error out). The model and quality are still a quiz question with prices, times and pros and cons (`../lyra-video-ad-generation/references/models.md` → Model choice); HappyWan is the cheaper pick, MiniMax H3 the cheapest (expressive, but its sound must be lowered in the edit).
 - **Music under the live voice can't be removed.** Every clip with speech says "Only her live in-camera speech and the room's natural sounds; no music, no background music, no soundtrack, no score"; our music, if any, goes in the Video Editor.
 - **The phone is the camera.** Every prompt says who holds it and how; it never mentions a second phone in the scene, and the screen faces her unless there is a real screenshot.
+- **No default AI casting:** never the young, slim, glossy haired, studio clean woman the image model gives when nothing is said. Vary age, body, look, style and setting across the brand's ads; offer 2 to 3 casting ideas from the audience in the concept, then A and B from the pick.
 - **A plastic image makes a plastic video.** Check skin and room on the character image before spending video credits.
 - **Too many words breaks lip-sync.** About 2.5 words per second, one short sentence per 3–5 s, the speech ends about 1 s before the clip ends. Count them.
 - **The CTA lives in her speech**, before the ending; "Download" on the end card is not the CTA.
 - **On-screen text on frame 1 is a second hook**, not a caption of the line.
 - **An AI person is never a real customer or expert:** no fake testimonials, ratings, "verified user", white coats or titles.
 - **Hook and body by the same person:** same character card and voice anchor, or they won't cut together.
+- **TikTok pace:** a new shot every 2 to 3 s (at least 10 cuts in 30 s): plan more, shorter shots and "cut to" inside a clip. Two long single-shot clips are a fail, even when she talks well.
+- **The user's words and the user's audio:** brand words are said exactly as given, never rewritten; an audio file to keep, or a script to say word for word, goes on a Talking Head node with that audio, not Seedance speech (`../lyra-video-ad-generation/references/audio.md`).
 
 ## Reference files
 

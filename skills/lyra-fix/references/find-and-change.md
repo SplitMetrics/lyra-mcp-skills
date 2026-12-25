@@ -64,6 +64,19 @@ The house way to change one element on an image. **Always Nano Banana Pro.** Nev
 7. **No browser to look:** say the image is ready and ask the user to compare it with the old one by the check in point 4.
 8. **Several changes on one image** (the sweater and the mug): one change per edit, in a chain. Each next edit takes the **best result so far** as [Image1], not the original, or the earlier change comes back. Compare after every step. Keep the chain short (two or three edits); a longer one → a new take of the image from the fixed prompt.
 
+**Lyra's own image editor ("Tap to edit" on a result).** The MCP tools have no call for it (Dec 2026: check the tool list each time, it may appear), so it runs in the browser: the user's signed-in Chrome, or the user does it by hand. The edit is kept with the image, under "Edits history".
+
+| Mode | What it does | Model, price |
+|---|---|---|
+| **Edit** | a change described in words, the whole image redrawn | Nano Banana Pro, 23 credits at 2K |
+| **Inpaint** | circle the place, describe the change; for one small area (a finger, a letter, an object) | Nano Banana 2.1, 6 credits at 1K |
+| **Crop** | a cut to a free shape, 1:1, 4:5, 9:16 or 16:9; nothing is redrawn | 0 credits |
+| **Expand** | the canvas grows, the original stays in the middle | Bria Expand, 6 credits |
+
+- **Through MCP tools (the default):** the new Nano Banana Pro node above is the same edit as "Edit", on the same model at the same price.
+- **Offer Inpaint** when the full edit moved other things twice, or only a tiny area is wrong: it is cheaper, but it works at 1K by default, so set a resolution that matches the source and compare after.
+- In the browser, the credits shown next to the arrow are said and approved before it is pressed. After it, check with `get_workflow` and `get_run_results` which result the node hands on; the edited one must be the selected one before anything after it runs.
+
 **Other image cases.**
 - **Rerun the original node** (a new take) only when the problem is in the whole composition, or the user wants another version.
 - **Text on the image:** an edit on Pro naming the exact spelling ("Change only the headline text to 'Finish what matters', same font, size, color and place"); after two fails leave a clean zone for the designer (image skill Reference I).
