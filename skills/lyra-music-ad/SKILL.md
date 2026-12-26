@@ -7,7 +7,7 @@ description: Song ads for mobile apps in Lyra - the whole ad is a song about the
 
 A song ad is a short song about the viewer's pain and the app, sung from start to end, over an animated story where every scene shows the line being sung. Nothing is spoken: no narrator, no voiceover, no dialogue. The lyrics are also the captions, word for word, so the ad works muted. Open each reference only at the step that names it.
 
-**Other skills, when you need them.** The 8 steps, approval with the price, variations, the four checkpoints: `lyra-workflow-steps`. The base video rules (keyframes, clips, models, prices, de-slop): `lyra-video-ad-generation`. Hook, CTA and end card standard: `lyra-ad-standard`. Assembly, captions, the end card in the edit: `lyra-video-editor`. Canvas: `lyra-workflow-layout`. Brand facts and forbidden claims: `lyra-brand-kit`. After every render: `lyra-result-check`. Copying a song ad the user brings: analyse it as in `lyra-copy-competitor-ad`, then build it here.
+**Other skills, when you need them.** The 8 steps, approval with the price, variations, the five checkpoints: `lyra-workflow-steps`. The base video rules (keyframes, clips, models, prices, de-slop): `lyra-video-ad-generation`. Hook, CTA and end card standard: `lyra-ad-standard`. Assembly, captions, the end card in the edit: `lyra-video-editor`. Canvas: `lyra-workflow-layout`. Brand facts and forbidden claims: `lyra-brand-kit`. After every render: `lyra-result-check`. Copying a song ad the user brings: analyse it as in `lyra-copy-competitor-ad`, then build it here.
 
 **Fixed:** every word is sung, nothing spoken · the captions are the lyrics, word for word · lyrics are claims: only the Brand Kit's features, claims and offers, its forbidden claims respected · one consistent character · the song is one audio track laid in the Video Editor, the clips carry no music or voice of their own · the user's explicit choices. Everything else is a default: say why in one line when you do otherwise.
 
@@ -30,7 +30,7 @@ Recommend by the Brand Kit's tone of voice and the pain; the user picks. Details
 
 ## How to work
 
-1. **Intake** (Step 1 of `lyra-workflow-steps`): Brand Kit read, then one card: tempo · length (suggest what the story and the song need, then ask; over 60 s is fine) · visual style (3D Pixar-like, 2D cartoon, watercolor, clay, felt) · language · the voice (female or male, age feel). If the user brings a reference song ad: Creative Analysis node first, but **ask the user whether it is sung or spoken**: the node reads a transcript and frames and can't hear the music, so it takes unrhymed sung lines for a voiceover.
+1. **Intake** (Step 1 of `lyra-workflow-steps`): Brand Kit read, then the three rounds of `../lyra-workflow-steps/references/quiz.md` (the lyrics are the script; the hook is the first sung line). Added in round 1: tempo · length (suggest what the story and the song need, then ask; over 60 s is fine) · visual style (3D Pixar-like, 2D cartoon, watercolor, clay, felt) · language · the voice (female or male, age feel). If the user brings a reference song ad: Creative Analysis node first, but **ask the user whether it is sung or spoken**: the node reads a transcript and frames and can't hear the music, so it takes unrhymed sung lines for a voiceover.
 2. **Lyrics first, for approval**: `references/lyrics.md`. The lyrics, line by line, with the planned time of each line and the scene for each line, in one table. Nothing is generated before the user approves the lyrics.
 3. **The song**: `references/song.md`. Lyria 3 Pro, the prompt built from the approved lyrics; count 2 so the user can pick; the take is checked (every word sung as written, the app's name clear) before any visual is made.
 4. **Line timings from the song**: `references/song.md`, "Timings". The scenes are cut to where each line is really sung, not to the planned times.
@@ -40,6 +40,7 @@ Recommend by the Brand Kit's tone of voice and the pain; the user picks. Details
 
 ## Gotchas
 
+- **The canvas is laid out before the song runs, and again after every stage that adds nodes** (`lyra-workflow-layout`, "Song ad" sections): lyrics, song, app, cast, keyframes, clips, Video Editor, each with its color and STEP note. The song runs first and alone, which is when the layout gets forgotten.
 - **Lyria 3 Pro does not keep the length you ask for:** asked for 20–25 s, it has made full songs of 60–70 s, with an intro and extra verses it wrote itself. Cut out the intro and every invented line; join the first chorus to the last one on the same line (`references/song.md`, Length).
 - **The song comes before the pictures.** Scenes are timed to the real sung lines; clips made before the song end up cut against the music.
 - **Clips are silent of voice and music:** the video models add their own music and murmurs when the prompt leaves room. Every clip prompt says "no speech, no singing, no music, natural sounds only", and the clip sound is muted in the edit anyway.

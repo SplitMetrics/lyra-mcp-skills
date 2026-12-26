@@ -11,10 +11,11 @@ How every Lyra skill works, whatever it makes. The base skill of the format adds
 
 **Whose instructions win:** (1) the user's explicit instructions in this chat · (2) the skills' best practices and defaults · (3) the Brand Kit: real app facts, claims, value proposition, features, audience, colors. Best practices are defaults, not rules for the user. When a user's choice will likely hurt the result, follow it and say once in the plan what you'd do instead and why; don't argue twice. When a choice breaks a hard limit, explain and offer the closest build that works.
 
-## Four checkpoints in every build (not optional)
+## Five checkpoints in every build (not optional)
 
 Each one shows in the chat, so a reader of the transcript can tick it off.
 
+0. **The quiz, in three rounds, before any concept, script or price is presented as decided:** the idea → the script → production (`references/quiz.md`). A detailed brief is the start of the quiz, not a replacement for it. The user picks the pain, the concept, the person, the hook, the story and the ending from cards and approves the script word for word. Asking only about the model and the length is a fail.
 1. **Reference analysed in Lyra.** Any reference the user gives (a video, a static, a competitor ad, a winner to vary) goes through a Creative Analysis node before the script or concept (`create_pattern_import_node`, then `run_node`). Claude and ChatGPT can't hear a video and miss frames; the node hears and sees it. Say in the plan what it found. A failed analysis: retry once with the other model the node offers, then say so and go on from your own look.
 2. **The plan with its credits, and a yes,** before any `run_node` (Step 3). Evals cost credits too: they are in the total.
 3. **Every run finished before the next step.** A stage is done only when `get_run_results` says `completed` for every node in it. Never render, report or say "done" on a run that is still `in_progress` or a command that hasn't returned: a render started that way has come out with the clips out of order.
@@ -24,7 +25,7 @@ Each one shows in the chat, so a reader of the transcript can tick it off.
 
 The "Read when" table below is for everything else; these files are read every time, at the step named, whatever the task looks like. Skipping one is how the known defects happen (no character choice, a wrong hand on a phone, a silent end card). Open these files one at a time, not several in one call: reads sent together have come back empty. A file that comes back empty is read again at once. Never skip one to save time or context, and never replace one with a past workflow of the brand: a past workflow shows the layout, not the rules.
 
-- Step 1: `references/context.md`
+- Step 1: `references/context.md`, then `references/quiz.md`
 - Steps 2, 3 and 6: `references/plan-and-approval.md`
 - Any ad with a person, before the plan: `references/two-people.md`
 - Step 4 before the build, and Step 7 before the report: `references/build-and-run.md`
@@ -32,7 +33,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 ## The 8 steps, in order
 
-1. **Context.** Read the Brand Kit, keep an app card, send one short quiz (multiple choice, options from the kit, the recommended first); bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`.
+1. **Context.** Read the Brand Kit, keep an app card, run the quiz in three rounds of cards (the idea, the script, production) and get a yes to the script; bring the logo, icon and files in yourself, find what the kit lacks on the store pages and the official site; see what this brand already has in Lyra (its workflows and uploads) before asking for anything or recommending an angle. `references/context.md`, `references/quiz.md`.
 2. **Concept and plan.** Short concept (a concept card by `lyra-ad-standard`), explained in plain words, then the node table and the cost. `references/plan-and-approval.md`.
 3. **Approval.** One message, one question: concept, plan, models and quality, open questions, the cost with the balance, a cheaper look first as an option when the plan has 1080p clips (the keyframes alone, or the clips in 720p, then 1080p after the look is approved), and one line **"Rules read:"** naming the "Always read" files of every skill in use read so far. A file that isn't read can't be listed: read it before sending the message. The yes also starts the run. Nothing is created in Lyra before it.
 4. **Build.** Workflow, Brand Kit assigned, assets uploaded, every prompt written, every node, the whole graph connected, the canvas laid out by `lyra-workflow-layout`. A new version of an existing ad goes into a variation. Nothing runs yet. `references/build-and-run.md`.
@@ -72,6 +73,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 | File | Read when |
 |---|---|
+| `references/quiz.md` | Step 1: the three rounds of questions, the script's yes |
 | `references/context.md` | Step 1: the Brand Kit, the app card, the quiz form, files and the logo in |
 | `references/plan-and-approval.md` | Steps 2, 3, 6: the concept, explaining it in plain words, the plan table, approval, credits |
 | `references/build-and-run.md` | Steps 4, 5, 7, 8: build, variations, the pre-run check, run, picking results, links, report, follow-ups, failures |

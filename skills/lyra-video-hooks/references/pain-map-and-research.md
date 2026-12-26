@@ -25,7 +25,7 @@ Couldn't browse or found nothing → say so and work from the Brand Kit. Never i
 
 ## Intake quiz
 
-Base Step 1 (`lyra-video-ad-generation`): one message, multiple choice, options from the Brand Kit, the recommended option first, 4–8 questions, skip what the task or the kit already answers. Hook questions:
+The rounds of `../../lyra-workflow-steps/references/quiz.md`; what the brief says becomes the first option, not a skipped question. Hook questions:
 
 - A body already (mode A, hook multiplier) or not (mode B)? Where does the old hook end? Is it a proven winner? Its hook rate, hold rate, CTR if known.
 - Which pain or segment to lead with (with a recommendation).

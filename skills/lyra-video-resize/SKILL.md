@@ -7,7 +7,7 @@ description: The same finished Lyra video ad in another aspect ratio (9:16 to 4:
 
 Takes a finished video ad (the master, usually 9:16) and makes the same ad in another ratio. Nothing about the ad changes: the story, the shots, the words, the sound, the end card. Only the frame does. Open each reference only at the step that names it.
 
-**Other skills, when you need them.** The 8 steps, the approval with its cost, variations, the four checkpoints: `lyra-workflow-steps`. Everything in the Video Editor (composition, captions, end card, render): `lyra-video-editor`. Models and their prices: `../lyra-video-ad-generation/references/models.md`. Safe zones per placement: `../lyra-image-resize/references/placements.md`. After every render: `lyra-result-check`. Another language as well: one Video Editor per language (`lyra-video-editor`), sizes after languages.
+**Other skills, when you need them.** The 8 steps, the approval with its cost, variations, the five checkpoints: `lyra-workflow-steps`. Everything in the Video Editor (composition, captions, end card, render): `lyra-video-editor`. Models and their prices: `../lyra-video-ad-generation/references/models.md`. Safe zones per placement: `../lyra-image-resize/references/placements.md`. After every render: `lyra-result-check`. Another language as well: one Video Editor per language (`lyra-video-editor`), sizes after languages.
 
 ## Start here
 

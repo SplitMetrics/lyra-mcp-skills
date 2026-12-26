@@ -2,7 +2,7 @@
 
 ## What to collect
 
-Ask for what's missing in one message (quiz form: `../lyra-workflow-steps/references/context.md`); decide the rest and write the decisions at the top of the beat sheet.
+Run the rounds of `../../lyra-workflow-steps/references/quiz.md`: round 1 the pain, the story, the hero; round 2 the hook, the turn, the app's role, the ending, then the beat sheet for a yes. A synopsis from the user is the first option, not a reason to skip. Smaller decisions are written at the top of the beat sheet.
 
 - **The app and how it shows up in a scene:** on a phone screen (real screenshots or the logo only), as a voice the hero answers, as a result in life.
 - **Audience:** who, age, life situation; 3–4 segments, not one (pain map: `../lyra-video-hooks/references/pain-map-and-research.md`).

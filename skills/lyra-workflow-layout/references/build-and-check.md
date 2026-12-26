@@ -19,7 +19,7 @@
 
 **A workflow made from a template (`use_template`).** Keep the template's own layout: its notes and sections were placed by the producers. Fix the notes with `update_note` (typos, continuous numbers, colors from the code, "Video Editor", notes that no longer match their nodes). Never press Organize nodes there (no `organize_nodes`). Nodes Claude adds get their own section (`create_frame_node`) and note (`create_note_node` above it).
 
-**Variations** (`create_variation`) copy the whole canvas with its layout. Keep it; update the notes and labels that name what changed. Each variation has its own nodes: lay out each one.
+**Variations** (`create_variation`) copy the whole canvas with its layout. Keep it; update the notes and labels that name what changed. **A copied canvas with no sections or notes is laid out whole in the new variation** (Claude's own copy, so no question is needed), never only the new node; the original stays as it is, with a one-line offer to tidy it too. Each variation has its own nodes: lay out each one.
 
 **The user's own workflow.** Don't rearrange or delete without asking; add Claude's nodes in new noted sections and offer the tidy-up in one line.
 

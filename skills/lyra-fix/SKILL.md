@@ -54,6 +54,7 @@ The "Read when" table below is for everything else; these files are read every t
 
 ## Gotchas
 
+- **A fix made in a new variation leaves a readable canvas:** if the copy has no sections or STEP notes, lay it all out by `lyra-workflow-layout`, not only the new node.
 - **Editing inside an image exists in Lyra** ("Tap to edit": Edit, Inpaint, Crop, Expand). Without an MCP tool for it, use the Nano Banana Pro edit node, or the editor in the user's browser: `references/find-and-change.md`. Never tell the user that Lyra can't edit an image.
 
 - **Text and logo in a video are cheaper in the edit:** on-screen text and captions are fixed in the Video Editor for free; never a new clip for them.

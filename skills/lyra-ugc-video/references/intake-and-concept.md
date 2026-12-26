@@ -23,7 +23,7 @@
 
 2. **The pain moment.** For the pain you lead with, write one line: who, where, when, what they do, what they feel. Example: "Office worker, 31, on her doorstep at 7 am in new running shoes, not moving, annoyed at herself." This line picks the place and the format.
 3. **Customer words.** Store page, reviews, comments, support messages (`../lyra-video-hooks/references/pain-map-and-research.md`). Short phrases only. They feed the speech, never as a copied review.
-4. **Intake quiz** (`lyra-workflow-steps` Step 1: one message, multiple choice, options from the Brand Kit, the recommended option first, 4–8 questions; skip what the task or the kit already answers), with these questions plus the base quiz questions that apply:
+4. **Intake quiz** (`../../lyra-workflow-steps/references/quiz.md`: three rounds of cards, the idea → the script → production; a detailed brief doesn't shorten it), with these questions added where they fit:
    - Which pain or segment to lead with (offer your recommendation).
    - Format, or "you decide" (default: you decide from the pain moment, see the format library).
    - Persona preferences: age, gender, look, market; one persona or two for an A/B test.

@@ -71,6 +71,7 @@ The creative skill's own Layout lines say which sections it needs; these are the
 | Creative | Sections in reading order (color) |
 |---|---|
 | Video ad (base, UGC, short drama, UI motion) | Script (lime) → Your app (pink, when there are uploads) → Cast (violet, when there is a person) → Places / Keyframes → Clips → End card → Voiceover → Music (violet) → Video Editor (rose) |
+| Song ad | Lyrics and scenes (lime) → Song and line timings (violet) → Your app (pink) → Cast → Keyframes → Clips (violet, 4–5 per section) → Video Editor (rose) |
 | Hooks | Hook bank and script (lime) → Your app (pink) → one section per hook with its keyframe and clip (violet) → shared body, voiceover, music → the Video Editors (rose) |
 | Short drama | Story (lime) → Your app & style (pink) → Cast → Places → Phone shots → Clips per act → End card → Music (violet) → Video Editor (rose) |
 | Static ads | Concept (lime) → Your app (pink) → Persona / product (violet) → Ads (rose); sizes and languages each in their own variation, never in the main |

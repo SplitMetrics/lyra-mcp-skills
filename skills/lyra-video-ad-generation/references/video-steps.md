@@ -4,9 +4,9 @@ The steps themselves are in `lyra-workflow-steps`. This file adds what is specif
 
 ## Step 1: the quiz for a video
 
-When the user gives a task for a video, send the quiz (form and rules: `../lyra-workflow-steps/references/context.md`). The intake quiz covers the inputs in `video-ads.md` → Inputs and defaults; the defaults are its recommended options.
+When the user gives a task for a video, run the three rounds of `../lyra-workflow-steps/references/quiz.md`: the idea, the script, production. The intake quiz covers the inputs in `video-ads.md` → Inputs and defaults; the defaults are its recommended options.
 
-- **Question bank** (pick the relevant ones, in this order):
+- **Options for the questions** (1–3 belong to round 1; the hook, story, product moment, tone, 8 and 8b to round 2; 4–7, 9 and 10 to round 3):
   1. **Idea:** 2–3 short concept options built on different pains or angles (one line each, the hook in quotes) + "my own idea".
   2. **Format:** person talking to camera (UGC) · a short story with scenes · animated / 3D · app screens in motion · POV.
   3. **Who is on screen:** 2–3 personas from the audience (age, vibe, place) · no person. Whatever is picked, two different characters A and B are made from it (`../lyra-workflow-steps/references/two-people.md`).
@@ -18,7 +18,7 @@ When the user gives a task for a video, send the quiz (form and rules: `../lyra-
   8b. **Ending:** the standard end card (recommended) · native, ending on the person (CTA in the speech + the app icon as a small panel in the last 2 s) · both, for an A/B (`../lyra-ad-standard/references/end-card.md`).
   9. **Captions:** yes (recommended when someone speaks) · no.
   10. **Model and quality (always asked):** two questions next to each other: the model (Seedance 2.5, recommended for people · Seedance 2.0, recommended for 2D, UI and exact frames · HappyWan · Flux 3 Max, all four every time; Seedance 2.6, MiniMax H3 and Sora 2 named in the question as other options) and the quality (720p recommended · 1080p with its price); each with this plan's price at 720p and 1080p, the time per clip and one line of pros and cons (`models.md` → Model choice).
-- **Always in a video quiz**, whatever else is skipped: who is on screen (3), the app screens (7) when the ad shows the app, and model and quality (10).
+- **Always in a video quiz**, whatever else is skipped: the idea (1), who is on screen (3), the hook and the story (round 2), the ending (8b), the app screens (7) when the ad shows the app, and model and quality (10).
 
 ## Step 2: the plan, a worked example
 
