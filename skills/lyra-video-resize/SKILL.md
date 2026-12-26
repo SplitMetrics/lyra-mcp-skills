@@ -36,6 +36,7 @@ How to build A: `references/crop.md`. How to build B: `references/regenerate.md`
 - **Text, captions and the end card are laid again for the new frame** and its safe zones: never only scaled down from 9:16.
 - **The Brand Kit is assigned to every new variation** (`assign_brand_kit`), not only to the master.
 - **The report matches the canvas.** Before reporting, `list_variations` and `get_workflow` on each new variation: every variation, Video Editor and render named in the report exists there.
+- **Evals after every stage:** images before clips, clips before the edit, then the final render; one line in the chat each time (`lyra-workflow-steps`, checkpoint 4).
 - **Every ratio is checked** by `lyra-result-check`: faces, hands, the phone screen and every word at the new edges.
 
 ## Gotchas

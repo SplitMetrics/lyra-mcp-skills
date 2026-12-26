@@ -66,6 +66,7 @@ One way of writing, seven format profiles. The long film is the default when the
 
 ## Gotchas
 
+- **Evals after every stage:** images before clips, clips before the edit, then the final render; one line in the chat each time (`lyra-workflow-steps`, checkpoint 4).
 - **The app before the drop** is the most common failure; the fix is a heavier fall, not a longer one.
 - **The drop has to be lived:** at least 2–3 s with no words, then a visible quitting act. A 2-second shrug on the stairs is not a drop.
 - **The app never reads as a list.** One feature, shown by what the hero does differently; no title cards with feature names, nobody reading the screen aloud, no "it does X and Y".

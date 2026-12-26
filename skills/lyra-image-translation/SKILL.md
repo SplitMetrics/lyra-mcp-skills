@@ -31,6 +31,7 @@ Every text block localized, nothing left in English unless it is on the glossary
 
 ## Gotchas
 
+- **Evals on every image:** a base or master image before anything is made from it, then every finished image; defects fixed before the report, one line in the chat (`lyra-workflow-steps`, checkpoint 4).
 - **Write the words first, render second:** a copy table with the zone, the length and a back-translation for every block, approved before any run.
 - **Translations run longer:** check the length against the zone; shorten the line, never shrink the type below legibility.
 - **Image Translation never on images with UI:** it would translate the interface. Localized screenshots, or frames of a screen recording of the localized app.

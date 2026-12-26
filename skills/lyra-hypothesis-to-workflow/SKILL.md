@@ -172,7 +172,8 @@ Sections for a hypothesis-built video, in reading order: **Creative brief** (lim
 - What the build came with and what you filled in — one line, not nine.
 - The workflow link and the final result link; real spend and the new balance; the canvas's STEP list.
 - The hypothesis is now `in_progress` and keeps its `automation_uuid`: reopening it later is `get_hypothesis` → `get_workflow`, **never** a second `create_workflow_from_hypothesis`.
-- `lyra-result-check` on the final render straight away, without asking (free, base rule).
+- **Evals after every stage:** images before clips, clips before the edit, then the final render; one line in the chat each time (`lyra-workflow-steps`, checkpoint 4).
+- `lyra-result-check` on the final render straight away, without asking (evals ≈ 2 credits, in the approved price).
 - 2-3 next steps: the next hypothesis in the backlog (Step 1) · once this ad wins, new angles with `lyra-ad-concept-multiplier` — handing over the **built ad** · another market or language (`lyra-audience-variations`) · one broken element (`lyra-fix`).
 
 ---

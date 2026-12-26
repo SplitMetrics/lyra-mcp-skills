@@ -28,4 +28,4 @@
 - **Real spend:** balance before − after.
 - **What changed,** in one line: the route, the new node or the old and new words, which take went on.
 - **What was compared,** in one line (or that the user still has to compare).
-- **Next step:** run `lyra-result-check` on the new render straight away (free), only on the frames of the fixed part and the cuts around it, and the sound when the fix touched it (music volume, VO, a fade). No browser and no check skill → send the check list for the fixed part (Quality gates) and ask the user to look.
+- **Next step:** run `lyra-result-check` on the new render straight away (evals ≈ 2 credits, in the fix's price), only on the frames of the fixed part and the cuts around it, and the sound when the fix touched it (music volume, VO, a fade). No browser and no check skill → send the check list for the fixed part (Quality gates) and ask the user to look.

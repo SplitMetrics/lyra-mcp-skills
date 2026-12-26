@@ -19,7 +19,12 @@ Each one shows in the chat, so a reader of the transcript can tick it off.
 1. **Reference analysed in Lyra.** Any reference the user gives (a video, a static, a competitor ad, a winner to vary) goes through a Creative Analysis node before the script or concept (`create_pattern_import_node`, then `run_node`). Claude and ChatGPT can't hear a video and miss frames; the node hears and sees it. Say in the plan what it found. A failed analysis: retry once with the other model the node offers, then say so and go on from your own look.
 2. **The plan with its credits, and a yes,** before any `run_node` (Step 3). Evals cost credits too: they are in the total.
 3. **Every run finished before the next step.** A stage is done only when `get_run_results` says `completed` for every node in it. Never render, report or say "done" on a run that is still `in_progress` or a command that hasn't returned: a render started that way has come out with the clips out of order.
-4. **The final checked with evals** before it is called done: `lyra-result-check`, which runs `evaluate_result` first and only then looks at the frames itself.
+4. **Evals after every stage, not only at the end.** A stage is not finished until its evals are back and read:
+   - **images done → evals on every image** → fix → only then `run_node` on a clip;
+   - **clips done → evals on every clip** → fix → only then the edit;
+   - **static, carousel, resize, translation:** evals on the base image before anything is made from it, then on every finished image;
+   - **final render → evals on it** → then `lyra-result-check` looks at the frames itself.
+   **Each time, one line in the chat:** "Evals · keyframes: 5 of 5 checked, 1 warning (hand in scene 2), fixing". No such line = the stage was skipped, and the next `run_node` is not allowed. An image costs about 1 credit and a clip about 2; a bad clip costs hundreds. **Known failure:** all images, clips and the render were made for over 1 000 credits and nothing was checked until the user asked why.
 
 ## Always read (not optional)
 

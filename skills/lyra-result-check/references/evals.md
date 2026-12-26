@@ -12,7 +12,7 @@ Not on intermediate takes nobody will use.
 
 ## How
 
-0. **Already checked?** `get_auto_evaluation_settings`: when the workflow evaluates this kind of result on its own, read it with `get_evaluations` and don't pay for a second run. Turn automatic evals on only when the user asks.
+0. **Already checked?** `get_auto_evaluation_settings`: when the workflow evaluates this kind of result on its own, read it with `get_evaluations` and don't pay for a second run. Automatic evals are turned on at the start of a build when the approved price named them (`../../lyra-workflow-steps/references/build-and-run.md`); in the user's own workflow only when they ask.
 
 1. The result's uuid from `get_run_results` of its run (the picked result on a node with several).
 2. `evaluate_result` with the workflow, the `result_type` (`image`, `video`, `text`, `audio`; a Video Editor render is `video`) and the `result_uuid`. It spends credits: they are in the approved price (`lyra-workflow-steps` → plan and approval). Several results: one call each, then wait for all.
@@ -22,6 +22,18 @@ Not on intermediate takes nobody will use.
    - **warning** → what is off and how to fix it. For a generated image or clip: its `suggested_prompt` goes into the fix offer (`update_node` with it, then `run_node`). For a Video Editor result: the `layer_id` and the `start_ms` to `end_ms` it names are the place to fix with `update_video_composition` (`lyra-video-editor`).
 5. Every warning goes into the report, next to the frame problems, with its fix and price. Fixes run only after the user's yes, through `lyra-fix`. A warning the user accepts on purpose ("the logo stays small, that's the brand") is dismissed with `dismiss_finding`, only when the user says so.
 6. A quick view of where a whole workflow stands: `get_latest_evaluations`.
+
+## What counts at each stage
+
+An eval judges every result as if it were the whole ad, so on parts of an ad some warnings are expected:
+
+| Result | Act on | Expected, don't fix here |
+|---|---|---|
+| Character, keyframe | faces, hands, fingers on the phone screen, garbled or invented UI, warped logo, an unsupported claim or number in the image | "no logo", "no offer", "tone too sad", "misses the audience": the story and the end card carry them |
+| Clip | artifacts, drift, wrong words, music inside the clip | no offer, no brand, no spoken hook when the hook is added in the edit |
+| **Final render** | **everything**: hook, offer, safe zones, captions, brand, end card | only what the format does by design (a sung hook in a song ad) |
+
+Say the expected ones in one short line, never hide them. Never take a `suggested_prompt` whole when it changes the approved story: take only the part that fixes the defect.
 
 ## Rules
 

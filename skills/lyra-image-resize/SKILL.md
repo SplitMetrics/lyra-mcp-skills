@@ -32,6 +32,7 @@ The full Meta set (the master + 9:16 + 1:1) · every element kept, texts identic
 
 ## Gotchas
 
+- **Evals on every image:** a base or master image before anything is made from it, then every finished image; defects fixed before the report, one line in the chat (`lyra-workflow-steps`, checkpoint 4).
 - **A resize never ends at "the node didn't work".** Lyra's Image Resize node first where it fits; a dropped element, a changed word or a warped face → a Nano Banana Pro recompose for that ratio only; still wrong → a rebuild from the original prompt; then the designer. Never the same failed run twice (`references/routes-and-patterns.md`).
 - **The Image Resize node redraws the whole image**: the person, the screen, the logo and every letter must be checked against the source.
 - **Nothing important in the platform's UI zones:** 9:16 keeps the top ~14% and bottom ~20–35% clear of text and CTA.

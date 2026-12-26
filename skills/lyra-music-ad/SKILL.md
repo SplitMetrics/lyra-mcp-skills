@@ -40,6 +40,7 @@ Recommend by the Brand Kit's tone of voice and the pain; the user picks. Details
 
 ## Gotchas
 
+- **Evals after every stage:** images before clips, clips before the edit, then the final render; one line in the chat each time (`lyra-workflow-steps`, checkpoint 4).
 - **The canvas is laid out before the song runs, and again after every stage that adds nodes** (`lyra-workflow-layout`, "Song ad" sections): lyrics, song, app, cast, keyframes, clips, Video Editor, each with its color and STEP note. The song runs first and alone, which is when the layout gets forgotten.
 - **Lyria 3 Pro does not keep the length you ask for:** asked for 20–25 s, it has made full songs of 60–70 s, with an intro and extra verses it wrote itself. Cut out the intro and every invented line; join the first chorus to the last one on the same line (`references/song.md`, Length).
 - **The song comes before the pictures.** Scenes are timed to the real sung lines; clips made before the song end up cut against the music.

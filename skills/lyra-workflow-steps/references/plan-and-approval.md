@@ -19,7 +19,7 @@ Stages: **1** = sources (uploads, people, product or phone shots, voiceover, mus
 
 **A cheaper look first.** When the plan has clips in 1080p (Seedance 2.5 1080p is the most expensive line of most plans), one option on the card is a cheaper first look: the keyframes alone, or the clips in 720p, with 1080p run only after the user likes the look ("Look first in 720p (≈ 180), 1080p after your yes (≈ 420)"). A short master prompt, an approved plan and a 480p or 720p preview have cut a first estimate to a quarter. Never 1080p or 4K without the user choosing it.
 
-**Evals are in the price.** `evaluate_result` spends credits on every result it checks (the keyframes before the clips, the final render): count them in the total.
+**Evals are in the price.** `evaluate_result` spends credits on every result it checks (the keyframes before the clips, the final render): count them in the total (about 1 credit an image, 2 a video). The approval message says it in one line: "Every image, clip and the final are checked by Lyra's evals automatically (≈ 15 credits, included)". That yes covers automatic evals: turn them on right after the workflow is created (`build-and-run.md`).
 
 On corrections, show only what changed, with the new cost, and ask again. Don't create anything in Lyra before a clear yes. This yes also starts the run: after it, build and run everything without asking again (Step 6).
 

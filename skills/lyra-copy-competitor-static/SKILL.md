@@ -25,6 +25,7 @@ Kept here so it holds even when a reference file isn't opened. Check each line o
 - **Every word on the image** read letter by letter against the approved copy; a wrong letter is a fail.
 - **The same person, palette and type** on every card and size.
 - **An ad, not a design file:** no mockup frame, no device template around the whole image unless the concept asks for it.
+- **Evals on every image:** a base or master image before anything is made from it, then every finished image; defects fixed before the report, one line in the chat (`lyra-workflow-steps`, checkpoint 4).
 - **Done means generated and checked:** `lyra-result-check` ran on the images, the picked results are set, and anything left is the first line of the reply. The report ends with "Rules read:" for the files of this step (`realism.md`, `de-slop.md`, the checks, `lyra-result-check`).
 
 ## Always read (not optional)
