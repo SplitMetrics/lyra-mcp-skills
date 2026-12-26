@@ -1,6 +1,6 @@
 # The two tempos
 
-Both are songs: every word is sung, nothing is spoken. They differ in speed, in how the lyrics are built and in how the picture moves with them.
+Both are songs: every word is sung, nothing is spoken. They differ in speed, in how the lyrics are built and in how the picture moves with them. Both work with a real (UGC-style) person or an animated character. The pictures below are written for animation where they are impossible in life (a glowing object, flying coins, a rocket counter): with a real person, show the same idea with a real action or object (`visuals.md`, The look).
 
 ## Fast song
 

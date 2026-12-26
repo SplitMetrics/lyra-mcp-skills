@@ -74,7 +74,7 @@ Core skills hold the shared rules; the others point to them.
 | `lyra-ad-concept-multiplier` | New angles on a winning concept, as Lyra variations |
 | `lyra-hypothesis-to-workflow` | Build a mobile app ad from a connected ad account's hypothesis backlog: pick the best-evidenced idea, approve its brief, then fill in and run the workflow Lyra builds from it |
 | `lyra-image-resize` | An approved image recomposed for other ratios and placements |
-| `lyra-music-ad` | Song ads: the whole ad sung over an animated story, fast or slow tempo, lyrics as captions |
+| `lyra-music-ad` | Song ads: the whole ad sung, with a real-looking (UGC) person or an animated story, fast or slow tempo, lyrics as captions |
 | `lyra-video-resize` | The same finished video in another aspect ratio: a crop in a second Video Editor or a new generation with the master as a reference |
 | `lyra-image-translation` | An approved image localized into other languages |
 | `lyra-fix` | Fix one part of a finished video or image ad without rebuilding it |
